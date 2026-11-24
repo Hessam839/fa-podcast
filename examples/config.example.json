@@ -1,0 +1,38 @@
+{
+ "title": "My Persian Serial",
+ "work_dir": "work",
+ "text_dir": "texts",
+ "out_dir": "out",
+ "dict_path": "../dict/fa_dict.json",
+ "llm": {
+  "base_url": "https://YOUR-OPENAI-COMPATIBLE-ENDPOINT/v1",
+  "key_env": "LLM_API_KEY",
+  "models": [
+   "your-best-model",
+   "fallback-model"
+  ],
+  "tries_per_model": 2,
+  "threads": 3,
+  "timeout": 200
+ },
+ "tts": {
+  "base_url": "https://YOUR-TTS-ENDPOINT/v1",
+  "key_env": "TTS_API_KEY",
+  "model": "gemini-3.8-flash-tts",
+  "voice": "Puck",
+  "chunk_chars": 700,
+  "threads": 3,
+  "max_requests": 60
+ },
+ "music": {
+  "intro": "music/intro.mp3",
+  "bed": "music/bed.mp3",
+  "outro": "music/outro.mp3"
+ },
+ "mix": {
+  "narration_start_s": 24,
+  "bed_volume": 0.14,
+  "gap_s": 0.5
+ },
+ "credits": "Music: <composer> (<site>), <licence>"
+}
