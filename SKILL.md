@@ -1,7 +1,16 @@
 ---
 name: persian-audio-podcast
 description: Use when turning Persian text into a diacritized, TTS-narrated podcast episode.
+version: 0.1.0
+license: MIT (code); dict/fa_dict.json is GPL (derived from KaamelDict)
+metadata:
+  tags: [persian, farsi, tts, podcast, diacritics, harakat, g2p]
 ---
+
+## When to Use
+- A Persian story/article must become listenable audio (podcast, audiobook episode).
+- A listener reports a misread Persian word in generated audio.
+- You need full harakat on Persian text before any TTS engine.
 
 # Persian text → podcast (fa-podcast)
 

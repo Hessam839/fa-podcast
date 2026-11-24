@@ -4013,5 +4013,550 @@
 "form": "دین‌فُروش",
 "ph": "dinforuS",
 "src": "llm"
+},
+"برونلا": {
+"form": "بِرونِلّا",
+"ph": "berunellA",
+"src": "llm"
+},
+"فزونساز": {
+"form": "فُزونساز",
+"ph": "fozunsAz",
+"src": "llm"
+},
+"جلاوند": {
+"form": "جَلاوَند",
+"ph": "jalAvand",
+"src": "llm"
+},
+"کوزه‌‌فروش": {
+"form": "کوزه‌‌فُروش",
+"ph": "kuzeforuS",
+"src": "llm"
+},
+"معاداندیش": {
+"form": "مَعادَاندیش",
+"ph": "ma?AdandiS",
+"src": "llm"
+},
+"بیسکویت‌سازی": {
+"form": "بیسکویت‌سازی",
+"ph": "biskuitsAzi",
+"src": "llm"
+},
+"چهارموتوره": {
+"form": "چَهارموتوره",
+"ph": "CahArmotore",
+"src": "llm"
+},
+"غیرورزشکار": {
+"form": "غِیرِوَرزِشکار",
+"ph": "qeyrevarzeSkAr",
+"src": "llm"
+},
+"علی‌‌بن‌‌حسین": {
+"form": "عَلی‌‌بنِ‌‌حُسِین",
+"ph": "?alibnehoseyn",
+"src": "llm"
+},
+"دروغ‌یاب": {
+"form": "دُروغ‌یاب",
+"ph": "doruqyAb",
+"src": "llm"
+},
+"شروح": {
+"form": "شُروح",
+"ph": "Soruh",
+"src": "llm"
+},
+"عموم‌‌پسند": {
+"form": "عُموم‌‌پَسَند",
+"ph": "?omumpasand",
+"src": "llm"
+},
+"نامنتظر": {
+"form": "نامُنتَظِر",
+"ph": "nAmontazer",
+"src": "llm"
+},
+"شیرینی‌‌فروشی": {
+"form": "شیرینی‌‌فُروشی",
+"ph": "SiriniforuSi",
+"src": "llm"
+},
+"دپارتمان": {
+"form": "دِپارتمان",
+"ph": "depArtmAn",
+"src": "llm"
+},
+"زگیل": {
+"form": "زِگیل",
+"ph": "zegil",
+"src": "llm"
+},
+"بستنی‌فروشی": {
+"form": "بَستَنی‌فُروشی",
+"ph": "bastaniforuSi",
+"src": "llm"
+},
+"نای‌انبان": {
+"form": "نای‌اَنبان",
+"ph": "nAy?anbAn",
+"src": "llm"
+},
+"ردیم": {
+"form": "رَدیم",
+"ph": "radim",
+"src": "llm"
+},
+"ستون‌کاری": {
+"form": "سُتون‌کاری",
+"ph": "sotunkAri",
+"src": "llm"
+},
+"ابزار‌فروشی": {
+"form": "اَبزار‌فُروشی",
+"ph": "?abzArforuSi",
+"src": "llm"
+},
+"سریش": {
+"form": "سِریش",
+"ph": "seriS",
+"src": "llm"
+},
+"ملتحمه": {
+"form": "مُلتَحَمه",
+"ph": "moltahame",
+"src": "llm"
+},
+"چوب‌پنبه‌کش": {
+"form": "چوب‌پَنبه‌کَش",
+"ph": "CubpanbekaS",
+"src": "llm"
+},
+"چهارستون": {
+"form": "چَهارسُتون",
+"ph": "CahArsotun",
+"src": "llm"
+},
+"رویایی": {
+"form": "رویایی",
+"ph": "royAyi",
+"src": "llm"
+},
+"رسوخ": {
+"form": "رُسوخ",
+"ph": "rosox",
+"src": "llm"
+},
+"ناوبند": {
+"form": "ناوبَند",
+"ph": "nAvband",
+"src": "llm"
+},
+"سرورانگیز": {
+"form": "سُروراَنگیز",
+"ph": "sorur?angiz",
+"src": "llm"
+},
+"عصاکش": {
+"form": "عَصاکَش",
+"ph": "?asAkaS",
+"src": "llm"
+},
+"کرکری": {
+"form": "کُرکُری",
+"ph": "korkori",
+"src": "llm"
+},
+"بی‌اعتماد": {
+"form": "بی‌اِعتِماد",
+"ph": "bi?e?temAd",
+"src": "llm"
+},
+"چهار‌رنگ": {
+"form": "چَهار‌رَنگ",
+"ph": "CahArrang",
+"src": "llm"
+},
+"نیویورک‌تایمز": {
+"form": "نیویورک‌تایمز",
+"ph": "niyuyorktAymz",
+"src": "llm"
+},
+"صالحی‌‌راد": {
+"form": "صالِحی‌‌راد",
+"ph": "sAlehirAd",
+"src": "llm"
+},
+"جاکلیدی": {
+"form": "جاکِلیدی",
+"ph": "jAkelidi",
+"src": "llm"
+},
+"چهارتاقی": {
+"form": "چَهارتاقی",
+"ph": "CahArtAqi",
+"src": "llm"
+},
+"آبتاز": {
+"form": "آبتاز",
+"ph": "?AbtAz",
+"src": "llm"
+},
+"کلاه‌‌قرمزی": {
+"form": "کُلاه‌‌قِرمِزی",
+"ph": "kolAhqermezi",
+"src": "llm"
+},
+"النواز": {
+"form": "اِلنَواز",
+"ph": "?elnavAz",
+"src": "llm"
+},
+"دی‌الکتریک": {
+"form": "دی‌اِلِکتریک",
+"ph": "dielektrik",
+"src": "llm"
+},
+"ترموالکتریک": {
+"form": "تِرمواِلِکتریک",
+"ph": "termo?elektrik",
+"src": "llm"
+},
+"کتاب‌‌فروش": {
+"form": "کِتاب‌‌فُروش",
+"ph": "ketAbforuS",
+"src": "llm"
+},
+"فرو‌‌نشسته": {
+"form": "فُرو‌‌نِشَسته",
+"ph": "foruneSaste",
+"src": "llm"
+},
+"چهار‌تیمی": {
+"form": "چَهار‌تیمی",
+"ph": "CahArtimi",
+"src": "llm"
+},
+"طباطبائی‌‌منش": {
+"form": "طَباطَبائی‌‌مَنِش",
+"ph": "tabAtabA?imaneS",
+"src": "llm"
+},
+"برون‌لنف": {
+"form": "بُرون‌لِنف",
+"ph": "borunlenf",
+"src": "llm"
+},
+"ضدسل": {
+"form": "ضِدِّسِل",
+"ph": "zeddesel",
+"src": "llm"
+},
+"خروسک": {
+"form": "خُروسَک",
+"ph": "xorusak",
+"src": "llm"
+},
+"پشت‌سرهم": {
+"form": "پُشتِ‌سَرِهَم",
+"ph": "poStesareham",
+"src": "llm"
+},
+"روبسپیر": {
+"form": "روبِسپیِر",
+"ph": "robespyer",
+"src": "llm"
+},
+"فرورفته": {
+"form": "فُرورَفته",
+"ph": "forurafte",
+"src": "llm"
+},
+"دستنبو": {
+"form": "دَستَنبو",
+"ph": "dastanbu",
+"src": "llm"
+},
+"به‌فروش‌رفته": {
+"form": "به‌فُروش‌رَفته",
+"ph": "beforuSrafte",
+"src": "llm"
+},
+"تربیم": {
+"form": "تَربیم",
+"ph": "tarbim",
+"src": "llm"
+},
+"برونریز": {
+"form": "بُرونریز",
+"ph": "borunriz",
+"src": "llm"
+},
+"بی‌صفت": {
+"form": "بی‌صِفَت",
+"ph": "bisefat",
+"src": "llm"
+},
+"سیگارفروش": {
+"form": "سیگارفُروش",
+"ph": "sigArforuS",
+"src": "llm"
+},
+"برون‌مایه": {
+"form": "بُرون‌مایه",
+"ph": "borunmAye",
+"src": "llm"
+},
+"دلارفروش": {
+"form": "دُلارفُروش",
+"ph": "dolArforuS",
+"src": "llm"
+},
+"ملک‌المعالی": {
+"form": "مَلِکُ‌المَعالی",
+"ph": "malekolma?Ali",
+"src": "llm"
+},
+"سبزی‌فروشی": {
+"form": "سَبزی‌فُروشی",
+"ph": "sabziforuSi",
+"src": "llm"
+},
+"تولاگری": {
+"form": "تَوَلّاگَری",
+"ph": "tavallAgari",
+"src": "llm"
+},
+"برون‌روی": {
+"form": "بُرون‌رَوی",
+"ph": "borunravi",
+"src": "llm"
+},
+"قاعده‌‌مند": {
+"form": "قاعِده‌‌مَند",
+"ph": "qA?edemand",
+"src": "llm"
+},
+"آبمیوه‌فروشی": {
+"form": "آبمیوه‌فُروشی",
+"ph": "?AbmiveforuSi",
+"src": "llm"
+},
+"کنج‌‌عزلت‌‌گزیده": {
+"form": "کُنجِ‌‌عُزلَت‌‌گُزیده",
+"ph": "konje?ozlatgozide",
+"src": "llm"
+},
+"تاج‌ملوک": {
+"form": "تاج‌مُلوک",
+"ph": "tAjmoluk",
+"src": "llm"
+},
+"اریتروماسین": {
+"form": "اِریتروماسین",
+"ph": "?eritromAsin",
+"src": "llm"
+},
+"شکوری‌‌راد": {
+"form": "شَکوری‌‌راد",
+"ph": "SakurirAd",
+"src": "llm"
+},
+"علی‌رغم": {
+"form": "عَلِی‌رَغمِ",
+"ph": "?aleyraqme",
+"src": "llm"
+},
+"چهارپا": {
+"form": "چَهارپا",
+"ph": "CahArpA",
+"src": "llm"
+},
+"نزول‌خوار": {
+"form": "نُزول‌خوار",
+"ph": "nozulxAr",
+"src": "llm"
+},
+"فجور": {
+"form": "فُجور",
+"ph": "fojur",
+"src": "llm"
+},
+"یک‌قلو": {
+"form": "یِک‌قُلو",
+"ph": "yekqolu",
+"src": "llm"
+},
+"شلوغ‌کن": {
+"form": "شُلوغ‌کُن",
+"ph": "Soluqkon",
+"src": "llm"
+},
+"هلمیم": {
+"form": "هِلمیم",
+"ph": "helmim",
+"src": "llm"
+},
+"رفوزه": {
+"form": "رُفوزه",
+"ph": "rofuze",
+"src": "llm"
+},
+"کیلومتر‌‌شمار": {
+"form": "کیلومِتر‌‌شُمار",
+"ph": "kilometrSomAr",
+"src": "llm"
+},
+"عرق‌فروشی": {
+"form": "عَرَق‌فُروشی",
+"ph": "?araqforuSi",
+"src": "llm"
+},
+"هندوانه‌فروش": {
+"form": "هِندِوانه‌فُروش",
+"ph": "hendevAneforuS",
+"src": "llm"
+},
+"لاستیک‌فروشی": {
+"form": "لاستیک‌فُروشی",
+"ph": "lAstikforuSi",
+"src": "llm"
+},
+"برونپوش": {
+"form": "بُرونپوش",
+"ph": "borunpuS",
+"src": "llm"
+},
+"جریج": {
+"form": "جُرَیج",
+"ph": "jorayj",
+"src": "llm"
+},
+"چهار‌جانبه": {
+"form": "چَهار‌جانِبه",
+"ph": "CahArjAnebe",
+"src": "llm"
+},
+"صد‌‌ستون": {
+"form": "صَد‌‌سُتون",
+"ph": "sadsotun",
+"src": "llm"
+},
+"بلیت‌فروشی": {
+"form": "بِلیت‌فُروشی",
+"ph": "belitforuSi",
+"src": "llm"
+},
+"دوستوانی": {
+"form": "دوستَوانی",
+"ph": "dustavAni",
+"src": "llm"
+},
+"مشا": {
+"form": "مُشا",
+"ph": "moSA",
+"src": "llm"
+},
+"باررنگ": {
+"form": "باررَنگ",
+"ph": "bArrang",
+"src": "llm"
+},
+"چهارچرخه": {
+"form": "چَهارچَرخه",
+"ph": "CahArCarxe",
+"src": "llm"
+},
+"خودفروشی": {
+"form": "خودفُروشی",
+"ph": "xodforuSi",
+"src": "llm"
+},
+"دروغ‌زن": {
+"form": "دُروغ‌زَن",
+"ph": "doruqzan",
+"src": "llm"
+},
+"قابل‌‌فروش": {
+"form": "قابِلِ‌‌فُروش",
+"ph": "qAbeleforuS",
+"src": "llm"
+},
+"خانه‌وکاشانه": {
+"form": "خانه‌وُکاشانه",
+"ph": "xAnevokASAne",
+"src": "llm"
+},
+"کروک": {
+"form": "کُروک",
+"ph": "koruk",
+"src": "llm"
+},
+"چهار‌بانده": {
+"form": "چَهار‌بانده",
+"ph": "CahArbAnde",
+"src": "llm"
+},
+"چهارده‌ساله": {
+"form": "چَهاردَه‌ساله",
+"ph": "CahArdahsAle",
+"src": "llm"
+},
+"هاشمی‌نژاد": {
+"form": "هاشِمی‌نِژاد",
+"ph": "hASemineZAd",
+"src": "llm"
+},
+"مسئله‌یابی": {
+"form": "مَسئَله‌یابی",
+"ph": "mas?aleyAbi",
+"src": "llm"
+},
+"تاج‌خروس": {
+"form": "تاجِ‌خُروس",
+"ph": "tAjexorus",
+"src": "llm"
+},
+"به‌علاوه‌": {
+"form": "به‌عَلاوه‌",
+"ph": "be?alAve",
+"src": "llm"
+},
+"برجکوب": {
+"form": "بُرجکوب",
+"ph": "borjkub",
+"src": "llm"
+},
+"جوجه‌خروس": {
+"form": "جوجه‌خُروس",
+"ph": "jujexorus",
+"src": "llm"
+},
+"بازآرایی": {
+"form": "بازآرایی",
+"ph": "bAz?ArAyi",
+"src": "llm"
+},
+"پلمب": {
+"form": "پُلُمب",
+"ph": "polomb",
+"src": "llm"
+},
+"منوگرافی": {
+"form": "مُنوگرافی",
+"ph": "monogrAfi",
+"src": "llm"
+},
+"فیبک": {
+"form": "فیبِک",
+"ph": "fibek",
+"src": "llm"
+},
+"دویست‌کیلومتری": {
+"form": "دِویست‌کیلومِتری",
+"ph": "devistkilometri",
+"src": "llm"
 }
 }
