@@ -16,15 +16,18 @@ COUNTED_PREFIX = ('مرد', 'سرباز', 'دهقان', 'سوار', 'جوان') 
 def apply_rules(s):
     s = re.sub('(?<![' + L + '\u200c])ن[\u064E\u0650]?ه(?![' + L + '\u200c\u064B-\u0652])', 'نَه', s)
     s = re.sub('(?<![' + L + '])ی' + H + 'ک' + H + '(?![' + L + '])', 'یِک', s)
+    # «سرِ ده» in this serial = head of TEN (a rank), never head of the village
+    s = re.sub('(?<![' + L + '])س' + H + 'ر' + H + r'\s+د' + H + 'ه' + H + '(?![' + L + '\u200c\u064B-\u0652])', 'سَرِ دَه', s)
     def de(m):
         nxt = re.match(r'\s+([\u0600-\u06FF\u064B-\u0652]+)', s[m.end():])
         b = DIA.sub('', nxt.group(1)).rstrip('،.؟!»') if nxt else ''
         return 'دَه' if b in COUNTED or b.startswith(COUNTED_PREFIX) else 'دِه'
-    return re.sub('(?<![' + L + '])د' + H + 'ه(?![' + L + '\u200c\u064B-\u0652])', de, s)
+    # already fixed «دَه» (with fatha) is left alone
+    return re.sub('(?<![' + L + '])د(?!\u064E)' + H + 'ه(?![' + L + '\u200c\u064B-\u0652])', de, s)
 
 if __name__ == '__main__':
-    t = 'نه، او نُه سال در این ده بود. ده سال. یک بز. ده مرد. ده مردِ من. کدخدای ده نیزار.'
+    t = 'نه، او نُه سال در این ده بود. ده سال. یک بز. ده مرد. ده مردِ من. کدخدای ده نیزار. سرِ ده شدم. پسرِ دهقان.'
     o = apply_rules(t); print(o)
     assert 'نَه،' in o and 'نُه' in o and 'دِه بود' in o and 'دَه سال' in o and 'یِک' in o
-    assert 'دَه مرد.' in o and 'دَه مردِ' in o and 'دِه نیزار' in o
+    assert 'سَرِ دَه شدم' in o and 'دَهقان' not in o and 'دَه مرد.' in o and 'دَه مردِ' in o and 'دِه نیزار' in o
     print('rules self-test ok')

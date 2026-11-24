@@ -125,7 +125,15 @@ class Episode:
         except Exception: return False
     def tts(self):
         T = self.c['tts']; key = os.environ[T['key_env']]
-        text = open(self.final, encoding='utf8').read(); tc = blocks(text, T.get('chunk_chars', 700))
+        text = open(self.final, encoding='utf8').read()
+        # the untagged title line glued to the recap made Gemini TTS run on for minutes (ep11, ep13):
+        # speak the title as its own short, tagged chunk
+        head, sep, rest = text.partition('\n\n')
+        title_chunk = T.get('title_chunk', False) or int(self.ep) >= T.get('title_chunk_from_ep', 10**9)
+        if title_chunk and sep and not head.lstrip().startswith('['):
+            tc = ['[calm] ' + head.strip()] + blocks(rest, T.get('chunk_chars', 700))
+        else:
+            tc = blocks(text, T.get('chunk_chars', 700))
         json.dump(tc, open(self.w + 'tts_chunks.json', 'w', encoding='utf8'), ensure_ascii=False)
         mp = self.w + 'made.json'; made = json.load(open(mp, encoding='utf8')) if os.path.exists(mp) else {}
         lk = threading.Lock(); n = [0]; cap = T.get('max_requests', 60)
@@ -142,6 +150,12 @@ class Episode:
                                     '-d', json.dumps(body)], capture_output=True, text=True)
                 if r.stdout == '200' and self.okw(out):
                     self.clean_wav(out)
+                    # LLM-based TTS sometimes runs on (repeats or improvises): reject audio far longer than the text
+                    words = len(re.findall(r'\S+', re.sub(r'\[[^\]]+\]', '', tc[i])))
+                    with wave.open(out) as w_: secs = w_.getnframes() / w_.getframerate()
+                    if secs > max(20.0, words * T.get('max_sec_per_word', 1.0)):
+                        print(f'chunk {i}: {secs:.0f}s for {words} words, runaway TTS, retrying', flush=True)
+                        continue
                     with lk: made[str(i)] = tc[i]; json.dump(made, open(mp, 'w', encoding='utf8'), ensure_ascii=False)
                     return 'ok'
                 if r.stdout in ('401', '402', '403'): return 'AUTH/QUOTA ' + r.stdout
@@ -161,6 +175,12 @@ class Episode:
         tc = json.load(open(self.w + 'tts_chunks.json', encoding='utf8')); n = len(tc)
         missing = [i for i in range(n) if not self.okw(self.w + f't{i:02d}.wav')]
         if missing: sys.exit(f'refusing to mix: missing chunks {missing}')
+        runaway = []
+        for i in range(n):
+            words = len(re.findall(r'\S+', re.sub(r'\[[^\]]+\]', '', tc[i])))
+            with wave.open(self.w + f't{i:02d}.wav') as w_: secs = w_.getnframes() / w_.getframerate()
+            if secs > max(20.0, words * self.c['tts'].get('max_sec_per_word', 1.0)): runaway.append((i, round(secs), words))
+        if runaway: sys.exit(f'refusing to mix: runaway TTS chunks (index, seconds, words) {runaway}; delete them and rerun tts')
         gap = self.w + 'gap.wav'
         if not os.path.exists(gap):
             subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'lavfi', '-i', 'anullsrc=r=24000:cl=mono',

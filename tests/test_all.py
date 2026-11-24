@@ -42,4 +42,7 @@ print('wav repair ok')
 from fa_podcast.pipeline import STAGE_ONLY
 assert STAGE_ONLY.fullmatch('سکوت.') and not STAGE_ONLY.fullmatch('سکوت کرد.')
 print('stage-word guard ok')
+src = open(os.path.join(ROOT, 'fa_podcast', 'pipeline.py'), encoding='utf8').read()
+assert 'runaway TTS' in src and 'max_sec_per_word' in src
+print('runaway-chunk guard present')
 print('ALL TESTS PASSED')

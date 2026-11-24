@@ -22,7 +22,8 @@
   "voice": "Puck",
   "chunk_chars": 700,
   "threads": 3,
-  "max_requests": 60
+  "max_requests": 60,
+  "title_chunk": true
  },
  "music": {
   "intro": "music/intro.mp3",
