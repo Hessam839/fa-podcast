@@ -47,8 +47,7 @@ Phonemes are turned into Arabic-script harakat by `fa_harakat.py` (search-based 
 doubled consonants → ّ, silent final «ه», «خوا», hiatus «یا», tanwin «اً»). Coverage: 112k of 117k words
 aligned; the rest come from gap fill or the lexicon.
 
-**Licence note:** KaamelDict is GPL, so a redistributed `fa_dict.json` is GPL too. Rebuild without it
-(drop source 2) if you need a permissive dictionary.
+**Licence:** GPL-3.0 for the whole repository (code and dictionary), matching KaamelDict. See `SOURCES.md`.
 
 ### How the check stage decides, per word
 

@@ -2,7 +2,7 @@
 name: persian-audio-podcast
 description: Use when turning Persian text into a diacritized, TTS-narrated podcast episode.
 version: 0.1.0
-license: MIT (code); dict/fa_dict.json is GPL (derived from KaamelDict)
+license: GPL-3.0
 metadata:
   tags: [persian, farsi, tts, podcast, diacritics, harakat, g2p]
 ---
