@@ -22,6 +22,8 @@ from .fa_check import check_text
 from .fa_lookup import Dict
 
 HAR = re.compile('[\u064B-\u0652\u0670]')
+# a paragraph that is only a stage word, e.g. «سکوت.» «مکث.»: TTS reads it aloud instead of pausing
+STAGE_ONLY = re.compile('(?:سکوت|مکث|وقفه|سکوت طولانی)[.!…]*')
 def norm(x): return re.sub(r'\u200c|\s+', '', HAR.sub('', x))
 
 def load_cfg(path):
@@ -72,7 +74,10 @@ class Episode:
     # ---- 1. LLM diacritization
     def diac(self):
         L = self.c['llm']; key = os.environ[L['key_env']]
-        src = open(self.plain, encoding='utf8').read(); bl = blocks(src, 600)
+        src = open(self.plain, encoding='utf8').read()
+        stage = [p for p in src.split('\n\n') if STAGE_ONLY.fullmatch(re.sub(r'\[[^\]]+\]', '', p).strip())]
+        if stage: sys.exit(f'stage word as its own paragraph (TTS would read it aloud): {stage}')
+        bl = blocks(src, 600)
         def one(i):
             f = self.w + f'd{i:02d}.txt'
             if os.path.exists(f): return 'cached'

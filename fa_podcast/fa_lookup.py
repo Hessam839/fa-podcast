@@ -37,8 +37,8 @@ class Dict:
         if not e: return None
         forms = [f for f in e.get('forms', []) if f]
         if not forms: return None
+        if e.get('src') == 'user': return ('user', [canon(forms[0])])   # listener's spelling verbatim (کارِه)
         distinct = list(dict.fromkeys(canon(re.sub('\u0650(?=ه$)', '', f)) for f in forms))
-        if e.get('src') == 'user': return ('user', distinct[:1])
         if e.get('src') == 'llm': return ('llm', distinct[:1])
         alt = [canon(re.sub('\u0650(?=ه$)', '', f)) for f in e.get('alt_forms', []) if f]
         if len(distinct) > 1 and not e.get('nodiff') and e.get('homograph'): return ('homograph', list(dict.fromkeys(distinct + alt)))

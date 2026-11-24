@@ -39,4 +39,7 @@ p = os.path.join(tempfile.mkdtemp(), 't.wav'); open(p, 'wb').write(blob)
 Episode.clean_wav(p)
 with wave.open(p) as w: assert w.readframes(w.getnframes()) == pcm
 print('wav repair ok')
+from fa_podcast.pipeline import STAGE_ONLY
+assert STAGE_ONLY.fullmatch('سکوت.') and not STAGE_ONLY.fullmatch('سکوت کرد.')
+print('stage-word guard ok')
 print('ALL TESTS PASSED')
