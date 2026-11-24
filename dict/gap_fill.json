@@ -4558,5 +4558,8645 @@
 "form": "دِویست‌کیلومِتری",
 "ph": "devistkilometri",
 "src": "llm"
+},
+"ساندویچ‌فروشی": {
+"form": "ساندِویچ‌فُروشی",
+"ph": "sAndeviCforuSi",
+"src": "llm"
+},
+"چند‌قلوزایی": {
+"form": "چَند‌قُلوزایی",
+"ph": "CandqoluzAyi",
+"src": "llm"
+},
+"سه‌‌قلو": {
+"form": "سه‌‌قُلو",
+"ph": "seqolu",
+"src": "llm"
+},
+"سیلورین": {
+"form": "سیلوِرین",
+"ph": "silverin",
+"src": "llm"
+},
+"شیرینی‌‌فروش": {
+"form": "شیرینی‌‌فُروش",
+"ph": "SiriniforuS",
+"src": "llm"
+},
+"چهار‌سالگی": {
+"form": "چَهار‌سالِگی",
+"ph": "CahArsAlegi",
+"src": "llm"
+},
+"غافگیر": {
+"form": "غافگیر",
+"ph": "qAfgir",
+"src": "llm"
+},
+"کرباسفروش": {
+"form": "کَرباسفُروش",
+"ph": "karbAsforuS",
+"src": "llm"
+},
+"فرو‌‌خورده": {
+"form": "فُرو‌‌خورده",
+"ph": "foruxorde",
+"src": "llm"
+},
+"نی‌انبان": {
+"form": "نِی‌اَنبان",
+"ph": "ney?anbAn",
+"src": "llm"
+},
+"میشکا": {
+"form": "میشکا",
+"ph": "miSkA",
+"src": "llm"
+},
+"علیحضرت": {
+"form": "عَلیحَضرَت",
+"ph": "?alihazrat",
+"src": "llm"
+},
+"مس‌فروش": {
+"form": "مِس‌فُروش",
+"ph": "mesforuS",
+"src": "llm"
+},
+"قالی‌‌فروش": {
+"form": "قالی‌‌فُروش",
+"ph": "qAliforuS",
+"src": "llm"
+},
+"دوخته‌فروشی": {
+"form": "دوخته‌فُروشی",
+"ph": "duxteforuSi",
+"src": "llm"
+},
+"چهارساله": {
+"form": "چَهارساله",
+"ph": "CahArsAle",
+"src": "llm"
+},
+"عینک‌‌فروش": {
+"form": "عِینَک‌‌فُروش",
+"ph": "?eynakforuS",
+"src": "llm"
+},
+"صعب‌الحصول": {
+"form": "صَعبُ‌الحُصول",
+"ph": "sa?bolhosul",
+"src": "llm"
+},
+"هرند": {
+"form": "هَرَند",
+"ph": "harand",
+"src": "llm"
+},
+"فرو‌‌بسته": {
+"form": "فُرو‌‌بَسته",
+"ph": "forubaste",
+"src": "llm"
+},
+"داوری‌افشار": {
+"form": "داوَری‌اَفشار",
+"ph": "dAvari?afSAr",
+"src": "llm"
+},
+"صفحه‌‌کلید": {
+"form": "صَفحه‌‌کِلید",
+"ph": "safhekelid",
+"src": "llm"
+},
+"جوش‌وخروش": {
+"form": "جوش‌وخُروش",
+"ph": "juSoxoruS",
+"src": "llm"
+},
+"رادیو‌ضبط": {
+"form": "رادیو‌ضَبط",
+"ph": "rAdiyozabt",
+"src": "llm"
+},
+"فرو‌‌پاشیده": {
+"form": "فُرو‌‌پاشیده",
+"ph": "forupASide",
+"src": "llm"
+},
+"دیز": {
+"form": "دیز",
+"ph": "diz",
+"src": "llm"
+},
+"رنیم": {
+"form": "رَنیم",
+"ph": "ranim",
+"src": "llm"
+},
+"سه‌‌قلویی": {
+"form": "سه‌‌قُلویی",
+"ph": "seqoluyi",
+"src": "llm"
+},
+"موسی‌کوتقی": {
+"form": "موسی‌کوتَقی",
+"ph": "musikutaqi",
+"src": "llm"
+},
+"در‌پایان": {
+"form": "دَر‌پایان",
+"ph": "darpAyAn",
+"src": "llm"
+},
+"چهار‌ایوانی": {
+"form": "چَهار‌اِیوانی",
+"ph": "CahAr?eyvAni",
+"src": "llm"
+},
+"دروغکی": {
+"form": "دُروغَکی",
+"ph": "doruqaki",
+"src": "llm"
+},
+"روزنامه‌فروشی": {
+"form": "روزنامه‌فُروشی",
+"ph": "ruznAmeforuSi",
+"src": "llm"
+},
+"فروسایی": {
+"form": "فَروسایی",
+"ph": "farusAyi",
+"src": "llm"
+},
+"قالی‌‌فروشی": {
+"form": "قالی‌‌فُروشی",
+"ph": "qAliforuSi",
+"src": "llm"
+},
+"مواد‌فروشی": {
+"form": "مَوادّ‌فُروشی",
+"ph": "mavAddforuSi",
+"src": "llm"
+},
+"چهارباغ": {
+"form": "چَهارباغ",
+"ph": "CahArbAq",
+"src": "llm"
+},
+"سنبلک": {
+"form": "سُنبُلَک",
+"ph": "sonbolak",
+"src": "llm"
+},
+"پیش‌فروش": {
+"form": "پیش‌فُروش",
+"ph": "piSforuS",
+"src": "llm"
+},
+"آلیمینیوم": {
+"form": "آلیمینیوم",
+"ph": "?Aliminiyom",
+"src": "llm"
+},
+"چهارجهت": {
+"form": "چَهارجَهَت",
+"ph": "CahArjahat",
+"src": "llm"
+},
+"باقلا‌به‌چندمن": {
+"form": "باقِلا‌به‌چَندمَن",
+"ph": "bAqelAbeCandman",
+"src": "llm"
+},
+"لس‌آنجلس‌تایمز": {
+"form": "لُس‌آنجِلِس‌تایمز",
+"ph": "los?AnjelestAymz",
+"src": "llm"
+},
+"خروس‌خوان": {
+"form": "خُروس‌خوان",
+"ph": "xorusxAn",
+"src": "llm"
+},
+"اغنا‌کننده": {
+"form": "اِغنا‌کُنَنده",
+"ph": "?eqnAkonande",
+"src": "llm"
+},
+"کرنلی": {
+"form": "کُرنِلی",
+"ph": "korneli",
+"src": "llm"
+},
+"استرادا": {
+"form": "اِسترادا",
+"ph": "?estrAdA",
+"src": "llm"
+},
+"چهار‌کیلومتری": {
+"form": "چَهار‌کیلومِتری",
+"ph": "CahArkilometri",
+"src": "llm"
+},
+"بی‌مخالف": {
+"form": "بی‌مُخالِف",
+"ph": "bimoxAlef",
+"src": "llm"
+},
+"کلیتا": {
+"form": "کُلِّیَّتاً",
+"ph": "kolleyyatan",
+"src": "llm"
+},
+"باندونگ": {
+"form": "باندونگ",
+"ph": "bAndung",
+"src": "llm"
+},
+"جائز": {
+"form": "جائِز",
+"ph": "jA?ez",
+"src": "llm"
+},
+"الخلیج": {
+"form": "اَلخَلیج",
+"ph": "alxalij",
+"src": "llm"
+},
+"جنوبا": {
+"form": "جُنوباً",
+"ph": "jonuban",
+"src": "llm"
+},
+"چهارماهه": {
+"form": "چَهارماهه",
+"ph": "CahArmAhe",
+"src": "llm"
+},
+"بیفروغ": {
+"form": "بیفُروغ",
+"ph": "biforuq",
+"src": "llm"
+},
+"ربیع‌الآخر": {
+"form": "رَبیعُ‌الآخَر",
+"ph": "rabi?ol?Axar",
+"src": "llm"
+},
+"کامپپوتری": {
+"form": "کامپپوتِری",
+"ph": "kAmpputeri",
+"src": "llm"
+},
+"فرش‌‌فروشی": {
+"form": "فَرش‌‌فُروشی",
+"ph": "farSforuSi",
+"src": "llm"
+},
+"پنج‌ستونی": {
+"form": "پَنج‌سُتونی",
+"ph": "panjsotuni",
+"src": "llm"
+},
+"پیاله‌فروشی": {
+"form": "پیاله‌فُروشی",
+"ph": "piyAleforuSi",
+"src": "llm"
+},
+"پیراهن‌فروش": {
+"form": "پیراهَن‌فُروش",
+"ph": "pirAhanforuS",
+"src": "llm"
+},
+"ایذایی": {
+"form": "ایذایی",
+"ph": "?izAyi",
+"src": "llm"
+},
+"غیرآشنا": {
+"form": "غِیرآشنا",
+"ph": "qeyr?ASnA",
+"src": "llm"
+},
+"ضدسرطانی": {
+"form": "ضِدِّسَرَطانی",
+"ph": "zeddesaratAni",
+"src": "llm"
+},
+"وطن‌فروش": {
+"form": "وَطَن‌فُروش",
+"ph": "vatanforuS",
+"src": "llm"
+},
+"بلورشناسی": {
+"form": "بُلورشِناسی",
+"ph": "bolurSenAsi",
+"src": "llm"
+},
+"لحاف‌دوزی": {
+"form": "لَحاف‌دوزی",
+"ph": "lahAfduzi",
+"src": "llm"
+},
+"کمک‌‌داور": {
+"form": "کُمَک‌‌داوَر",
+"ph": "komakdAvar",
+"src": "llm"
+},
+"نیم‌تنابدارن": {
+"form": "نیم‌تَنابدارَن",
+"ph": "nimtanAbdAran",
+"src": "llm"
+},
+"اولتراسونوگرافی": {
+"form": "اولتراسونوگرافی",
+"ph": "?oltrAsonogrAfi",
+"src": "llm"
+},
+"نیمه‌حضوری": {
+"form": "نیمه‌حُضوری",
+"ph": "nimehozuri",
+"src": "llm"
+},
+"پاک‌باز": {
+"form": "پاک‌باز",
+"ph": "pAkbAz",
+"src": "llm"
+},
+"رعد‌و‌برق": {
+"form": "رَعد‌و‌بَرق",
+"ph": "ra?dobarq",
+"src": "llm"
+},
+"فشارشکنی": {
+"form": "فِشارشِکَنی",
+"ph": "feSArSekani",
+"src": "llm"
+},
+"رطوبی": {
+"form": "رُطوبی",
+"ph": "rotubi",
+"src": "llm"
+},
+"برعهده": {
+"form": "بَرعُهده",
+"ph": "bar?ohde",
+"src": "llm"
+},
+"دادن": {
+"form": "دادَن",
+"ph": "dAdan",
+"src": "llm"
+},
+"آرمیدیم": {
+"form": "آرمیدیم",
+"ph": "?Armidim",
+"src": "llm"
+},
+"آرمیدید": {
+"form": "آرمیدید",
+"ph": "?Armidid",
+"src": "llm"
+},
+"آرمیدند": {
+"form": "آرمیدَند",
+"ph": "?Armidand",
+"src": "llm"
+},
+"میآرمیدم": {
+"form": "میآرمیدَم",
+"ph": "mi?Armidam",
+"src": "llm"
+},
+"میآرمیدی": {
+"form": "میآرمیدی",
+"ph": "mi?Armidi",
+"src": "llm"
+},
+"میآرمیدیم": {
+"form": "میآرمیدیم",
+"ph": "mi?Armidim",
+"src": "llm"
+},
+"میآرمیدید": {
+"form": "میآرمیدید",
+"ph": "mi?Armidid",
+"src": "llm"
+},
+"میآرمیدند": {
+"form": "میآرمیدَند",
+"ph": "mi?Armidand",
+"src": "llm"
+},
+"همیآرمیدم": {
+"form": "هَمیآرمیدَم",
+"ph": "hami?Armidam",
+"src": "llm"
+},
+"همیآرمیدی": {
+"form": "هَمیآرمیدی",
+"ph": "hami?Armidi",
+"src": "llm"
+},
+"همیآرمید": {
+"form": "هَمیآرمید",
+"ph": "hami?Armid",
+"src": "llm"
+},
+"همیآرمیدیم": {
+"form": "هَمیآرمیدیم",
+"ph": "hami?Armidim",
+"src": "llm"
+},
+"همیآرمیدید": {
+"form": "هَمیآرمیدید",
+"ph": "hami?Armidid",
+"src": "llm"
+},
+"همیآرمیدند": {
+"form": "هَمیآرمیدَند",
+"ph": "hami?Armidand",
+"src": "llm"
+},
+"نمیآرمیدم": {
+"form": "نِمیآرمیدَم",
+"ph": "nemi?Armidam",
+"src": "llm"
+},
+"نمیآرمیدی": {
+"form": "نِمیآرمیدی",
+"ph": "nemi?Armidi",
+"src": "llm"
+},
+"نمیآرمیدیم": {
+"form": "نِمیآرمیدیم",
+"ph": "nemi?Armidim",
+"src": "llm"
+},
+"نمیآرمیدید": {
+"form": "نِمیآرمیدید",
+"ph": "nemi?Armidid",
+"src": "llm"
+},
+"نمیآرمیدند": {
+"form": "نِمیآرمیدَند",
+"ph": "nemi?Armidand",
+"src": "llm"
+},
+"بیارمیدم": {
+"form": "بیارمیدَم",
+"ph": "biyArmidam",
+"src": "llm"
+},
+"بیارمیدی": {
+"form": "بیارمیدی",
+"ph": "biyArmidi",
+"src": "llm"
+},
+"بیارمید": {
+"form": "بیارمید",
+"ph": "biyArmid",
+"src": "llm"
+},
+"بیارمیدیم": {
+"form": "بیارمیدیم",
+"ph": "biyArmidim",
+"src": "llm"
+},
+"بیارمیدید": {
+"form": "بیارمیدید",
+"ph": "biyArmidid",
+"src": "llm"
+},
+"بیارمیدند": {
+"form": "بیارمیدَند",
+"ph": "biyArmidand",
+"src": "llm"
+},
+"نیارمیدم": {
+"form": "نَیارمیدَم",
+"ph": "nayArmidam",
+"src": "llm"
+},
+"نیارمیدی": {
+"form": "نَیارمیدی",
+"ph": "nayArmidi",
+"src": "llm"
+},
+"نیارمید": {
+"form": "نَیارمید",
+"ph": "nayArmid",
+"src": "llm"
+},
+"نیارمیدیم": {
+"form": "نَیارمیدیم",
+"ph": "nayArmidim",
+"src": "llm"
+},
+"نیارمیدید": {
+"form": "نَیارمیدید",
+"ph": "nayArmidid",
+"src": "llm"
+},
+"نیارمیدند": {
+"form": "نَیارمیدَند",
+"ph": "nayArmidand",
+"src": "llm"
+},
+"آرمیدهام": {
+"form": "آرمیدهاَم",
+"ph": "?Armide?am",
+"src": "llm"
+},
+"آرمیدهاید": {
+"form": "آرمیدهاید",
+"ph": "?Armide?id",
+"src": "llm"
+},
+"آرمیدهاند": {
+"form": "آرمیدهاَند",
+"ph": "?Armide?and",
+"src": "llm"
+},
+"نیارمیدهام": {
+"form": "نَیارمیدهاَم",
+"ph": "nayArmide?am",
+"src": "llm"
+},
+"نیارمیدهای": {
+"form": "نَیارمیدهای",
+"ph": "nayArmide?i",
+"src": "llm"
+},
+"نیارمیدهایم": {
+"form": "نَیارمیدهایم",
+"ph": "nayArmide?im",
+"src": "llm"
+},
+"نیارمیدهاید": {
+"form": "نَیارمیدهاید",
+"ph": "nayArmide?id",
+"src": "llm"
+},
+"نیارمیدهاند": {
+"form": "نَیارمیدهاَند",
+"ph": "nayArmide?and",
+"src": "llm"
+},
+"میآرمیدهام": {
+"form": "میآرمیدهاَم",
+"ph": "mi?Armide?am",
+"src": "llm"
+},
+"میآرمیدهای": {
+"form": "میآرمیدهای",
+"ph": "mi?Armide?i",
+"src": "llm"
+},
+"میآرمیدهایم": {
+"form": "میآرمیدهایم",
+"ph": "mi?Armide?im",
+"src": "llm"
+},
+"میآرمیدهاید": {
+"form": "میآرمیدهاید",
+"ph": "mi?Armide?id",
+"src": "llm"
+},
+"میآرمیدهاند": {
+"form": "میآرمیدهاَند",
+"ph": "mi?Armide?and",
+"src": "llm"
+},
+"همیآرمیدهام": {
+"form": "هَمیآرمیدهاَم",
+"ph": "hami?Armide?am",
+"src": "llm"
+},
+"همیآرمیدهای": {
+"form": "هَمیآرمیدهای",
+"ph": "hami?Armide?i",
+"src": "llm"
+},
+"همیآرمیدهایم": {
+"form": "هَمیآرمیدهایم",
+"ph": "hami?Armide?im",
+"src": "llm"
+},
+"بیرزیدم": {
+"form": "بیرزیدَم",
+"ph": "birzidam",
+"src": "llm"
+},
+"بیرزیدی": {
+"form": "بیرزیدی",
+"ph": "birzidi",
+"src": "llm"
+},
+"بیرزید": {
+"form": "بیرزید",
+"ph": "birzid",
+"src": "llm"
+},
+"بیرزیدیم": {
+"form": "بیرزیدیم",
+"ph": "birzidim",
+"src": "llm"
+},
+"بیرزیدید": {
+"form": "بیرزیدید",
+"ph": "birzidid",
+"src": "llm"
+},
+"بیرزیدند": {
+"form": "بیرزیدَند",
+"ph": "birzidand",
+"src": "llm"
+},
+"نیرزیدیم": {
+"form": "نیرزیدیم",
+"ph": "nirzidim",
+"src": "llm"
+},
+"نیرزیدید": {
+"form": "نیرزیدید",
+"ph": "nirzidid",
+"src": "llm"
+},
+"نیرزیدند": {
+"form": "نیرزیدَند",
+"ph": "nirzidand",
+"src": "llm"
+},
+"نیرزیدهام": {
+"form": "نیرزیدهاَم",
+"ph": "nirzide?am",
+"src": "llm"
+},
+"نیرزیدهاید": {
+"form": "نیرزیدهاید",
+"ph": "nirzide?id",
+"src": "llm"
+},
+"نیرزیدهاند": {
+"form": "نیرزیدهاَند",
+"ph": "nirzide?and",
+"src": "llm"
+},
+"بیرزم": {
+"form": "بیرزَم",
+"ph": "birzam",
+"src": "llm"
+},
+"بیرزی": {
+"form": "بیرزی",
+"ph": "birzi",
+"src": "llm"
+},
+"بیرزد": {
+"form": "بیرزَد",
+"ph": "birzad",
+"src": "llm"
+},
+"بیرزیم": {
+"form": "بیرزیم",
+"ph": "birzim",
+"src": "llm"
+},
+"بیرزند": {
+"form": "بیرزَند",
+"ph": "birzand",
+"src": "llm"
+},
+"بیرز": {
+"form": "بیرز",
+"ph": "birz",
+"src": "llm"
+},
+"نیفراشتم": {
+"form": "نَیَفراشتَم",
+"ph": "nayafrAStam",
+"src": "llm"
+},
+"نیفراشتی": {
+"form": "نَیَفراشتی",
+"ph": "nayafrASti",
+"src": "llm"
+},
+"نیفراشت": {
+"form": "نَیَفراشت",
+"ph": "nayafrASt",
+"src": "llm"
+},
+"نیفراشتیم": {
+"form": "نَیَفراشتیم",
+"ph": "nayafrAStim",
+"src": "llm"
+},
+"نیفراشتید": {
+"form": "نَیَفراشتید",
+"ph": "nayafrAStid",
+"src": "llm"
+},
+"نیفراشتند": {
+"form": "نَیَفراشتَند",
+"ph": "nayafrAStand",
+"src": "llm"
+},
+"نیفراشتهام": {
+"form": "نَیَفراشتِهام",
+"ph": "nayafrASteam",
+"src": "llm"
+},
+"نیفراشتهای": {
+"form": "نَیَفراشتهای",
+"ph": "nayafrAStei",
+"src": "llm"
+},
+"نیفراشتهایم": {
+"form": "نَیَفراشتهایم",
+"ph": "nayafrASteim",
+"src": "llm"
+},
+"نیفراشتهاید": {
+"form": "نَیَفراشتهاید",
+"ph": "nayafrASteid",
+"src": "llm"
+},
+"نیفراشتهاند": {
+"form": "نَیَفراشتِهاند",
+"ph": "nayafrASteand",
+"src": "llm"
+},
+"نیفرازم": {
+"form": "نَیَفرازَم",
+"ph": "nayafrAzam",
+"src": "llm"
+},
+"نیفرازی": {
+"form": "نَیَفرازی",
+"ph": "nayafrAzi",
+"src": "llm"
+},
+"نیفرازد": {
+"form": "نَیَفرازَد",
+"ph": "nayafrAzad",
+"src": "llm"
+},
+"نیفرازیم": {
+"form": "نَیَفرازیم",
+"ph": "nayafrAzim",
+"src": "llm"
+},
+"نیفرازید": {
+"form": "نَیَفرازید",
+"ph": "nayafrAzid",
+"src": "llm"
+},
+"نیفرازند": {
+"form": "نَیَفرازَند",
+"ph": "nayafrAzand",
+"src": "llm"
+},
+"نیفراز": {
+"form": "نَیَفراز",
+"ph": "nayafrAz",
+"src": "llm"
+},
+"نیفروختم": {
+"form": "نَیَفروختَم",
+"ph": "nayafruxtam",
+"src": "llm"
+},
+"نیفروختی": {
+"form": "نَیَفروختی",
+"ph": "nayafruxti",
+"src": "llm"
+},
+"نیفروخت": {
+"form": "نَیَفروخت",
+"ph": "nayafruxt",
+"src": "llm"
+},
+"نیفروختیم": {
+"form": "نَیَفروختیم",
+"ph": "nayafruxtim",
+"src": "llm"
+},
+"نیفروختید": {
+"form": "نَیَفروختید",
+"ph": "nayafruxtid",
+"src": "llm"
+},
+"نیفروختند": {
+"form": "نَیَفروختَند",
+"ph": "nayafruxtand",
+"src": "llm"
+},
+"نیفروختهام": {
+"form": "نَیَفروختِهام",
+"ph": "nayafruxteam",
+"src": "llm"
+},
+"نیفروختهای": {
+"form": "نَیَفروختهای",
+"ph": "nayafruxtei",
+"src": "llm"
+},
+"نیفروختهایم": {
+"form": "نَیَفروختهایم",
+"ph": "nayafruxteim",
+"src": "llm"
+},
+"نیفروختهاید": {
+"form": "نَیَفروختهاید",
+"ph": "nayafruxteid",
+"src": "llm"
+},
+"نیفروختهاند": {
+"form": "نَیَفروختِهاند",
+"ph": "nayafruxteand",
+"src": "llm"
+},
+"نیفروزم": {
+"form": "نَیَفروزَم",
+"ph": "nayafruzam",
+"src": "llm"
+},
+"نیفروزی": {
+"form": "نَیَفروزی",
+"ph": "nayafruzi",
+"src": "llm"
+},
+"نیفروزد": {
+"form": "نَیَفروزَد",
+"ph": "nayafruzad",
+"src": "llm"
+},
+"نیفروزیم": {
+"form": "نَیَفروزیم",
+"ph": "nayafruzim",
+"src": "llm"
+},
+"نیفروزید": {
+"form": "نَیَفروزید",
+"ph": "nayafruzid",
+"src": "llm"
+},
+"نیفروزند": {
+"form": "نَیَفروزَند",
+"ph": "nayafruzand",
+"src": "llm"
+},
+"نیفروز": {
+"form": "نَیَفروز",
+"ph": "nayafruz",
+"src": "llm"
+},
+"نیفزودم": {
+"form": "نَیَفزودَم",
+"ph": "nayafzudam",
+"src": "llm"
+},
+"نیفزودی": {
+"form": "نَیَفزودی",
+"ph": "nayafzudi",
+"src": "llm"
+},
+"نیفزود": {
+"form": "نَیَفزود",
+"ph": "nayafzud",
+"src": "llm"
+},
+"نیفزودیم": {
+"form": "نَیَفزودیم",
+"ph": "nayafzudim",
+"src": "llm"
+},
+"نیفزودید": {
+"form": "نَیَفزودید",
+"ph": "nayafzudid",
+"src": "llm"
+},
+"نیفزودند": {
+"form": "نَیَفزودَند",
+"ph": "nayafzudand",
+"src": "llm"
+},
+"نیفزودهام": {
+"form": "نَیَفزودِهام",
+"ph": "nayafzudeam",
+"src": "llm"
+},
+"نیفزودهای": {
+"form": "نَیَفزودهای",
+"ph": "nayafzudei",
+"src": "llm"
+},
+"نیفزودهایم": {
+"form": "نَیَفزودهایم",
+"ph": "nayafzudeim",
+"src": "llm"
+},
+"نیفزودهاید": {
+"form": "نَیَفزودهاید",
+"ph": "nayafzudeid",
+"src": "llm"
+},
+"نیفزودهاند": {
+"form": "نَیَفزودِهاند",
+"ph": "nayafzudeand",
+"src": "llm"
+},
+"نیفزایم": {
+"form": "نَیَفزایَم",
+"ph": "nayafzAyam",
+"src": "llm"
+},
+"نیفزایی": {
+"form": "نَیَفزایی",
+"ph": "nayafzAyi",
+"src": "llm"
+},
+"نیفزاید": {
+"form": "نَیَفزایَد",
+"ph": "nayafzAyad",
+"src": "llm"
+},
+"نیفزاییم": {
+"form": "نَیَفزاییم",
+"ph": "nayafzAyim",
+"src": "llm"
+},
+"نیفزایید": {
+"form": "نَیَفزایید",
+"ph": "nayafzAyid",
+"src": "llm"
+},
+"نیفزایند": {
+"form": "نَیَفزایَند",
+"ph": "nayafzAyand",
+"src": "llm"
+},
+"نیفزا": {
+"form": "نَیَفزا",
+"ph": "nayafzA",
+"src": "llm"
+},
+"میفزا": {
+"form": "مَیَفزا",
+"ph": "mayafzA",
+"src": "llm"
+},
+"نیفسردم": {
+"form": "نَیَفسُردَم",
+"ph": "nayafsordam",
+"src": "llm"
+},
+"نیفسردی": {
+"form": "نَیَفسُردی",
+"ph": "nayafsordi",
+"src": "llm"
+},
+"نیفسرد": {
+"form": "نَیَفسُرد",
+"ph": "nayafsord",
+"src": "llm"
+},
+"نیفسردیم": {
+"form": "نَیَفسُردیم",
+"ph": "nayafsordim",
+"src": "llm"
+},
+"نیفسردید": {
+"form": "نَیَفسُردید",
+"ph": "nayafsordid",
+"src": "llm"
+},
+"نیفسردند": {
+"form": "نَیَفسُردَند",
+"ph": "nayafsordand",
+"src": "llm"
+},
+"نیفسردهام": {
+"form": "نَیَفسُردهاَم",
+"ph": "nayafsorde?am",
+"src": "llm"
+},
+"نیفسردهای": {
+"form": "نَیَفسُردهای",
+"ph": "nayafsorde?i",
+"src": "llm"
+},
+"نیفسردهایم": {
+"form": "نَیَفسُردهایم",
+"ph": "nayafsorde?im",
+"src": "llm"
+},
+"نیفسردهاید": {
+"form": "نَیَفسُردهاید",
+"ph": "nayafsorde?id",
+"src": "llm"
+},
+"نیفسردهاند": {
+"form": "نَیَفسُردهاَند",
+"ph": "nayafsorde?and",
+"src": "llm"
+},
+"نیفسرم": {
+"form": "نَیَفسُرَم",
+"ph": "nayafsoram",
+"src": "llm"
+},
+"نیفسری": {
+"form": "نَیَفسُری",
+"ph": "nayafsori",
+"src": "llm"
+},
+"نیفسریم": {
+"form": "نَیَفسُریم",
+"ph": "nayafsorim",
+"src": "llm"
+},
+"نیفسرید": {
+"form": "نَیَفسُرید",
+"ph": "nayafsorid",
+"src": "llm"
+},
+"نیفسرند": {
+"form": "نَیَفسُرَند",
+"ph": "nayafsorand",
+"src": "llm"
+},
+"نیفسر": {
+"form": "نَیَفسَر",
+"ph": "nayafsar",
+"src": "llm"
+},
+"میفسر": {
+"form": "مَیَفسَر",
+"ph": "mayafsar",
+"src": "llm"
+},
+"نیفشاندیم": {
+"form": "نَیَفشاندیم",
+"ph": "nayafSAndim",
+"src": "llm"
+},
+"نیفشاندید": {
+"form": "نَیَفشاندید",
+"ph": "nayafSAndid",
+"src": "llm"
+},
+"نیفشاندند": {
+"form": "نَیَفشاندَند",
+"ph": "nayafSAndand",
+"src": "llm"
+},
+"نیفشاندهام": {
+"form": "نَیَفشاندهاَم",
+"ph": "nayafSAnde?am",
+"src": "llm"
+},
+"نیفشاندهاید": {
+"form": "نَیَفشاندهاید",
+"ph": "nayafSAnde?id",
+"src": "llm"
+},
+"نیفشاندهاند": {
+"form": "نَیَفشاندهاَند",
+"ph": "nayafSAnde?and",
+"src": "llm"
+},
+"نیفکندم": {
+"form": "نَیَفکَندَم",
+"ph": "nayafkandam",
+"src": "llm"
+},
+"نیفکندی": {
+"form": "نَیَفکَندی",
+"ph": "nayafkandi",
+"src": "llm"
+},
+"نیفکند": {
+"form": "نَیَفکَند",
+"ph": "nayafkand",
+"src": "llm"
+},
+"نیفکندیم": {
+"form": "نَیَفکَندیم",
+"ph": "nayafkandim",
+"src": "llm"
+},
+"نیفکندید": {
+"form": "نَیَفکَندید",
+"ph": "nayafkandid",
+"src": "llm"
+},
+"نیفکندند": {
+"form": "نَیَفکَندَند",
+"ph": "nayafkandand",
+"src": "llm"
+},
+"نیفکندهام": {
+"form": "نَیَفکَندهاَم",
+"ph": "nayafkande?am",
+"src": "llm"
+},
+"نیفکندهای": {
+"form": "نَیَفکَندهای",
+"ph": "nayafkande?i",
+"src": "llm"
+},
+"نیفکندهایم": {
+"form": "نَیَفکَندهایم",
+"ph": "nayafkande?im",
+"src": "llm"
+},
+"نیفکندهاید": {
+"form": "نَیَفکَندهاید",
+"ph": "nayafkande?id",
+"src": "llm"
+},
+"نیفکندهاند": {
+"form": "نَیَفکَندهاَند",
+"ph": "nayafkande?and",
+"src": "llm"
+},
+"نیفکنم": {
+"form": "نَیَفکَنَم",
+"ph": "nayafkanam",
+"src": "llm"
+},
+"نیفکنی": {
+"form": "نَیَفکَنی",
+"ph": "nayafkani",
+"src": "llm"
+},
+"نیفکنیم": {
+"form": "نَیَفکَنیم",
+"ph": "nayafkanim",
+"src": "llm"
+},
+"نیفکنید": {
+"form": "نَیَفکَنید",
+"ph": "nayafkanid",
+"src": "llm"
+},
+"نیفکنند": {
+"form": "نَیَفکَنَند",
+"ph": "nayafkanand",
+"src": "llm"
+},
+"نیفکن": {
+"form": "نَیَفکَن",
+"ph": "nayafkan",
+"src": "llm"
+},
+"نینباشتم": {
+"form": "نَیَنباشتَم",
+"ph": "nayanbAStam",
+"src": "llm"
+},
+"نینباشتی": {
+"form": "نَیَنباشتی",
+"ph": "nayanbASti",
+"src": "llm"
+},
+"نینباشت": {
+"form": "نَیَنباشت",
+"ph": "nayanbASt",
+"src": "llm"
+},
+"نینباشتیم": {
+"form": "نَیَنباشتیم",
+"ph": "nayanbAStim",
+"src": "llm"
+},
+"نینباشتید": {
+"form": "نَیَنباشتید",
+"ph": "nayanbAStid",
+"src": "llm"
+},
+"نینباشتند": {
+"form": "نَیَنباشتَند",
+"ph": "nayanbAStand",
+"src": "llm"
+},
+"نینباشتهام": {
+"form": "نَیَنباشتِهام",
+"ph": "nayanbASteam",
+"src": "llm"
+},
+"نینباشتهای": {
+"form": "نَیَنباشتهای",
+"ph": "nayanbAStei",
+"src": "llm"
+},
+"نینباشتهایم": {
+"form": "نَیَنباشتهایم",
+"ph": "nayanbASteim",
+"src": "llm"
+},
+"نینباشتهاید": {
+"form": "نَیَنباشتهاید",
+"ph": "nayanbASteid",
+"src": "llm"
+},
+"نینباشتهاند": {
+"form": "نَیَنباشتِهاند",
+"ph": "nayanbASteand",
+"src": "llm"
+},
+"نینبارم": {
+"form": "نَیَنبارَم",
+"ph": "nayanbAram",
+"src": "llm"
+},
+"نینباری": {
+"form": "نَیَنباری",
+"ph": "nayanbAri",
+"src": "llm"
+},
+"نینبارد": {
+"form": "نَیَنبارَد",
+"ph": "nayanbArad",
+"src": "llm"
+},
+"نینباریم": {
+"form": "نَیَنباریم",
+"ph": "nayanbArim",
+"src": "llm"
+},
+"نینبارید": {
+"form": "نَیَنبارید",
+"ph": "nayanbArid",
+"src": "llm"
+},
+"نینبارند": {
+"form": "نَیَنبارَند",
+"ph": "nayanbArand",
+"src": "llm"
+},
+"نینبار": {
+"form": "نَیَنبار",
+"ph": "nayanbAr",
+"src": "llm"
+},
+"نیندودی": {
+"form": "نَیَندودی",
+"ph": "nayandudi",
+"src": "llm"
+},
+"نیندود": {
+"form": "نَیَندود",
+"ph": "nayandud",
+"src": "llm"
+},
+"نیندودیم": {
+"form": "نَیَندودیم",
+"ph": "nayandudim",
+"src": "llm"
+},
+"نیندودید": {
+"form": "نَیَندودید",
+"ph": "nayandudid",
+"src": "llm"
+},
+"نیندودند": {
+"form": "نَیَندودَند",
+"ph": "nayandudand",
+"src": "llm"
+},
+"نیندودهام": {
+"form": "نَیَندودهاَم",
+"ph": "nayandude?am",
+"src": "llm"
+},
+"نیندودهای": {
+"form": "نَیَندودهای",
+"ph": "nayandude?i",
+"src": "llm"
+},
+"نیندودهایم": {
+"form": "نَیَندودهایم",
+"ph": "nayandude?im",
+"src": "llm"
+},
+"نیندودهاید": {
+"form": "نَیَندودهاید",
+"ph": "nayandude?id",
+"src": "llm"
+},
+"نیندودهاند": {
+"form": "نَیَندودهاَند",
+"ph": "nayandude?and",
+"src": "llm"
+},
+"نیندایم": {
+"form": "نَیَندایَم",
+"ph": "nayandAyam",
+"src": "llm"
+},
+"نیندایی": {
+"form": "نَیَندایی",
+"ph": "nayandAyi",
+"src": "llm"
+},
+"نینداید": {
+"form": "نَیَندایَد",
+"ph": "nayandAyad",
+"src": "llm"
+},
+"نینداییم": {
+"form": "نَیَنداییم",
+"ph": "nayandAyim",
+"src": "llm"
+},
+"نیندایید": {
+"form": "نَیَندایید",
+"ph": "nayandAyid",
+"src": "llm"
+},
+"نیندایند": {
+"form": "نَیَندایَند",
+"ph": "nayandAyand",
+"src": "llm"
+},
+"نیندا": {
+"form": "نَیَندا",
+"ph": "nayandA",
+"src": "llm"
+},
+"نیندیشیدم": {
+"form": "نَیَندیشیدَم",
+"ph": "nayandiSidam",
+"src": "llm"
+},
+"نیندیشیدی": {
+"form": "نَیَندیشیدی",
+"ph": "nayandiSidi",
+"src": "llm"
+},
+"نیندیشید": {
+"form": "نَیَندیشید",
+"ph": "nayandiSid",
+"src": "llm"
+},
+"نیندیشیدیم": {
+"form": "نَیَندیشیدیم",
+"ph": "nayandiSidim",
+"src": "llm"
+},
+"نیندیشیدید": {
+"form": "نَیَندیشیدید",
+"ph": "nayandiSidid",
+"src": "llm"
+},
+"نیندیشیدند": {
+"form": "نَیَندیشیدَند",
+"ph": "nayandiSidand",
+"src": "llm"
+},
+"نیندیشیدهام": {
+"form": "نَیَندیشیدهاَم",
+"ph": "nayandiSide?am",
+"src": "llm"
+},
+"نیندیشیدهای": {
+"form": "نَیَندیشیدهای",
+"ph": "nayandiSide?i",
+"src": "llm"
+},
+"نیندیشیدهایم": {
+"form": "نَیَندیشیدهایم",
+"ph": "nayandiSide?im",
+"src": "llm"
+},
+"نیندیشیدهاید": {
+"form": "نَیَندیشیدهاید",
+"ph": "nayandiSide?id",
+"src": "llm"
+},
+"نیندیشیدهاند": {
+"form": "نَیَندیشیدهاَند",
+"ph": "nayandiSide?and",
+"src": "llm"
+},
+"نیندیشم": {
+"form": "نَیَندیشَم",
+"ph": "nayandiSam",
+"src": "llm"
+},
+"نیندیشی": {
+"form": "نَیَندیشی",
+"ph": "nayandiSi",
+"src": "llm"
+},
+"نیندیشد": {
+"form": "نَیَندیشَد",
+"ph": "nayandiSad",
+"src": "llm"
+},
+"نیندیشیم": {
+"form": "نَیَندیشیم",
+"ph": "nayandiSim",
+"src": "llm"
+},
+"نیندیشند": {
+"form": "نَیَندیشَند",
+"ph": "nayandiSand",
+"src": "llm"
+},
+"نیندیش": {
+"form": "نَیَندیش",
+"ph": "nayandiS",
+"src": "llm"
+},
+"میندیش": {
+"form": "مَیَندیش",
+"ph": "mayandiS",
+"src": "llm"
+},
+"نینگیختم": {
+"form": "نَیَنگیختَم",
+"ph": "nayangixtam",
+"src": "llm"
+},
+"نینگیختی": {
+"form": "نَیَنگیختی",
+"ph": "nayangixti",
+"src": "llm"
+},
+"نینگیخت": {
+"form": "نَیَنگیخت",
+"ph": "nayangixt",
+"src": "llm"
+},
+"نینگیختیم": {
+"form": "نَیَنگیختیم",
+"ph": "nayangixtim",
+"src": "llm"
+},
+"نینگیختید": {
+"form": "نَیَنگیختید",
+"ph": "nayangixtid",
+"src": "llm"
+},
+"نینگیختند": {
+"form": "نَیَنگیختَند",
+"ph": "nayangixtand",
+"src": "llm"
+},
+"نینگیختهام": {
+"form": "نَیَنگیختهاَم",
+"ph": "nayangixte?am",
+"src": "llm"
+},
+"نینگیختهای": {
+"form": "نینگیختهای",
+"ph": "ningixte?i",
+"src": "llm"
+},
+"نینگیختهایم": {
+"form": "نینگیختهایم",
+"ph": "ningixte?im",
+"src": "llm"
+},
+"نینگیختهاید": {
+"form": "نینگیختهاید",
+"ph": "ningixte?id",
+"src": "llm"
+},
+"نینگیختهاند": {
+"form": "نینگیختهاَند",
+"ph": "ningixte?and",
+"src": "llm"
+},
+"بینگیزم": {
+"form": "بینگیزَم",
+"ph": "bingizam",
+"src": "llm"
+},
+"بینگیزی": {
+"form": "بینگیزی",
+"ph": "bingizi",
+"src": "llm"
+},
+"بینگیزد": {
+"form": "بینگیزَد",
+"ph": "bingizad",
+"src": "llm"
+},
+"بینگیزیم": {
+"form": "بینگیزیم",
+"ph": "bingizim",
+"src": "llm"
+},
+"بینگیزید": {
+"form": "بینگیزید",
+"ph": "bingizid",
+"src": "llm"
+},
+"بینگیزند": {
+"form": "بینگیزَند",
+"ph": "bingizand",
+"src": "llm"
+},
+"نینگیزم": {
+"form": "نینگیزَم",
+"ph": "ningizam",
+"src": "llm"
+},
+"نینگیزی": {
+"form": "نینگیزی",
+"ph": "ningizi",
+"src": "llm"
+},
+"نینگیزد": {
+"form": "نینگیزَد",
+"ph": "ningizad",
+"src": "llm"
+},
+"نینگیزیم": {
+"form": "نینگیزیم",
+"ph": "ningizim",
+"src": "llm"
+},
+"نینگیزید": {
+"form": "نینگیزید",
+"ph": "ningizid",
+"src": "llm"
+},
+"نینگیزند": {
+"form": "نینگیزَند",
+"ph": "ningizand",
+"src": "llm"
+},
+"بینگیز": {
+"form": "بینگیز",
+"ph": "bingiz",
+"src": "llm"
+},
+"نینگیز": {
+"form": "نینگیز",
+"ph": "ningiz",
+"src": "llm"
+},
+"مینگیز": {
+"form": "مینگیز",
+"ph": "mingiz",
+"src": "llm"
+},
+"بیزد": {
+"form": "بیزَد",
+"ph": "bizad",
+"src": "llm"
+},
+"بیزیم": {
+"form": "بیزیم",
+"ph": "bizim",
+"src": "llm"
+},
+"بیزند": {
+"form": "بیزَند",
+"ph": "bizand",
+"src": "llm"
+},
+"میبیزم": {
+"form": "میبیزَم",
+"ph": "mibizam",
+"src": "llm"
+},
+"میبیزی": {
+"form": "میبیزی",
+"ph": "mibizi",
+"src": "llm"
+},
+"میبیزد": {
+"form": "میبیزَد",
+"ph": "mibizad",
+"src": "llm"
+},
+"میبیزیم": {
+"form": "میبیزیم",
+"ph": "mibizim",
+"src": "llm"
+},
+"میبیزند": {
+"form": "میبیزَند",
+"ph": "mibizand",
+"src": "llm"
+},
+"همیبیزم": {
+"form": "هَمیبیزَم",
+"ph": "hamibizam",
+"src": "llm"
+},
+"همیبیزد": {
+"form": "هَمیبیزَد",
+"ph": "hamibizad",
+"src": "llm"
+},
+"همیبیزیم": {
+"form": "هَمیبیزیم",
+"ph": "hamibizim",
+"src": "llm"
+},
+"همیبیزید": {
+"form": "هَمیبیزید",
+"ph": "hamibizid",
+"src": "llm"
+},
+"همیبیزند": {
+"form": "هَمیبیزَند",
+"ph": "hamibizand",
+"src": "llm"
+},
+"نمیبیزم": {
+"form": "نِمیبیزَم",
+"ph": "nemibizam",
+"src": "llm"
+},
+"نمیبیزی": {
+"form": "نِمیبیزی",
+"ph": "nemibizi",
+"src": "llm"
+},
+"نمیبیزد": {
+"form": "نِمیبیزَد",
+"ph": "nemibizad",
+"src": "llm"
+},
+"نمیبیزیم": {
+"form": "نِمیبیزیم",
+"ph": "nemibizim",
+"src": "llm"
+},
+"نمیبیزند": {
+"form": "نِمیبیزَند",
+"ph": "nemibizand",
+"src": "llm"
+},
+"ببیزم": {
+"form": "بِبیزَم",
+"ph": "bebizam",
+"src": "llm"
+},
+"ببیزی": {
+"form": "بِبیزی",
+"ph": "bebizi",
+"src": "llm"
+},
+"ببیزد": {
+"form": "بِبیزَد",
+"ph": "bebizad",
+"src": "llm"
+},
+"ببیزیم": {
+"form": "بِبیزیم",
+"ph": "bebizim",
+"src": "llm"
+},
+"ببیزید": {
+"form": "بِبیزید",
+"ph": "bebizid",
+"src": "llm"
+},
+"ببیزند": {
+"form": "بِبیزَند",
+"ph": "bebizand",
+"src": "llm"
+},
+"نبیزم": {
+"form": "نَبیزَم",
+"ph": "nabizam",
+"src": "llm"
+},
+"نبیزی": {
+"form": "نَبیزی",
+"ph": "nabizi",
+"src": "llm"
+},
+"نبیزد": {
+"form": "نَبیزَد",
+"ph": "nabizad",
+"src": "llm"
+},
+"نبیزیم": {
+"form": "نَبیزیم",
+"ph": "nabizim",
+"src": "llm"
+},
+"نبیزید": {
+"form": "نَبیزید",
+"ph": "nabizid",
+"src": "llm"
+},
+"نبیزند": {
+"form": "نَبیزَند",
+"ph": "nabizand",
+"src": "llm"
+},
+"ببیز": {
+"form": "بِبیز",
+"ph": "bebiz",
+"src": "llm"
+},
+"نبیز": {
+"form": "نَبیز",
+"ph": "nabiz",
+"src": "llm"
+},
+"مبیز": {
+"form": "مَبیز",
+"ph": "mabiz",
+"src": "llm"
+},
+"خاراندم": {
+"form": "خاراندَم",
+"ph": "xArAndam",
+"src": "llm"
+},
+"خاراندی": {
+"form": "خاراندی",
+"ph": "xArAndi",
+"src": "llm"
+},
+"خاراندیم": {
+"form": "خاراندیم",
+"ph": "xArAndim",
+"src": "llm"
+},
+"خاراندید": {
+"form": "خاراندید",
+"ph": "xArAndid",
+"src": "llm"
+},
+"خاراندند": {
+"form": "خاراندَند",
+"ph": "xArAndand",
+"src": "llm"
+},
+"میخاراندیم": {
+"form": "میخاراندیم",
+"ph": "mixArAndim",
+"src": "llm"
+},
+"میخاراندید": {
+"form": "میخاراندید",
+"ph": "mixArAndid",
+"src": "llm"
+},
+"میخاراندند": {
+"form": "میخاراندَند",
+"ph": "mixArAndand",
+"src": "llm"
+},
+"همیخاراندیم": {
+"form": "هَمیخاراندیم",
+"ph": "hamixArAndim",
+"src": "llm"
+},
+"همیخاراندید": {
+"form": "هَمیخاراندید",
+"ph": "hamixArAndid",
+"src": "llm"
+},
+"همیخاراندند": {
+"form": "هَمیخاراندَند",
+"ph": "hamixArAndand",
+"src": "llm"
+},
+"نمیخاراندیم": {
+"form": "نِمیخاراندیم",
+"ph": "nemixArAndim",
+"src": "llm"
+},
+"نمیخاراندید": {
+"form": "نِمیخاراندید",
+"ph": "nemixArAndid",
+"src": "llm"
+},
+"نمیخاراندند": {
+"form": "نِمیخاراندَند",
+"ph": "nemixArAndand",
+"src": "llm"
+},
+"بخاراندیم": {
+"form": "بِخاراندیم",
+"ph": "bexArAndim",
+"src": "llm"
+},
+"بخاراندید": {
+"form": "بِخاراندید",
+"ph": "bexArAndid",
+"src": "llm"
+},
+"بخاراندند": {
+"form": "بِخاراندَند",
+"ph": "bexArAndand",
+"src": "llm"
+},
+"نخاراندیم": {
+"form": "نَخاراندیم",
+"ph": "naxArAndim",
+"src": "llm"
+},
+"نخاراندید": {
+"form": "نَخاراندید",
+"ph": "naxArAndid",
+"src": "llm"
+},
+"نخاراندند": {
+"form": "نَخاراندَند",
+"ph": "naxArAndand",
+"src": "llm"
+},
+"خاراندهام": {
+"form": "خاراندهاَم",
+"ph": "xArAnde?am",
+"src": "llm"
+},
+"خاراندهای": {
+"form": "خاراندهای",
+"ph": "xArAnde?i",
+"src": "llm"
+},
+"خاراندهایم": {
+"form": "خاراندهایم",
+"ph": "xArAnde?im",
+"src": "llm"
+},
+"خاراندهاید": {
+"form": "خاراندهاید",
+"ph": "xArAnde?id",
+"src": "llm"
+},
+"خاراندهاند": {
+"form": "خاراندهاَند",
+"ph": "xArAnde?and",
+"src": "llm"
+},
+"نخاراندهام": {
+"form": "نَخاراندهاَم",
+"ph": "naxArAnde?am",
+"src": "llm"
+},
+"نخاراندهاید": {
+"form": "نَخاراندهاید",
+"ph": "naxArAnde?id",
+"src": "llm"
+},
+"نخاراندهاند": {
+"form": "نَخاراندهاَند",
+"ph": "naxArAnde?and",
+"src": "llm"
+},
+"میخاراندهام": {
+"form": "میخاراندهاَم",
+"ph": "mixArAnde?am",
+"src": "llm"
+},
+"میخاراندهاید": {
+"form": "میخاراندهاید",
+"ph": "mixArAnde?id",
+"src": "llm"
+},
+"میخاراندهاند": {
+"form": "میخاراندهاَند",
+"ph": "mixArAnde?and",
+"src": "llm"
+},
+"همیخاراندهام": {
+"form": "هَمیخاراندهاَم",
+"ph": "hamixArAnde?am",
+"src": "llm"
+},
+"همیخاراندهاید": {
+"form": "هَمیخاراندهاید",
+"ph": "hamixArAnde?id",
+"src": "llm"
+},
+"همیخاراندهاند": {
+"form": "هَمیخاراندهاَند",
+"ph": "hamixArAnde?and",
+"src": "llm"
+},
+"نمیخاراندهام": {
+"form": "نِمیخاراندهاَم",
+"ph": "nemixArAnde?am",
+"src": "llm"
+},
+"نمیخاراندهاید": {
+"form": "نِمیخاراندهاید",
+"ph": "nemixArAnde?id",
+"src": "llm"
+},
+"نمیخاراندهاند": {
+"form": "نِمیخاراندهاَند",
+"ph": "nemixArAnde?and",
+"src": "llm"
+},
+"رویانیدیم": {
+"form": "رویانیدیم",
+"ph": "ruyAnidim",
+"src": "llm"
+},
+"رویانیدید": {
+"form": "رویانیدید",
+"ph": "ruyAnidid",
+"src": "llm"
+},
+"رویانیدند": {
+"form": "رویانیدَند",
+"ph": "ruyAnidand",
+"src": "llm"
+},
+"میرویانیدیم": {
+"form": "میرویانیدیم",
+"ph": "miruyAnidim",
+"src": "llm"
+},
+"میرویانیدید": {
+"form": "میرویانیدید",
+"ph": "miruyAnidid",
+"src": "llm"
+},
+"میرویانیدند": {
+"form": "میرویانیدَند",
+"ph": "miruyAnidand",
+"src": "llm"
+},
+"همیرویانیدیم": {
+"form": "هَمیرویانیدیم",
+"ph": "hamiruyAnidim",
+"src": "llm"
+},
+"همیرویانیدید": {
+"form": "هَمیرویانیدید",
+"ph": "hamiruyAnidid",
+"src": "llm"
+},
+"همیرویانیدند": {
+"form": "هَمیرویانیدَند",
+"ph": "hamiruyAnidand",
+"src": "llm"
+},
+"نمیرویانیدیم": {
+"form": "نِمیرویانیدیم",
+"ph": "nemiruyAnidim",
+"src": "llm"
+},
+"نمیرویانیدید": {
+"form": "نِمیرویانیدید",
+"ph": "nemiruyAnidid",
+"src": "llm"
+},
+"نمیرویانیدند": {
+"form": "نِمیرویانیدَند",
+"ph": "nemiruyAnidand",
+"src": "llm"
+},
+"برویانیدیم": {
+"form": "بِرویانیدیم",
+"ph": "beruyAnidim",
+"src": "llm"
+},
+"برویانیدید": {
+"form": "بِرویانیدید",
+"ph": "beruyAnidid",
+"src": "llm"
+},
+"برویانیدند": {
+"form": "بِرویانیدَند",
+"ph": "beruyAnidand",
+"src": "llm"
+},
+"نرویانیدیم": {
+"form": "نَرویانیدیم",
+"ph": "naruyAnidim",
+"src": "llm"
+},
+"نرویانیدید": {
+"form": "نَرویانیدید",
+"ph": "naruyAnidid",
+"src": "llm"
+},
+"نرویانیدند": {
+"form": "نَرویانیدَند",
+"ph": "naruyAnidand",
+"src": "llm"
+},
+"رویانیدهام": {
+"form": "رویانیدهاَم",
+"ph": "ruyAnide?am",
+"src": "llm"
+},
+"رویانیدهاید": {
+"form": "رویانیدهاید",
+"ph": "ruyAnide?id",
+"src": "llm"
+},
+"رویانیدهاند": {
+"form": "رویانیدهاَند",
+"ph": "ruyAnide?and",
+"src": "llm"
+},
+"نرویانیدهام": {
+"form": "نَرویانیدهاَم",
+"ph": "naruyAnide?am",
+"src": "llm"
+},
+"نرویانیدهاید": {
+"form": "نَرویانیدهاید",
+"ph": "naruyAnide?id",
+"src": "llm"
+},
+"نرویانیدهاند": {
+"form": "نَرویانیدهاَند",
+"ph": "naruyAnide?and",
+"src": "llm"
+},
+"میرویانیدهام": {
+"form": "میرویانیدهاَم",
+"ph": "miruyAnide?am",
+"src": "llm"
+},
+"میرویانیدهاید": {
+"form": "میرویانیدهاید",
+"ph": "miruyAnide?id",
+"src": "llm"
+},
+"میرویانیدهاند": {
+"form": "میرویانیدهاَند",
+"ph": "miruyAnide?and",
+"src": "llm"
+},
+"همیرویانیدهام": {
+"form": "هَمیرویانیدهاَم",
+"ph": "hamiruyAnide?am",
+"src": "llm"
+},
+"همیرویانیدهاید": {
+"form": "هَمیرویانیدهاید",
+"ph": "hamiruyAnide?id",
+"src": "llm"
+},
+"همیرویانیدهاند": {
+"form": "هَمیرویانیدهاَند",
+"ph": "hamiruyAnide?and",
+"src": "llm"
+},
+"نمیرویانیدهام": {
+"form": "نِمیرویانیدهاَم",
+"ph": "nemiruyAnide?am",
+"src": "llm"
+},
+"نمیرویانیدهاید": {
+"form": "نِمیرویانیدهاید",
+"ph": "nemiruyAnide?id",
+"src": "llm"
+},
+"نمیرویانیدهاند": {
+"form": "نِمیرویانیدهاَند",
+"ph": "nemiruyAnide?and",
+"src": "llm"
+},
+"فرهیختیم": {
+"form": "فَرهیختیم",
+"ph": "farhixtim",
+"src": "llm"
+},
+"فرهیختید": {
+"form": "فَرهیختید",
+"ph": "farhixtid",
+"src": "llm"
+},
+"فرهیختند": {
+"form": "فَرهیختَند",
+"ph": "farhixtand",
+"src": "llm"
+},
+"میفرهیختم": {
+"form": "میفَرهیختَم",
+"ph": "mifarhixtam",
+"src": "llm"
+},
+"میفرهیختی": {
+"form": "میفَرهیختی",
+"ph": "mifarhixti",
+"src": "llm"
+},
+"میفرهیختیم": {
+"form": "میفَرهیختیم",
+"ph": "mifarhixtim",
+"src": "llm"
+},
+"میفرهیختید": {
+"form": "میفَرهیختید",
+"ph": "mifarhixtid",
+"src": "llm"
+},
+"میفرهیختند": {
+"form": "میفَرهیختَند",
+"ph": "mifarhixtand",
+"src": "llm"
+},
+"همیفرهیختم": {
+"form": "هَمیفَرهیختَم",
+"ph": "hamifarhixtam",
+"src": "llm"
+},
+"همیفرهیختی": {
+"form": "هَمیفَرهیختی",
+"ph": "hamifarhixti",
+"src": "llm"
+},
+"همیفرهیخت": {
+"form": "هَمیفَرهیخت",
+"ph": "hamifarhixt",
+"src": "llm"
+},
+"همیفرهیختیم": {
+"form": "هَمیفَرهیختیم",
+"ph": "hamifarhixtim",
+"src": "llm"
+},
+"همیفرهیختید": {
+"form": "هَمیفَرهیختید",
+"ph": "hamifarhixtid",
+"src": "llm"
+},
+"همیفرهیختند": {
+"form": "هَمیفَرهیختَند",
+"ph": "hamifarhixtand",
+"src": "llm"
+},
+"نمیفرهیختم": {
+"form": "نِمیفَرهیختَم",
+"ph": "nemifarhixtam",
+"src": "llm"
+},
+"نمیفرهیختی": {
+"form": "نِمیفَرهیختی",
+"ph": "nemifarhixti",
+"src": "llm"
+},
+"نمیفرهیختیم": {
+"form": "نِمیفَرهیختیم",
+"ph": "nemifarhixtim",
+"src": "llm"
+},
+"نمیفرهیختید": {
+"form": "نِمیفَرهیختید",
+"ph": "nemifarhixtid",
+"src": "llm"
+},
+"نمیفرهیختند": {
+"form": "نِمیفَرهیختَند",
+"ph": "nemifarhixtand",
+"src": "llm"
+},
+"بفرهیختم": {
+"form": "بِفَرهیختَم",
+"ph": "befarhixtam",
+"src": "llm"
+},
+"بفرهیختی": {
+"form": "بِفَرهیختی",
+"ph": "befarhixti",
+"src": "llm"
+},
+"بفرهیخت": {
+"form": "بِفَرهیخت",
+"ph": "befarhixt",
+"src": "llm"
+},
+"بفرهیختیم": {
+"form": "بِفَرهیختیم",
+"ph": "befarhixtim",
+"src": "llm"
+},
+"بفرهیختید": {
+"form": "بِفَرهیختید",
+"ph": "befarhixtid",
+"src": "llm"
+},
+"بفرهیختند": {
+"form": "بِفَرهیختَند",
+"ph": "befarhixtand",
+"src": "llm"
+},
+"نفرهیختم": {
+"form": "نَفَرهیختَم",
+"ph": "nafarhixtam",
+"src": "llm"
+},
+"نفرهیختی": {
+"form": "نَفَرهیختی",
+"ph": "nafarhixti",
+"src": "llm"
+},
+"نفرهیخت": {
+"form": "نَفَرهیخت",
+"ph": "nafarhixt",
+"src": "llm"
+},
+"نفرهیختیم": {
+"form": "نَفَرهیختیم",
+"ph": "nafarhixtim",
+"src": "llm"
+},
+"نفرهیختید": {
+"form": "نَفَرهیختید",
+"ph": "nafarhixtid",
+"src": "llm"
+},
+"نفرهیختند": {
+"form": "نَفَرهیختَند",
+"ph": "nafarhixtand",
+"src": "llm"
+},
+"فرهیختهام": {
+"form": "فَرهیختِهام",
+"ph": "farhixteam",
+"src": "llm"
+},
+"فرهیختهاید": {
+"form": "فَرهیختهاید",
+"ph": "farhixteid",
+"src": "llm"
+},
+"فرهیختهاند": {
+"form": "فَرهیختِهاند",
+"ph": "farhixteand",
+"src": "llm"
+},
+"نفرهیختهام": {
+"form": "نَفَرهیختِهام",
+"ph": "nafarhixteam",
+"src": "llm"
+},
+"نفرهیختهای": {
+"form": "نَفَرهیختهای",
+"ph": "nafarhixtei",
+"src": "llm"
+},
+"نفرهیختهایم": {
+"form": "نَفَرهیختهایم",
+"ph": "nafarhixteim",
+"src": "llm"
+},
+"نفرهیختهاید": {
+"form": "نَفَرهیختهاید",
+"ph": "nafarhixteid",
+"src": "llm"
+},
+"نفرهیختهاند": {
+"form": "نَفَرهیختِهاند",
+"ph": "nafarhixteand",
+"src": "llm"
+},
+"میفرهیختهام": {
+"form": "میفَرهیختِهام",
+"ph": "mifarhixteam",
+"src": "llm"
+},
+"میفرهیختهای": {
+"form": "میفَرهیختهای",
+"ph": "mifarhixtei",
+"src": "llm"
+},
+"میفرهیختهایم": {
+"form": "میفَرهیختهایم",
+"ph": "mifarhixteim",
+"src": "llm"
+},
+"میفرهیختهاید": {
+"form": "میفَرهیختهاید",
+"ph": "mifarhixteid",
+"src": "llm"
+},
+"میفرهیختهاند": {
+"form": "میفَرهیختِهاند",
+"ph": "mifarhixteand",
+"src": "llm"
+},
+"همیفرهیختهام": {
+"form": "هَمیفَرهیختِهام",
+"ph": "hamifarhixteam",
+"src": "llm"
+},
+"همیفرهیختهای": {
+"form": "هَمیفَرهیختهای",
+"ph": "hamifarhixtei",
+"src": "llm"
+},
+"همیفرهیختهایم": {
+"form": "هَمیفَرهیختهایم",
+"ph": "hamifarhixteim",
+"src": "llm"
+},
+"همیفرهیختهاید": {
+"form": "هَمیفَرهیختهاید",
+"ph": "hamifarhixteid",
+"src": "llm"
+},
+"همیفرهیختهاند": {
+"form": "هَمیفَرهیختِهاند",
+"ph": "hamifarhixteand",
+"src": "llm"
+},
+"نمیفرهیختهام": {
+"form": "نِمیفَرهیختِهام",
+"ph": "nemifarhixteam",
+"src": "llm"
+},
+"نمیفرهیختهای": {
+"form": "نِمیفَرهیختهای",
+"ph": "nemifarhixtei",
+"src": "llm"
+},
+"نمیفرهیختهایم": {
+"form": "نِمیفَرهیختهایم",
+"ph": "nemifarhixteim",
+"src": "llm"
+},
+"نمیفرهیختهاید": {
+"form": "نِمیفَرهیختهاید",
+"ph": "nemifarhixteid",
+"src": "llm"
+},
+"نمیفرهیختهاند": {
+"form": "نِمیفَرهیختِهاند",
+"ph": "nemifarhixteand",
+"src": "llm"
+},
+"نهنبم": {
+"form": "نَهَنبَم",
+"ph": "nahanbam",
+"src": "llm"
+},
+"نهنبی": {
+"form": "نَهَنبی",
+"ph": "nahanbi",
+"src": "llm"
+},
+"نهنبد": {
+"form": "نَهَنبَد",
+"ph": "nahanbad",
+"src": "llm"
+},
+"نهنبیم": {
+"form": "نَهَنبیم",
+"ph": "nahanbim",
+"src": "llm"
+},
+"نهنبید": {
+"form": "نَهَنبید",
+"ph": "nahanbid",
+"src": "llm"
+},
+"نهنبند": {
+"form": "نَهَنبَند",
+"ph": "nahanband",
+"src": "llm"
+},
+"مینهنبم": {
+"form": "مینَهَنبَم",
+"ph": "minahanbam",
+"src": "llm"
+},
+"مینهنبی": {
+"form": "مینَهَنبی",
+"ph": "minahanbi",
+"src": "llm"
+},
+"مینهنبد": {
+"form": "مینَهَنبَد",
+"ph": "minahanbad",
+"src": "llm"
+},
+"مینهنبیم": {
+"form": "مینَهَنبیم",
+"ph": "minahanbim",
+"src": "llm"
+},
+"مینهنبید": {
+"form": "مینَهَنبید",
+"ph": "minahanbid",
+"src": "llm"
+},
+"مینهنبند": {
+"form": "مینَهَنبَند",
+"ph": "minahanband",
+"src": "llm"
+},
+"همینهنبم": {
+"form": "هَمینَهَنبَم",
+"ph": "haminahanbam",
+"src": "llm"
+},
+"همینهنبی": {
+"form": "هَمینَهَنبی",
+"ph": "haminahanbi",
+"src": "llm"
+},
+"همینهنبد": {
+"form": "هَمینَهَنبَد",
+"ph": "haminahanbad",
+"src": "llm"
+},
+"همینهنبیم": {
+"form": "هَمینَهَنبیم",
+"ph": "haminahanbim",
+"src": "llm"
+},
+"همینهنبید": {
+"form": "هَمینَهَنبید",
+"ph": "haminahanbid",
+"src": "llm"
+},
+"همینهنبند": {
+"form": "هَمینَهَنبَند",
+"ph": "haminahanband",
+"src": "llm"
+},
+"نمینهنبم": {
+"form": "نِمینَهَنبَم",
+"ph": "neminahanbam",
+"src": "llm"
+},
+"نمینهنبی": {
+"form": "نِمینَهَنبی",
+"ph": "neminahanbi",
+"src": "llm"
+},
+"نمینهنبد": {
+"form": "نِمینَهَنبَد",
+"ph": "neminahanbad",
+"src": "llm"
+},
+"نمینهنبیم": {
+"form": "نِمینَهَنبیم",
+"ph": "neminahanbim",
+"src": "llm"
+},
+"نمینهنبید": {
+"form": "نِمینَهَنبید",
+"ph": "neminahanbid",
+"src": "llm"
+},
+"نمینهنبند": {
+"form": "نِمینَهَنبَند",
+"ph": "neminahanband",
+"src": "llm"
+},
+"بنهنبم": {
+"form": "بِنَهَنبَم",
+"ph": "benahanbam",
+"src": "llm"
+},
+"بنهنبی": {
+"form": "بِنَهَنبی",
+"ph": "benahanbi",
+"src": "llm"
+},
+"بنهنبد": {
+"form": "بِنَهَنبَد",
+"ph": "benahanbad",
+"src": "llm"
+},
+"بنهنبیم": {
+"form": "بِنَهَنبیم",
+"ph": "benahanbim",
+"src": "llm"
+},
+"بنهنبید": {
+"form": "بِنَهَنبید",
+"ph": "benahanbid",
+"src": "llm"
+},
+"بنهنبند": {
+"form": "بِنَهَنبَند",
+"ph": "benahanband",
+"src": "llm"
+},
+"ننهنبم": {
+"form": "نَنَهَنبَم",
+"ph": "nanahanbam",
+"src": "llm"
+},
+"ننهنبی": {
+"form": "نَنَهَنبی",
+"ph": "nanahanbi",
+"src": "llm"
+},
+"ننهنبد": {
+"form": "نَنَهَنبَد",
+"ph": "nanahanbad",
+"src": "llm"
+},
+"ننهنبیم": {
+"form": "نَنَهَنبیم",
+"ph": "nanahanbim",
+"src": "llm"
+},
+"ننهنبید": {
+"form": "نَنَهَنبید",
+"ph": "nanahanbid",
+"src": "llm"
+},
+"ننهنبند": {
+"form": "نَنَهَنبَند",
+"ph": "nanahanband",
+"src": "llm"
+},
+"بنهنب": {
+"form": "بِنَهَنب",
+"ph": "benahanb",
+"src": "llm"
+},
+"ننهنب": {
+"form": "نَنَهَنب",
+"ph": "nanahanb",
+"src": "llm"
+},
+"منهنب": {
+"form": "مَنَهَنب",
+"ph": "manahanb",
+"src": "llm"
+},
+"هشتید": {
+"form": "هِشتید",
+"ph": "heStid",
+"src": "llm"
+},
+"هشتند": {
+"form": "هِشتَند",
+"ph": "heStand",
+"src": "llm"
+},
+"میهشتیم": {
+"form": "میهِشتیم",
+"ph": "miheStim",
+"src": "llm"
+},
+"میهشتید": {
+"form": "میهِشتید",
+"ph": "miheStid",
+"src": "llm"
+},
+"میهشتند": {
+"form": "میهِشتَند",
+"ph": "miheStand",
+"src": "llm"
+},
+"همیهشتم": {
+"form": "هَمیهِشتَم",
+"ph": "hamiheStam",
+"src": "llm"
+},
+"همیهشتی": {
+"form": "هَمیهِشتی",
+"ph": "hamiheSti",
+"src": "llm"
+},
+"همیهشت": {
+"form": "هَمیهِشت",
+"ph": "hamiheSt",
+"src": "llm"
+},
+"همیهشتیم": {
+"form": "هَمیهِشتیم",
+"ph": "hamiheStim",
+"src": "llm"
+},
+"همیهشتید": {
+"form": "هَمیهِشتید",
+"ph": "hamiheStid",
+"src": "llm"
+},
+"همیهشتند": {
+"form": "هَمیهِشتَند",
+"ph": "hamiheStand",
+"src": "llm"
+},
+"نمیهشتیم": {
+"form": "نِمیهِشتیم",
+"ph": "nemiheStim",
+"src": "llm"
+},
+"نمیهشتید": {
+"form": "نِمیهِشتید",
+"ph": "nemiheStid",
+"src": "llm"
+},
+"نمیهشتند": {
+"form": "نِمیهِشتَند",
+"ph": "nemiheStand",
+"src": "llm"
+},
+"بهشتید": {
+"form": "بِهِشتید",
+"ph": "beheStid",
+"src": "llm"
+},
+"بهشتند": {
+"form": "بِهِشتَند",
+"ph": "beheStand",
+"src": "llm"
+},
+"نهشتیم": {
+"form": "نَهِشتیم",
+"ph": "naheStim",
+"src": "llm"
+},
+"نهشتید": {
+"form": "نَهِشتید",
+"ph": "naheStid",
+"src": "llm"
+},
+"نهشتند": {
+"form": "نَهِشتَند",
+"ph": "naheStand",
+"src": "llm"
+},
+"هشتهام": {
+"form": "هِشتهاَم",
+"ph": "heSte?am",
+"src": "llm"
+},
+"هشتهاید": {
+"form": "هِشتهاید",
+"ph": "heSte?id",
+"src": "llm"
+},
+"هشتهاند": {
+"form": "هِشتهاَند",
+"ph": "heSte?and",
+"src": "llm"
+},
+"نهشتهام": {
+"form": "نَهِشتهاَم",
+"ph": "naheSte?am",
+"src": "llm"
+},
+"نهشتهاید": {
+"form": "نَهِشتهاید",
+"ph": "naheSte?id",
+"src": "llm"
+},
+"نهشتهاند": {
+"form": "نَهِشتهاَند",
+"ph": "naheSte?and",
+"src": "llm"
+},
+"میهشتهام": {
+"form": "میهِشتهاَم",
+"ph": "miheSte?am",
+"src": "llm"
+},
+"میهشتهای": {
+"form": "میهِشتهای",
+"ph": "miheSte?i",
+"src": "llm"
+},
+"میهشتهایم": {
+"form": "میهِشتهایم",
+"ph": "miheSte?im",
+"src": "llm"
+},
+"میهشتهاید": {
+"form": "میهِشتهاید",
+"ph": "miheSte?id",
+"src": "llm"
+},
+"میهشتهاند": {
+"form": "میهِشتهاَند",
+"ph": "miheSte?and",
+"src": "llm"
+},
+"همیهشتهام": {
+"form": "هَمیهِشتهاَم",
+"ph": "hamiheSte?am",
+"src": "llm"
+},
+"همیهشتهای": {
+"form": "هَمیهِشتهای",
+"ph": "hamiheSte?i",
+"src": "llm"
+},
+"همیهشتهایم": {
+"form": "هَمیهِشتهایم",
+"ph": "hamiheSte?im",
+"src": "llm"
+},
+"همیهشتهاید": {
+"form": "هَمیهِشتهاید",
+"ph": "hamiheSte?id",
+"src": "llm"
+},
+"همیهشتهاند": {
+"form": "هَمیهِشتهاَند",
+"ph": "hamiheSte?and",
+"src": "llm"
+},
+"نمیهشتهام": {
+"form": "نِمیهِشتهاَم",
+"ph": "nemiheSte?am",
+"src": "llm"
+},
+"نمیهشتهای": {
+"form": "نِمیهِشتهای",
+"ph": "nemiheSte?i",
+"src": "llm"
+},
+"نمیهشتهایم": {
+"form": "نِمیهِشتهایم",
+"ph": "nemiheSte?im",
+"src": "llm"
+},
+"نمیهشتهاید": {
+"form": "نِمیهِشتهاید",
+"ph": "nemiheSte?id",
+"src": "llm"
+},
+"نمیهشتهاند": {
+"form": "نِمیهِشتهاَند",
+"ph": "nemiheSte?and",
+"src": "llm"
+},
+"پیچانیدیم": {
+"form": "پیچانیدیم",
+"ph": "piCAnidim",
+"src": "llm"
+},
+"پیچانیدید": {
+"form": "پیچانیدید",
+"ph": "piCAnidid",
+"src": "llm"
+},
+"پیچانیدند": {
+"form": "پیچانیدَند",
+"ph": "piCAnidand",
+"src": "llm"
+},
+"میپیچانیدیم": {
+"form": "میپیچانیدیم",
+"ph": "mipiCAnidim",
+"src": "llm"
+},
+"میپیچانیدید": {
+"form": "میپیچانیدید",
+"ph": "mipiCAnidid",
+"src": "llm"
+},
+"میپیچانیدند": {
+"form": "میپیچانیدَند",
+"ph": "mipiCAnidand",
+"src": "llm"
+},
+"همیپیچانیدیم": {
+"form": "هَمیپیچانیدیم",
+"ph": "hamipiCAnidim",
+"src": "llm"
+},
+"همیپیچانیدید": {
+"form": "هَمیپیچانیدید",
+"ph": "hamipiCAnidid",
+"src": "llm"
+},
+"همیپیچانیدند": {
+"form": "هَمیپیچانیدَند",
+"ph": "hamipiCAnidand",
+"src": "llm"
+},
+"نمیپیچانیدیم": {
+"form": "نِمیپیچانیدیم",
+"ph": "nemipiCAnidim",
+"src": "llm"
+},
+"نمیپیچانیدید": {
+"form": "نِمیپیچانیدید",
+"ph": "nemipiCAnidid",
+"src": "llm"
+},
+"نمیپیچانیدند": {
+"form": "نِمیپیچانیدَند",
+"ph": "nemipiCAnidand",
+"src": "llm"
+},
+"بپیچانیدیم": {
+"form": "بِپیچانیدیم",
+"ph": "bepiCAnidim",
+"src": "llm"
+},
+"بپیچانیدید": {
+"form": "بِپیچانیدید",
+"ph": "bepiCAnidid",
+"src": "llm"
+},
+"بپیچانیدند": {
+"form": "بِپیچانیدَند",
+"ph": "bepiCAnidand",
+"src": "llm"
+},
+"نپیچانیدیم": {
+"form": "نَپیچانیدیم",
+"ph": "napiCAnidim",
+"src": "llm"
+},
+"نپیچانیدید": {
+"form": "نَپیچانیدید",
+"ph": "napiCAnidid",
+"src": "llm"
+},
+"نپیچانیدند": {
+"form": "نَپیچانیدَند",
+"ph": "napiCAnidand",
+"src": "llm"
+},
+"پیچانیدهام": {
+"form": "پیچانیدهاَم",
+"ph": "piCAnide?am",
+"src": "llm"
+},
+"پیچانیدهاید": {
+"form": "پیچانیدهاید",
+"ph": "piCAnide?id",
+"src": "llm"
+},
+"پیچانیدهاند": {
+"form": "پیچانیدهاَند",
+"ph": "piCAnide?and",
+"src": "llm"
+},
+"نپیچانیدهام": {
+"form": "نَپیچانیدهاَم",
+"ph": "napiCAnide?am",
+"src": "llm"
+},
+"نپیچانیدهاید": {
+"form": "نَپیچانیدهاید",
+"ph": "napiCAnide?id",
+"src": "llm"
+},
+"نپیچانیدهاند": {
+"form": "نَپیچانیدهاَند",
+"ph": "napiCAnide?and",
+"src": "llm"
+},
+"میپیچانیدهام": {
+"form": "میپیچانیدهاَم",
+"ph": "mipiCAnide?am",
+"src": "llm"
+},
+"میپیچانیدهاید": {
+"form": "میپیچانیدهاید",
+"ph": "mipiCAnide?id",
+"src": "llm"
+},
+"میپیچانیدهاند": {
+"form": "میپیچانیدهاَند",
+"ph": "mipiCAnide?and",
+"src": "llm"
+},
+"همیپیچانیدهام": {
+"form": "هَمیپیچانیدهاَم",
+"ph": "hamipiCAnide?am",
+"src": "llm"
+},
+"همیپیچانیدهاید": {
+"form": "هَمیپیچانیدهاید",
+"ph": "hamipiCAnide?id",
+"src": "llm"
+},
+"همیپیچانیدهاند": {
+"form": "هَمیپیچانیدهاَند",
+"ph": "hamipiCAnide?and",
+"src": "llm"
+},
+"نمیپیچانیدهام": {
+"form": "نِمیپیچانیدهاَم",
+"ph": "nemipiCAnide?am",
+"src": "llm"
+},
+"نمیپیچانیدهاید": {
+"form": "نِمیپیچانیدهاید",
+"ph": "nemipiCAnide?id",
+"src": "llm"
+},
+"نمیپیچانیدهاند": {
+"form": "نِمیپیچانیدهاَند",
+"ph": "nemipiCAnide?and",
+"src": "llm"
+},
+"نیفگندم": {
+"form": "نَیَفگَندَم",
+"ph": "nayafgandam",
+"src": "llm"
+},
+"نیفگندی": {
+"form": "نَیَفگَندی",
+"ph": "nayafgandi",
+"src": "llm"
+},
+"نیفگند": {
+"form": "نَیَفگَند",
+"ph": "nayafgand",
+"src": "llm"
+},
+"نیفگندیم": {
+"form": "نَیَفگَندیم",
+"ph": "nayafgandim",
+"src": "llm"
+},
+"نیفگندید": {
+"form": "نَیَفگَندید",
+"ph": "nayafgandid",
+"src": "llm"
+},
+"نیفگندند": {
+"form": "نَیَفگَندَند",
+"ph": "nayafgandand",
+"src": "llm"
+},
+"نیفگندهام": {
+"form": "نَیَفگَندهاَم",
+"ph": "nayafgande?am",
+"src": "llm"
+},
+"نیفگندهای": {
+"form": "نَیَفگَندهای",
+"ph": "nayafgande?i",
+"src": "llm"
+},
+"نیفگندهایم": {
+"form": "نَیَفگَندهایم",
+"ph": "nayafgande?im",
+"src": "llm"
+},
+"نیفگندهاید": {
+"form": "نَیَفگَندهاید",
+"ph": "nayafgande?id",
+"src": "llm"
+},
+"نیفگندهاند": {
+"form": "نَیَفگَندهاَند",
+"ph": "nayafgande?and",
+"src": "llm"
+},
+"بینگیزاندم": {
+"form": "بینگیزاندَم",
+"ph": "bingizAndam",
+"src": "llm"
+},
+"بینگیزاندی": {
+"form": "بینگیزاندی",
+"ph": "bingizAndi",
+"src": "llm"
+},
+"بینگیزاند": {
+"form": "بینگیزاند",
+"ph": "bingizAnd",
+"src": "llm"
+},
+"بینگیزاندیم": {
+"form": "بینگیزاندیم",
+"ph": "bingizAndim",
+"src": "llm"
+},
+"بینگیزاندید": {
+"form": "بینگیزاندید",
+"ph": "bingizAndid",
+"src": "llm"
+},
+"بینگیزاندند": {
+"form": "بینگیزاندَند",
+"ph": "bingizAndand",
+"src": "llm"
+},
+"نینگیزاندم": {
+"form": "نینگیزاندَم",
+"ph": "ningizAndam",
+"src": "llm"
+},
+"نینگیزاندی": {
+"form": "نینگیزاندی",
+"ph": "ningizAndi",
+"src": "llm"
+},
+"نینگیزاند": {
+"form": "نینگیزاند",
+"ph": "ningizAnd",
+"src": "llm"
+},
+"نینگیزاندیم": {
+"form": "نینگیزاندیم",
+"ph": "ningizAndim",
+"src": "llm"
+},
+"نینگیزاندید": {
+"form": "نینگیزاندید",
+"ph": "ningizAndid",
+"src": "llm"
+},
+"نینگیزاندند": {
+"form": "نینگیزاندَند",
+"ph": "ningizAndand",
+"src": "llm"
+},
+"نینگیزاندهام": {
+"form": "نینگیزاندهاَم",
+"ph": "ningizAnde?am",
+"src": "llm"
+},
+"نینگیزاندهای": {
+"form": "نینگیزاندهای",
+"ph": "ningizAnde?i",
+"src": "llm"
+},
+"نینگیزاندهایم": {
+"form": "نینگیزاندهایم",
+"ph": "ningizAnde?im",
+"src": "llm"
+},
+"نینگیزاندهاید": {
+"form": "نینگیزاندهاید",
+"ph": "ningizAnde?id",
+"src": "llm"
+},
+"نینگیزاندهاند": {
+"form": "نینگیزاندهاَند",
+"ph": "ningizAnde?and",
+"src": "llm"
+},
+"بینگیزانم": {
+"form": "بینگیزانَم",
+"ph": "bingizAnam",
+"src": "llm"
+},
+"بینگیزانی": {
+"form": "بینگیزانی",
+"ph": "bingizAni",
+"src": "llm"
+},
+"بینگیزانیم": {
+"form": "بینگیزانیم",
+"ph": "bingizAnim",
+"src": "llm"
+},
+"بینگیزانید": {
+"form": "بینگیزانید",
+"ph": "bingizAnid",
+"src": "llm"
+},
+"بینگیزانند": {
+"form": "بینگیزانَند",
+"ph": "bingizAnand",
+"src": "llm"
+},
+"نینگیزانم": {
+"form": "نینگیزانَم",
+"ph": "ningizAnam",
+"src": "llm"
+},
+"نینگیزانی": {
+"form": "نینگیزانی",
+"ph": "ningizAni",
+"src": "llm"
+},
+"نینگیزانیم": {
+"form": "نینگیزانیم",
+"ph": "ningizAnim",
+"src": "llm"
+},
+"نینگیزانید": {
+"form": "نینگیزانید",
+"ph": "ningizAnid",
+"src": "llm"
+},
+"نینگیزانند": {
+"form": "نینگیزانَند",
+"ph": "ningizAnand",
+"src": "llm"
+},
+"بینگیزان": {
+"form": "بینگیزان",
+"ph": "bingizAn",
+"src": "llm"
+},
+"نینگیزان": {
+"form": "نینگیزان",
+"ph": "ningizAn",
+"src": "llm"
+},
+"مینگیزان": {
+"form": "مینگیزان",
+"ph": "mingizAn",
+"src": "llm"
+},
+"درنیفکندهای": {
+"form": "دَرنَیَفکَندهای",
+"ph": "darnayafkande?i",
+"src": "llm"
+},
+"درنیفکندهایم": {
+"form": "دَرنَیَفکَندهایم",
+"ph": "darnayafkande?im",
+"src": "llm"
+},
+"درنیفکندهاید": {
+"form": "دَرنَیَفکَندهاید",
+"ph": "darnayafkande?id",
+"src": "llm"
+},
+"درنیفکندهاند": {
+"form": "دَرنَیَفکَندهاَند",
+"ph": "darnayafkande?and",
+"src": "llm"
+},
+"درنیفکنم": {
+"form": "دَرنَیَفکَنَم",
+"ph": "darnayafkanam",
+"src": "llm"
+},
+"درنیفکنی": {
+"form": "دَرنَیَفکَنی",
+"ph": "darnayafkani",
+"src": "llm"
+},
+"درنیفکنیم": {
+"form": "دَرنَیَفکَنیم",
+"ph": "darnayafkanim",
+"src": "llm"
+},
+"درنیفکنید": {
+"form": "دَرنَیَفکَنید",
+"ph": "darnayafkanid",
+"src": "llm"
+},
+"درنیفکنند": {
+"form": "دَرنَیَفکَنَند",
+"ph": "darnayafkanand",
+"src": "llm"
+},
+"درنیفکن": {
+"form": "دَرنَیَفکَن",
+"ph": "darnayafkan",
+"src": "llm"
+},
+"درمیفکن": {
+"form": "دَرمَیَفکَن",
+"ph": "darmayafkan",
+"src": "llm"
+},
+"بربینگیختم": {
+"form": "بَربینگیختَم",
+"ph": "barbingixtam",
+"src": "llm"
+},
+"بربینگیختی": {
+"form": "بَربینگیختی",
+"ph": "barbingixti",
+"src": "llm"
+},
+"بربینگیخت": {
+"form": "بَربینگیخت",
+"ph": "barbingixt",
+"src": "llm"
+},
+"بربینگیختیم": {
+"form": "بَربینگیختیم",
+"ph": "barbingixtim",
+"src": "llm"
+},
+"بربینگیختید": {
+"form": "بَربینگیختید",
+"ph": "barbingixtid",
+"src": "llm"
+},
+"بربینگیختند": {
+"form": "بَربینگیختَند",
+"ph": "barbingixtand",
+"src": "llm"
+},
+"بربینگیزم": {
+"form": "بَربینگیزَم",
+"ph": "barbingizam",
+"src": "llm"
+},
+"بربینگیزی": {
+"form": "بَربینگیزی",
+"ph": "barbingizi",
+"src": "llm"
+},
+"بربینگیزد": {
+"form": "بَربینگیزَد",
+"ph": "barbingizad",
+"src": "llm"
+},
+"بربینگیزیم": {
+"form": "بَربینگیزیم",
+"ph": "barbingizim",
+"src": "llm"
+},
+"بربینگیزید": {
+"form": "بَربینگیزید",
+"ph": "barbingizid",
+"src": "llm"
+},
+"بربینگیزند": {
+"form": "بَربینگیزَند",
+"ph": "barbingizand",
+"src": "llm"
+},
+"برنینگیزم": {
+"form": "بَرنینگیزَم",
+"ph": "barningizam",
+"src": "llm"
+},
+"برنینگیزی": {
+"form": "بَرنینگیزی",
+"ph": "barningizi",
+"src": "llm"
+},
+"برنینگیزد": {
+"form": "بَرنینگیزَد",
+"ph": "barningizad",
+"src": "llm"
+},
+"برنینگیزیم": {
+"form": "بَرنینگیزیم",
+"ph": "barningizim",
+"src": "llm"
+},
+"برنینگیزید": {
+"form": "بَرنینگیزید",
+"ph": "barningizid",
+"src": "llm"
+},
+"برنینگیزند": {
+"form": "بَرنینگیزَند",
+"ph": "barningizand",
+"src": "llm"
+},
+"بربینگیز": {
+"form": "بَربینگیز",
+"ph": "barbingiz",
+"src": "llm"
+},
+"برنینگیز": {
+"form": "بَرنینگیز",
+"ph": "barningiz",
+"src": "llm"
+},
+"برمینگیز": {
+"form": "بَرمینگیز",
+"ph": "barmingiz",
+"src": "llm"
+},
+"بربینداختم": {
+"form": "بَربینداختَم",
+"ph": "barbindAxtam",
+"src": "llm"
+},
+"بربینداختی": {
+"form": "بَربینداختی",
+"ph": "barbindAxti",
+"src": "llm"
+},
+"بربینداخت": {
+"form": "بَربینداخت",
+"ph": "barbindAxt",
+"src": "llm"
+},
+"بربینداختیم": {
+"form": "بَربینداختیم",
+"ph": "barbindAxtim",
+"src": "llm"
+},
+"بربینداختید": {
+"form": "بَربینداختید",
+"ph": "barbindAxtid",
+"src": "llm"
+},
+"بربینداختند": {
+"form": "بَربینداختَند",
+"ph": "barbindAxtand",
+"src": "llm"
+},
+"بربیندازم": {
+"form": "بَربیندازَم",
+"ph": "barbindAzam",
+"src": "llm"
+},
+"بربیندازی": {
+"form": "بَربیندازی",
+"ph": "barbindAzi",
+"src": "llm"
+},
+"بربیندازد": {
+"form": "بَربیندازَد",
+"ph": "barbindAzad",
+"src": "llm"
+},
+"بربیندازیم": {
+"form": "بَربیندازیم",
+"ph": "barbindAzim",
+"src": "llm"
+},
+"بربیندازید": {
+"form": "بَربیندازید",
+"ph": "barbindAzid",
+"src": "llm"
+},
+"بربیندازند": {
+"form": "بَربیندازَند",
+"ph": "barbindAzand",
+"src": "llm"
+},
+"بربینداز": {
+"form": "بَربینداز",
+"ph": "barbindAz",
+"src": "llm"
+},
+"بربیفکندم": {
+"form": "بَربیفکَندَم",
+"ph": "barbifkandam",
+"src": "llm"
+},
+"بربیفکندی": {
+"form": "بَربیفکَندی",
+"ph": "barbifkandi",
+"src": "llm"
+},
+"بربیفکند": {
+"form": "بَربیفکَند",
+"ph": "barbifkand",
+"src": "llm"
+},
+"بربیفکندیم": {
+"form": "بَربیفکَندیم",
+"ph": "barbifkandim",
+"src": "llm"
+},
+"بربیفکندید": {
+"form": "بَربیفکَندید",
+"ph": "barbifkandid",
+"src": "llm"
+},
+"بربیفکندند": {
+"form": "بَربیفکَندَند",
+"ph": "barbifkandand",
+"src": "llm"
+},
+"برنیفکندم": {
+"form": "بَرنیفکَندَم",
+"ph": "barnifkandam",
+"src": "llm"
+},
+"برنیفکندی": {
+"form": "بَرنیفکَندی",
+"ph": "barnifkandi",
+"src": "llm"
+},
+"برنیفکند": {
+"form": "بَرنیفکَند",
+"ph": "barnifkand",
+"src": "llm"
+},
+"برنیفکندیم": {
+"form": "بَرنیفکَندیم",
+"ph": "barnifkandim",
+"src": "llm"
+},
+"برنیفکندید": {
+"form": "بَرنیفکَندید",
+"ph": "barnifkandid",
+"src": "llm"
+},
+"برنیفکندند": {
+"form": "بَرنیفکَندَند",
+"ph": "barnifkandand",
+"src": "llm"
+},
+"برنیفکندهام": {
+"form": "بَرنیفکَندهاَم",
+"ph": "barnifkande?am",
+"src": "llm"
+},
+"برنیفکندهای": {
+"form": "بَرنیفکَندهای",
+"ph": "barnifkande?i",
+"src": "llm"
+},
+"برنیفکندهایم": {
+"form": "بَرنیفکَندهایم",
+"ph": "barnifkande?im",
+"src": "llm"
+},
+"برنیفکندهاید": {
+"form": "بَرنیفکَندهاید",
+"ph": "barnifkande?id",
+"src": "llm"
+},
+"برنیفکندهاند": {
+"form": "بَرنیفکَندهاَند",
+"ph": "barnifkande?and",
+"src": "llm"
+},
+"بربیفکنم": {
+"form": "بَربیفکَنَم",
+"ph": "barbifkanam",
+"src": "llm"
+},
+"برنیفکنم": {
+"form": "بَرنَیَفکَنَم",
+"ph": "barnayafkanam",
+"src": "llm"
+},
+"برنیفکنی": {
+"form": "بَرنَیَفکَنی",
+"ph": "barnayafkani",
+"src": "llm"
+},
+"برنیفکنیم": {
+"form": "بَرنَیَفکَنیم",
+"ph": "barnayafkanim",
+"src": "llm"
+},
+"برنیفکنید": {
+"form": "بَرنَیَفکَنید",
+"ph": "barnayafkanid",
+"src": "llm"
+},
+"برنیفکنند": {
+"form": "بَرنَیَفکَنَند",
+"ph": "barnayafkanand",
+"src": "llm"
+},
+"برنیفکن": {
+"form": "بَرنَیَفکَن",
+"ph": "barnayafkan",
+"src": "llm"
+},
+"برمیفکن": {
+"form": "بَرمَیَفکَن",
+"ph": "barmayafkan",
+"src": "llm"
+},
+"برنیفشاندیم": {
+"form": "بَرنَیَفشاندیم",
+"ph": "barnayafSAndim",
+"src": "llm"
+},
+"برنیفشاندید": {
+"form": "بَرنَیَفشاندید",
+"ph": "barnayafSAndid",
+"src": "llm"
+},
+"برنیفشاندند": {
+"form": "بَرنَیَفشاندَند",
+"ph": "barnayafSAndand",
+"src": "llm"
+},
+"برنیفشاندهام": {
+"form": "بَرنَیَفشاندهاَم",
+"ph": "barnayafSAnde?am",
+"src": "llm"
+},
+"برنیفشاندهاید": {
+"form": "بَرنَیَفشاندهاید",
+"ph": "barnayafSAnde?id",
+"src": "llm"
+},
+"برنیفشاندهاند": {
+"form": "بَرنَیَفشاندهاَند",
+"ph": "barnayafSAnde?and",
+"src": "llm"
+},
+"برنیفروختم": {
+"form": "بَرنَیَفروختَم",
+"ph": "barnayafruxtam",
+"src": "llm"
+},
+"برنیفروختی": {
+"form": "بَرنَیَفروختی",
+"ph": "barnayafruxti",
+"src": "llm"
+},
+"برنیفروخت": {
+"form": "بَرنَیَفروخت",
+"ph": "barnayafruxt",
+"src": "llm"
+},
+"برنیفروختیم": {
+"form": "بَرنَیَفروختیم",
+"ph": "barnayafruxtim",
+"src": "llm"
+},
+"برنیفروختید": {
+"form": "بَرنَیَفروختید",
+"ph": "barnayafruxtid",
+"src": "llm"
+},
+"برنیفروختند": {
+"form": "بَرنَیَفروختَند",
+"ph": "barnayafruxtand",
+"src": "llm"
+},
+"برنیفروختهام": {
+"form": "بَرنَیَفروختِهام",
+"ph": "barnayafruxteam",
+"src": "llm"
+},
+"برنیفروختهای": {
+"form": "بَرنَیَفروختهای",
+"ph": "barnayafruxtei",
+"src": "llm"
+},
+"برنیفروختهایم": {
+"form": "بَرنَیَفروختهایم",
+"ph": "barnayafruxteim",
+"src": "llm"
+},
+"برنیفروختهاید": {
+"form": "بَرنَیَفروختهاید",
+"ph": "barnayafruxteid",
+"src": "llm"
+},
+"برنیفروختهاند": {
+"form": "بَرنَیَفروختِهاند",
+"ph": "barnayafruxteand",
+"src": "llm"
+},
+"برنیفروزم": {
+"form": "بَرنَیَفروزَم",
+"ph": "barnayafruzam",
+"src": "llm"
+},
+"برنیفروزی": {
+"form": "بَرنَیَفروزی",
+"ph": "barnayafruzi",
+"src": "llm"
+},
+"برنیفروزد": {
+"form": "بَرنَیَفروزَد",
+"ph": "barnayafruzad",
+"src": "llm"
+},
+"برنیفروزیم": {
+"form": "بَرنَیَفروزیم",
+"ph": "barnayafruzim",
+"src": "llm"
+},
+"برنیفروزید": {
+"form": "بَرنَیَفروزید",
+"ph": "barnayafruzid",
+"src": "llm"
+},
+"برنیفروزند": {
+"form": "بَرنَیَفروزَند",
+"ph": "barnayafruzand",
+"src": "llm"
+},
+"برنیفروز": {
+"form": "بَرنَیَفروز",
+"ph": "barnayafruz",
+"src": "llm"
+},
+"برمیفروز": {
+"form": "بَرمَیَفروز",
+"ph": "barmayafruz",
+"src": "llm"
+},
+"برنیفراشتم": {
+"form": "بَرنَیَفراشتَم",
+"ph": "barnayafrAStam",
+"src": "llm"
+},
+"برنیفراشتی": {
+"form": "بَرنَیَفراشتی",
+"ph": "barnayafrASti",
+"src": "llm"
+},
+"برنیفراشت": {
+"form": "بَرنَیَفراشت",
+"ph": "barnayafrASt",
+"src": "llm"
+},
+"برنیفراشتیم": {
+"form": "بَرنَیَفراشتیم",
+"ph": "barnayafrAStim",
+"src": "llm"
+},
+"برنیفراشتید": {
+"form": "بَرنَیَفراشتید",
+"ph": "barnayafrAStid",
+"src": "llm"
+},
+"برنیفراشتند": {
+"form": "بَرنَیَفراشتَند",
+"ph": "barnayafrAStand",
+"src": "llm"
+},
+"برنیفراشتهام": {
+"form": "بَرنَیَفراشتِهام",
+"ph": "barnayafrASteam",
+"src": "llm"
+},
+"برنیفراشتهای": {
+"form": "بَرنَیَفراشتهای",
+"ph": "barnayafrAStei",
+"src": "llm"
+},
+"برنیفراشتهایم": {
+"form": "بَرنَیَفراشتهایم",
+"ph": "barnayafrASteim",
+"src": "llm"
+},
+"برنیفراشتهاید": {
+"form": "بَرنَیَفراشتهاید",
+"ph": "barnayafrASteid",
+"src": "llm"
+},
+"برنیفراشتهاند": {
+"form": "بَرنَیَفراشتِهاند",
+"ph": "barnayafrASteand",
+"src": "llm"
+},
+"واشینگتن دی سی": {
+"form": "واشینگتُن دی سی",
+"ph": "vASingtondisi",
+"src": "llm"
+},
+"ابی اسمانی": {
+"form": "ابی اسِمانی",
+"ph": "?Abi?AsemAni",
+"src": "llm"
+},
+"اشکار کردن": {
+"form": "اشکار کَردَن",
+"ph": "?ASkArkardan",
+"src": "llm"
+},
+"انی": {
+"form": "انی",
+"ph": "?Ani",
+"src": "llm"
+},
+"احتیاط کردن": {
+"form": "اِحتیاط کَردَن",
+"ph": "?ehtiyAtkardan",
+"src": "llm"
+},
+"ارزشگذاری": {
+"form": "اَرزِشگُذاری",
+"ph": "?arzeSgozAri",
+"src": "llm"
+},
+"اره و اوره و شمسی کوره": {
+"form": "اَره وُ اوره وُ شَمسی کوره",
+"ph": "?arevo?orevoSamsikure",
+"src": "llm"
+},
+"استنباط شدن": {
+"form": "اِستِنباط شُدَن",
+"ph": "?estenbAtSodan",
+"src": "llm"
+},
+"اسکوپیا": {
+"form": "اِسکوپیا",
+"ph": "?eskupyA",
+"src": "llm"
+},
+"اسکوپیه": {
+"form": "اِسکوپیه",
+"ph": "?eskupye",
+"src": "llm"
+},
+"اض پوشت ب ژلو گوضشتن": {
+"form": "اَض پوشت بِ ژِلو گوضَشتَن",
+"ph": "?azpoStbeZelogozaStan",
+"src": "llm"
+},
+"اغوز": {
+"form": "اغوز",
+"ph": "?Aquz",
+"src": "llm"
+},
+"انیمیشن ژاپنی": {
+"form": "اَنیمِیشِنِ ژاپُنی",
+"ph": "?animeySeneZAponi",
+"src": "llm"
+},
+"ایسیک کول": {
+"form": "ایسیک کول",
+"ph": "?isikkul",
+"src": "llm"
+},
+"اینترلینگو": {
+"form": "اینتِرلینگو",
+"ph": "?interlingo",
+"src": "llm"
+},
+"با این حال": {
+"form": "با این حال",
+"ph": "bA?inhAl",
+"src": "llm"
+},
+"باور شدن": {
+"form": "باوَر شُدَن",
+"ph": "bAvarSodan",
+"src": "llm"
+},
+"بدلیل": {
+"form": "بِدَلیل",
+"ph": "bedalil",
+"src": "llm"
+},
+"برمه ای": {
+"form": "بَرمه ای",
+"ph": "barme?i",
+"src": "llm"
+},
+"به سمت": {
+"form": "به سَمتِ",
+"ph": "besamte",
+"src": "llm"
+},
+"به ندرت": {
+"form": "به نُدرَت",
+"ph": "benodrat",
+"src": "llm"
+},
+"بچه قورباغه": {
+"form": "بَچّه قورباغه",
+"ph": "baCCequrbAqe",
+"src": "llm"
+},
+"بیماری زدن": {
+"form": "بیماری زَدَن",
+"ph": "bimArizadan",
+"src": "llm"
+},
+"تا این اندازه": {
+"form": "تا این اَندازه",
+"ph": "tA?in?andAze",
+"src": "llm"
+},
+"تابع گاما": {
+"form": "تابِعِ گاما",
+"ph": "tAbe?egAmA",
+"src": "llm"
+},
+"تایید شدن": {
+"form": "تَایید شُدَن",
+"ph": "ta?yidSodan",
+"src": "llm"
+},
+"تایید کردن": {
+"form": "تَایید کَردَن",
+"ph": "ta?yidkardan",
+"src": "llm"
+},
+"تبیلیسی": {
+"form": "تبیلیسی",
+"ph": "tbilisi",
+"src": "llm"
+},
+"تخته سیاه": {
+"form": "تَخته سیاه",
+"ph": "taxtesiyAh",
+"src": "llm"
+},
+"ترابار کردن": {
+"form": "تَرابار کَردَن",
+"ph": "tarAbArkardan",
+"src": "llm"
+},
+"تعیین کردن": {
+"form": "تَعیین کَردَن",
+"ph": "ta?yinkardan",
+"src": "llm"
+},
+"تغییر کردن": {
+"form": "تَغییر کَردَن",
+"ph": "taqyirkardan",
+"src": "llm"
+},
+"تغییرعقیده": {
+"form": "تَغییرِعَقیده",
+"ph": "taqyire?aqide",
+"src": "llm"
+},
+"تغییرعقیده دادن": {
+"form": "تَغییرِعَقیده دادَن",
+"ph": "taqyire?aqidedAdan",
+"src": "llm"
+},
+"تمبر زدن": {
+"form": "تَمبر زَدَن",
+"ph": "tambrzadan",
+"src": "llm"
+},
+"توقع داشتن": {
+"form": "تَوَقُّع داشتَن",
+"ph": "tavaqqo?dAStan",
+"src": "llm"
+},
+"تولدت مبارک": {
+"form": "تَوَلُّدِت مُبارَک",
+"ph": "tavallodetmobArak",
+"src": "llm"
+},
+"جشن گرفتن": {
+"form": "جَشن گِرِفتَن",
+"ph": "jaSngereftan",
+"src": "llm"
+},
+"جنبش غیرمتعهد": {
+"form": "جُنبِشِ غِیرِمُتَعَهِّد",
+"ph": "jonbeSeqeyremota?ahhed",
+"src": "llm"
+},
+"جنس بلند کردن": {
+"form": "جِنس بُلَند کَردَن",
+"ph": "jensbolandkardan",
+"src": "llm"
+},
+"خارکوف": {
+"form": "خارکوف",
+"ph": "xArkof",
+"src": "llm"
+},
+"خودنمایی کردن": {
+"form": "خودنَمایی کَردَن",
+"ph": "xodnamAyikardan",
+"src": "llm"
+},
+"درد دل کردن": {
+"form": "دَردِ دِل کَردَن",
+"ph": "dardedelkardan",
+"src": "llm"
+},
+"دریای مازندران": {
+"form": "دَریایِ مازَندَران",
+"ph": "daryAyemAzandarAn",
+"src": "llm"
+},
+"دست نخورده": {
+"form": "دَست نَخورده",
+"ph": "dastnaxorde",
+"src": "llm"
+},
+"دست کشیدن": {
+"form": "دَست کِشیدَن",
+"ph": "dastkeSidan",
+"src": "llm"
+},
+"دعوت کردن": {
+"form": "دَعوَت کَردَن",
+"ph": "da?vatkardan",
+"src": "llm"
+},
+"دم جنبانک": {
+"form": "دُم جُنبانَک",
+"ph": "domjonbAnak",
+"src": "llm"
+},
+"دهن  دهان": {
+"form": "دَهَن  دَهان",
+"ph": "dahandahAn",
+"src": "llm"
+},
+"دهن  دهان خوردن": {
+"form": "دَهَن  دَهان خوردَن",
+"ph": "dahandahAnxordan",
+"src": "llm"
+},
+"دهن  دهان زدن": {
+"form": "دَهَن  دَهان زَدَن",
+"ph": "dahandahAnzadan",
+"src": "llm"
+},
+"دوران طلایی": {
+"form": "دورانِ طَلایی",
+"ph": "dorAnetalAyi",
+"src": "llm"
+},
+"دوست مکاتبه ای": {
+"form": "دوستِ مُکاتِبه ای",
+"ph": "dustemokAtebe?i",
+"src": "llm"
+},
+"راولپندی": {
+"form": "راوِلپِندی",
+"ph": "rAvelpendi",
+"src": "llm"
+},
+"رستاخیز شدن": {
+"form": "رَستاخیز شُدَن",
+"ph": "rastAxizSodan",
+"src": "llm"
+},
+"روان پزشک": {
+"form": "رَوان پِزِشک",
+"ph": "ravAnpezeSk",
+"src": "llm"
+},
+"روش علمی": {
+"form": "رَوِشِ عِلمی",
+"ph": "raveSe?elmi",
+"src": "llm"
+},
+"زالتسبورگ": {
+"form": "زالتسبورگ",
+"ph": "zAltsburg",
+"src": "llm"
+},
+"زبان برمه ای": {
+"form": "زَبانِ بِرمه ای",
+"ph": "zabAneberme?i",
+"src": "llm"
+},
+"زبان بلوچی": {
+"form": "زَبانِ بَلوچی",
+"ph": "zabAnebaluCi",
+"src": "llm"
+},
+"زبان طبیعی": {
+"form": "زَبانِ طَبیعی",
+"ph": "zabAnetabi?i",
+"src": "llm"
+},
+"زبان قرقیزی": {
+"form": "زَبانِ قِرقیزی",
+"ph": "zabAneqerqizi",
+"src": "llm"
+},
+"زمین شناسی": {
+"form": "زَمین شِناسی",
+"ph": "zaminSenAsi",
+"src": "llm"
+},
+"زنبور عسل": {
+"form": "زَنبورِ عَسَل",
+"ph": "zanbure?asal",
+"src": "llm"
+},
+"زیانشانه شناسی": {
+"form": "زیانشانه شِناسی",
+"ph": "ziyAnSAneSenAsi",
+"src": "llm"
+},
+"ستارک": {
+"form": "سِتارَک",
+"ph": "setArak",
+"src": "llm"
+},
+"سرعت گری": {
+"form": "سُرعَت گَری",
+"ph": "sor?atgari",
+"src": "llm"
+},
+"سرمه ای": {
+"form": "سُرمه ای",
+"ph": "sorme?i",
+"src": "llm"
+},
+"سرود ملی": {
+"form": "سُرودِ مِلّی",
+"ph": "sorudemelli",
+"src": "llm"
+},
+"سلام علیکم": {
+"form": "سَلام عَلِیکُم",
+"ph": "salAm?aleykom",
+"src": "llm"
+},
+"سمارا": {
+"form": "سَمارا",
+"ph": "samArA",
+"src": "llm"
+},
+"سنباده خوردن": {
+"form": "سُنباده خوردَن",
+"ph": "sonbAdexordan",
+"src": "llm"
+},
+"سنباده زدن": {
+"form": "سُنباده زَدَن",
+"ph": "sonbAdezadan",
+"src": "llm"
+},
+"سنباده کشیدن": {
+"form": "سُنباده کِشیدَن",
+"ph": "sonbAdekeSidan",
+"src": "llm"
+},
+"سکندر کبیر": {
+"form": "سِکَندَرِ کَبیر",
+"ph": "sekandarekabir",
+"src": "llm"
+},
+"شلیک کردن": {
+"form": "شِلّیک کَردَن",
+"ph": "Sellikkardan",
+"src": "llm"
+},
+"شهمات": {
+"form": "شَهمات",
+"ph": "SahmAt",
+"src": "llm"
+},
+"صحرای غربی": {
+"form": "صَحرایِ غَربی",
+"ph": "sahrAyeqarbi",
+"src": "llm"
+},
+"عربستان سعودی": {
+"form": "عَرَبِستانِ سَعودی",
+"ph": "?arabestAnesa?udi",
+"src": "llm"
+},
+"عفو خوردن": {
+"form": "عَفو خوردَن",
+"ph": "?afvxordan",
+"src": "llm"
+},
+"عفو کردن": {
+"form": "عَفو کَردَن",
+"ph": "?afvkardan",
+"src": "llm"
+},
+"عقب نشینی": {
+"form": "عَقَب نِشینی",
+"ph": "?aqabneSini",
+"src": "llm"
+},
+"غنچه دادن": {
+"form": "غُنچه دادَن",
+"ph": "qonCedAdan",
+"src": "llm"
+},
+"فشار دادن": {
+"form": "فِشار دادَن",
+"ph": "feSArdAdan",
+"src": "llm"
+},
+"فوت کردن": {
+"form": "فوت کَردَن",
+"ph": "futkardan",
+"src": "llm"
+},
+"فیروزه ای": {
+"form": "فیروزه ای",
+"ph": "firuze?i",
+"src": "llm"
+},
+"فیس بوک": {
+"form": "فِیس بوک",
+"ph": "feysbuk",
+"src": "llm"
+},
+"قرارملاقات گرفتن": {
+"form": "قَرارِمُلاقات گِرِفتَن",
+"ph": "qarAremolAqAtgereftan",
+"src": "llm"
+},
+"لجام زدن": {
+"form": "لِجام زَدَن",
+"ph": "lejAmzadan",
+"src": "llm"
+},
+"لگام زدن": {
+"form": "لِگام زَدَن",
+"ph": "legAmzadan",
+"src": "llm"
+},
+"ماریجوانا": {
+"form": "ماریجوانا",
+"ph": "mArijuAnA",
+"src": "llm"
+},
+"ماسا   دادن": {
+"form": "ماسا   دادَن",
+"ph": "mAsAdAdan",
+"src": "llm"
+},
+"متغیر عضو": {
+"form": "مُتِغَیِّرِ عُضو",
+"ph": "moteqayyere?ozv",
+"src": "llm"
+},
+"مست تلو تلو خوردن سست": {
+"form": "مَست تِلو تِلو خوردَن سُست",
+"ph": "mastteloteloxordansost",
+"src": "llm"
+},
+"معل م": {
+"form": "مُعَلِّ م",
+"ph": "mo?allem",
+"src": "llm"
+},
+"ملاحظه فرمودن": {
+"form": "مُلاحِظه فَرمودَن",
+"ph": "molAhezefarmudan",
+"src": "llm"
+},
+"موشکافی کردن": {
+"form": "موشکافی کَردَن",
+"ph": "muSkAfikardan",
+"src": "llm"
+},
+"مکاتبه داشتن": {
+"form": "مُکاتِبه داشتَن",
+"ph": "mokAtebedAStan",
+"src": "llm"
+},
+"ناخن کشیدن": {
+"form": "ناخُن کِشیدَن",
+"ph": "nAxonkeSidan",
+"src": "llm"
+},
+"نامه به افسسیان": {
+"form": "نامه به اَفَسُسیان",
+"ph": "nAmebe?afasosiyAn",
+"src": "llm"
+},
+"نزدیک شدن": {
+"form": "نَزدیک شُدَن",
+"ph": "nazdikSodan",
+"src": "llm"
+},
+"نیروی هوائی": {
+"form": "نیرویِ هَوائی",
+"ph": "niruyehavA?i",
+"src": "llm"
+},
+"هاوائ": {
+"form": "هاوائ",
+"ph": "hAvA?",
+"src": "llm"
+},
+"هر چیز": {
+"form": "هَر چیز",
+"ph": "harCiz",
+"src": "llm"
+},
+"پایبندی": {
+"form": "پایبَندی",
+"ph": "pAybandi",
+"src": "llm"
+},
+"پیشباز  پیشواز امدن": {
+"form": "پیشباز  پیشواز امَدَن",
+"ph": "piSbAzpiSvAz?Amadan",
+"src": "llm"
+},
+"پی غذا": {
+"form": "پِیِ غَذا",
+"ph": "peyeqazA",
+"src": "llm"
+},
+"چارمیخ کشیدن": {
+"form": "چارمیخ کِشیدَن",
+"ph": "CArmixkeSidan",
+"src": "llm"
+},
+"چرا که نه": {
+"form": "چِرا که نه",
+"ph": "CerAkena",
+"src": "llm"
+},
+"چرخ زدن": {
+"form": "چَرخ زَدَن",
+"ph": "Carxzadan",
+"src": "llm"
+},
+"ژوکوف": {
+"form": "ژوکوف",
+"ph": "Zukof",
+"src": "llm"
+},
+"کارت اعتباری": {
+"form": "کارتِ اِعتِباری",
+"ph": "kArte?e?tebAri",
+"src": "llm"
+},
+"کله معلق": {
+"form": "کَلّه مَعلَّق",
+"ph": "kallemallaq",
+"src": "llm"
+},
+"کله معلق زدن": {
+"form": "کَلّه مَعلَّق زَدَن",
+"ph": "kallemallaqzadan",
+"src": "llm"
+},
+"کوزپلی": {
+"form": "کوزپلِی",
+"ph": "kuzpley",
+"src": "llm"
+},
+"کوشیدن": {
+"form": "کوشیدَن",
+"ph": "kuSidan",
+"src": "llm"
+},
+"گاییدنی": {
+"form": "گاییدَنی",
+"ph": "gAyidani",
+"src": "llm"
+},
+"گسترده شدن": {
+"form": "گُستَرده شُدَن",
+"ph": "gostardeSodan",
+"src": "llm"
+},
+"گوشمالی دادن": {
+"form": "گوشمالی دادَن",
+"ph": "guSmAlidAdan",
+"src": "llm"
+},
+"باد ستاره‌ای": {
+"form": "بادِ سِتاره‌ای",
+"ph": "bAdesetAre?i",
+"src": "llm"
+},
+"بازی‌های المپیک": {
+"form": "بازی‌هایِ اُلَمپیک",
+"ph": "bAzihAye?olampik",
+"src": "llm"
+},
+"بسته‌بندی کردن": {
+"form": "بَسته‌بَندی کَردَن",
+"ph": "bastebandikardan",
+"src": "llm"
+},
+"پچ‌پچ کردن": {
+"form": "پِچ‌پِچ کَردَن",
+"ph": "peCpeCkardan",
+"src": "llm"
+},
+"پردازش داده‌ها": {
+"form": "پَردازِشِ داده‌ها",
+"ph": "pardAzeSedAdehA",
+"src": "llm"
+},
+"پیش‌بینی‌ کردن": {
+"form": "پیش‌بینی‌ کَردَن",
+"ph": "piSbinikardan",
+"src": "llm"
+},
+"پی‌غذا": {
+"form": "پِی‌غَذا",
+"ph": "peyqazA",
+"src": "llm"
+},
+"جنگ‌های صلیبی": {
+"form": "جَنگ‌هایِ صَلیبی",
+"ph": "janghAyesalibi",
+"src": "llm"
+},
+"خانم‌ها و اقایان": {
+"form": "خانُم‌ها وُ اقایان",
+"ph": "xAnomhAvo?AqAyAn",
+"src": "llm"
+},
+"خط استوا": {
+"form": "خَطِّ اِستِوا",
+"ph": "xatte?estevA",
+"src": "llm"
+},
+"خواهش می‌کنم": {
+"form": "خواهِش می‌کُنَم",
+"ph": "xAheSmikonam",
+"src": "llm"
+},
+"دارد می‌خواهد": {
+"form": "دارَد می‌خواهَد",
+"ph": "dAradmixAhad",
+"src": "llm"
+},
+"دارید می‌خواهید": {
+"form": "دارید می‌خواهید",
+"ph": "dAridmixAhid",
+"src": "llm"
+},
+"داری می‌خواهی": {
+"form": "داری می‌خواهی",
+"ph": "dArimixAhi",
+"src": "llm"
+},
+"دارم می‌خواهم": {
+"form": "دارَم می‌خواهَم",
+"ph": "dArammixAham",
+"src": "llm"
+},
+"داریم می‌خواهیم": {
+"form": "داریم می‌خواهیم",
+"ph": "dArimmixAhim",
+"src": "llm"
+},
+"دارند می‌خواهند": {
+"form": "دارَند می‌خواهَند",
+"ph": "dArandmixAhand",
+"src": "llm"
+},
+"داشتید می‌خواستید": {
+"form": "داشتید می‌خواستید",
+"ph": "dAStidmixAstid",
+"src": "llm"
+},
+"داشتی می‌خواستی": {
+"form": "داشتی می‌خواستی",
+"ph": "dAStimixAsti",
+"src": "llm"
+},
+"داشت می‌خواست": {
+"form": "داشت می‌خواست",
+"ph": "dAStmixAst",
+"src": "llm"
+},
+"داشتم می‌خواستم": {
+"form": "داشتَم می‌خواستَم",
+"ph": "dAStammixAstam",
+"src": "llm"
+},
+"داشتیم می‌خواستیم": {
+"form": "داشتیم می‌خواستیم",
+"ph": "dAStimmixAstim",
+"src": "llm"
+},
+"داشتند می‌خواستند": {
+"form": "داشتَند می‌خواستَند",
+"ph": "dAStandmixAstand",
+"src": "llm"
+},
+"دریاچه‌های بزرگ": {
+"form": "دَریاچه‌هایِ بُزُرگ",
+"ph": "daryACehAyebozorg",
+"src": "llm"
+},
+"دیگ به دیگ می‌گه روت سیاه": {
+"form": "دیگ به دیگ می‌گه روت سیاه",
+"ph": "digbedigmigerutsiyAh",
+"src": "llm"
+},
+"دوست مکاتبه‌ای": {
+"form": "دوستِ مُکاتِبه‌ای",
+"ph": "dustemokAtebe?i",
+"src": "llm"
+},
+"راکتور هسته‌ای": {
+"form": "رِاکتورِ هَسته‌ای",
+"ph": "re?Aktorehaste?i",
+"src": "llm"
+},
+"راه‌اهن": {
+"form": "راه‌اهَن",
+"ph": "rAhAhan",
+"src": "llm"
+},
+"رسانه‌های گروهی": {
+"form": "رِسانه‌هایِ گُروهی",
+"ph": "resAnehAyegoruhi",
+"src": "llm"
+},
+"زیانشانه‌شناسی": {
+"form": "زیانشانه‌شِناسی",
+"ph": "ziyAnSAneSenAsi",
+"src": "llm"
+},
+"زبان برمه‌ای": {
+"form": "زَبانِ بِرمه‌ای",
+"ph": "zabAneberme?i",
+"src": "llm"
+},
+"زبان‌ برنامه‌نویسی": {
+"form": "زَبانِ‌ بَرنامه‌نِویسی",
+"ph": "zabAnebarnAmenevisi",
+"src": "llm"
+},
+"زیره‌ی سیاه": {
+"form": "زیره‌یِ سیاه",
+"ph": "zireyesiyAh",
+"src": "llm"
+},
+"زیره‌ی سبز": {
+"form": "زیره‌یِ سَبز",
+"ph": "zireyesabz",
+"src": "llm"
+},
+"سازمان ملل متحد": {
+"form": "سازمانِ مِلَلِ مُتَّحِد",
+"ph": "sAzmAnemelalemottahed",
+"src": "llm"
+},
+"ستاره‌ی دریایی": {
+"form": "سِتاره‌یِ دَریایی",
+"ph": "setAreyedaryAyi",
+"src": "llm"
+},
+"سرباز نیزه‌دار": {
+"form": "سَربازِ نِیزه‌دار",
+"ph": "sarbAzeneyzedAr",
+"src": "llm"
+},
+"سلاح هسته‌ای": {
+"form": "سِلاحِ هَسته‌ای",
+"ph": "selAhehaste?i",
+"src": "llm"
+},
+"سوزن ته‌گرد": {
+"form": "سوزَنِ تَه‌گِرد",
+"ph": "suzanetahgerd",
+"src": "llm"
+},
+"صربستان و مونته‌نگرو": {
+"form": "صِربِستان و مونته‌نِگرو",
+"ph": "serbestAnomontenegro",
+"src": "llm"
+},
+"عشق‌اباد": {
+"form": "عِشق‌اباد",
+"ph": "?eSqAbAd",
+"src": "llm"
+},
+"عصر هسته‌ای": {
+"form": "عَصرِ هَسته‌ای",
+"ph": "?asrehaste?i",
+"src": "llm"
+},
+"فیزیک هسته‌ای": {
+"form": "فیزیکِ هَسته‌ای",
+"ph": "fizikehaste?i",
+"src": "llm"
+},
+"فلفل دلمه‌ای": {
+"form": "فِلفِلِ دُلمه‌ای",
+"ph": "felfeledolme?i",
+"src": "llm"
+},
+"فهرست پی‌گیری‌ها": {
+"form": "فِهرِستِ پِی‌گیری‌ها",
+"ph": "fehrestepeygirihA",
+"src": "llm"
+},
+"قره‌باغ کوهستانی": {
+"form": "قَره‌باغِ کوهِستانی",
+"ph": "qarebAqekuhestAni",
+"src": "llm"
+},
+"کله خر": {
+"form": "کَلّه خَر",
+"ph": "kallexar",
+"src": "llm"
+},
+"کله سخت": {
+"form": "کَلّه سَخت",
+"ph": "kallesaxt",
+"src": "llm"
+},
+"گل افتاب‌گردان": {
+"form": "گُلِ افتاب‌گَردان",
+"ph": "gole?AftAbgardAn",
+"src": "llm"
+},
+"لب‌های بزرگ": {
+"form": "لَب‌هایِ بُزُرگ",
+"ph": "labhAyebozorg",
+"src": "llm"
+},
+"لب‌های کوچک": {
+"form": "لَب‌هایِ کوچَک",
+"ph": "labhAyekuCak",
+"src": "llm"
+},
+"ماسا دادن": {
+"form": "ماسا دادَن",
+"ph": "mAsAdAdan",
+"src": "llm"
+},
+"مرغ مگس‌خوار": {
+"form": "مُرغِ مَگَس‌خوار",
+"ph": "morqemagasxAr",
+"src": "llm"
+},
+"معذرت می‌خواهم": {
+"form": "مَعذِرَت می‌خواهَم",
+"ph": "ma?zeratmixAham",
+"src": "llm"
+},
+"نشانه‌های سجاوندی": {
+"form": "نِشانه‌هایِ سَجاوَندی",
+"ph": "neSAnehAyesajAvandi",
+"src": "llm"
+},
+"نقطه‌ی ذوب": {
+"form": "نُقطه‌یِ ذوب",
+"ph": "noqteyezob",
+"src": "llm"
+},
+"هزاره‌ی سوم": {
+"form": "هِزاره‌یِ سِوُّم",
+"ph": "hezAreyesevvom",
+"src": "llm"
+},
+"هفته‌ی اینده": {
+"form": "هَفته‌یِ ایَنده",
+"ph": "hafteye?Ayande",
+"src": "llm"
+},
+"هفته‌ی گذشته": {
+"form": "هَفته‌یِ گُذَشته",
+"ph": "hafteyegozaSte",
+"src": "llm"
+},
+"هم‌بستر شدن": {
+"form": "هَم‌بِستَر شُدَن",
+"ph": "hambestarSodan",
+"src": "llm"
+},
+"وافن اس‌اس": {
+"form": "وافِن اِس‌اِس",
+"ph": "vAfen?es?es",
+"src": "llm"
+},
+"واکنشگاه هسته‌ای": {
+"form": "واکُنِشگاهِ هَسته‌ای",
+"ph": "vAkoneSgAhehaste?i",
+"src": "llm"
+},
+"آ اس آ": {
+"form": "آ اِس آ",
+"ph": "?A?es?A",
+"src": "llm"
+},
+"آب‌آزما": {
+"form": "آب‌آزما",
+"ph": "?Ab?AzmA",
+"src": "llm"
+},
+"آب‌آشنا": {
+"form": "آب‌آشنا",
+"ph": "?Ab?ASnA",
+"src": "llm"
+},
+"آب‌پنبه": {
+"form": "آب‌پَنبه",
+"ph": "?Abpanbe",
+"src": "llm"
+},
+"آبجوخوری": {
+"form": "آبجوخوری",
+"ph": "?Abjoxori",
+"src": "llm"
+},
+"آبجوفروشی": {
+"form": "آبجوفُروشی",
+"ph": "?AbjoforuSi",
+"src": "llm"
+},
+"آب‌چلو": {
+"form": "آب‌چِلو",
+"ph": "?AbCelo",
+"src": "llm"
+},
+"آب‌حمامی": {
+"form": "آب‌حَمّامی",
+"ph": "?AbhammAmi",
+"src": "llm"
+},
+"آب‌روروک": {
+"form": "آب‌روروک",
+"ph": "?Abruruk",
+"src": "llm"
+},
+"آبروغن": {
+"form": "آبروغَن",
+"ph": "?Abroqan",
+"src": "llm"
+},
+"آب‌زدایی": {
+"form": "آب‌زُدایی",
+"ph": "?AbzodAyi",
+"src": "llm"
+},
+"آبستراکسیون": {
+"form": "آبِستراکسیون",
+"ph": "?AbestrAksiyon",
+"src": "llm"
+},
+"آبسترکسیون": {
+"form": "آبِستِرکسیون",
+"ph": "?Abesterksiyon",
+"src": "llm"
+},
+"آبستروکسیون": {
+"form": "آبِستروکسیون",
+"ph": "?Abestroksiyon",
+"src": "llm"
+},
+"آب‌سنباده": {
+"form": "آب‌سُنباده",
+"ph": "?AbsonbAde",
+"src": "llm"
+},
+"آب‌کشیده‌ونکشیده": {
+"form": "آب‌کِشیده‌وُنَکِشیده",
+"ph": "?AbkeSidevonakeSide",
+"src": "llm"
+},
+"آب‌گشا": {
+"form": "آب‌گُشا",
+"ph": "?AbgoSA",
+"src": "llm"
+},
+"آبله‌پا": {
+"form": "آبِله‌پا",
+"ph": "?AbelepA",
+"src": "llm"
+},
+"آبی آسمانی": {
+"form": "آبی آسِمانی",
+"ph": "?Abi?AsemAni",
+"src": "llm"
+},
+"آترواسکلروز": {
+"form": "آتِرواِسکلِروز",
+"ph": "?Atero?eskleroz",
+"src": "llm"
+},
+"آتش‌آسا": {
+"form": "آتَش‌آسا",
+"ph": "?AtaS?AsA",
+"src": "llm"
+},
+"آتش‌آیین": {
+"form": "آتَش‌آیین",
+"ph": "?AtaS?Ayin",
+"src": "llm"
+},
+"آتش‌افزا": {
+"form": "آتَش‌اَفزا",
+"ph": "?AtaS?afzA",
+"src": "llm"
+},
+"آتش‌وپنبه": {
+"form": "آتَش‌وپَنبه",
+"ph": "?AtaSopanbe",
+"src": "llm"
+},
+"آتشین‌سنبک": {
+"form": "آتَشین‌سُنبُک",
+"ph": "?AtaSinsonbok",
+"src": "llm"
+},
+"آچهار": {
+"form": "آچَهار",
+"ph": "?ACahAr",
+"src": "llm"
+},
+"آخرآخری": {
+"form": "آخَرآخَری",
+"ph": "?Axar?Axari",
+"src": "llm"
+},
+"آخرالآخرین": {
+"form": "آخِرُالآخِرین",
+"ph": "?Axerol?Axerin",
+"src": "llm"
+},
+"آخرالعلاج": {
+"form": "آخِرُالعِلاج",
+"ph": "?Axerol?elAj",
+"src": "llm"
+},
+"آخوربگ": {
+"form": "آخوربِگ",
+"ph": "?Axorbeg",
+"src": "llm"
+},
+"آداب‌وسنن": {
+"form": "آداب‌وسُنَن",
+"ph": "?AdAbosonan",
+"src": "llm"
+},
+"آدمئی": {
+"form": "آدَمئی",
+"ph": "?Adami",
+"src": "llm"
+},
+"آرتیزین": {
+"form": "آرتیزین",
+"ph": "?Artizin",
+"src": "llm"
+},
+"آره‌ و آجرپاره": {
+"form": "آره‌ وُ آجُرپاره",
+"ph": "?Arevo?AjorpAre",
+"src": "llm"
+},
+"آره‌وآجرپاره": {
+"form": "آره‌وُآجُرپاره",
+"ph": "?Arevo?AjorpAre",
+"src": "llm"
+},
+"آره‌وآرواره": {
+"form": "آره‌وُآرواره",
+"ph": "?Arevo?ArvAre",
+"src": "llm"
+},
+"آزاده‌خو": {
+"form": "آزاده‌خو",
+"ph": "?AzAdexu",
+"src": "llm"
+},
+"آسمان‌آثار": {
+"form": "آسمان‌آثار",
+"ph": "?AsmAn?AsAr",
+"src": "llm"
+},
+"آسمان‌آسا": {
+"form": "آسمان‌آسا",
+"ph": "?AsmAn?AsA",
+"src": "llm"
+},
+"آسمان‌آستان": {
+"form": "آسمان‌آستان",
+"ph": "?AsmAn?AstAn",
+"src": "llm"
+},
+"آسمان‌آسمانه": {
+"form": "آسمان‌آسمانه",
+"ph": "?AsmAn?AsmAne",
+"src": "llm"
+},
+"آسمان‌آهنگ": {
+"form": "آسمان‌آهَنگ",
+"ph": "?AsmAn?Ahang",
+"src": "llm"
+},
+"آسمان‌اساس": {
+"form": "آسمان‌اَساس",
+"ph": "?AsmAn?asAs",
+"src": "llm"
+},
+"آسمان‌اشتباه": {
+"form": "آسمان‌اِشتِباه",
+"ph": "?AsmAn?eStebAh",
+"src": "llm"
+},
+"آسمان‌افروز": {
+"form": "آسمان‌اَفروز",
+"ph": "?AsmAn?afruz",
+"src": "llm"
+},
+"آسمان‌اقتدار": {
+"form": "آسمان‌اِقتِدار",
+"ph": "?AsmAn?eqtedAr",
+"src": "llm"
+},
+"آسمان‌پیما": {
+"form": "آسمان‌پِیما",
+"ph": "?AsmAnpeymA",
+"src": "llm"
+},
+"آسمانریسمان": {
+"form": "آسمانریسمان",
+"ph": "?AsmAnrismAn",
+"src": "llm"
+},
+"آسمان  ریسمانی": {
+"form": "آسمان  ریسمانی",
+"ph": "?AsmAnrismAni",
+"src": "llm"
+},
+"آسمان‌سا": {
+"form": "آسمان‌سا",
+"ph": "?AsmAnsA",
+"src": "llm"
+},
+"آسمان‌سو": {
+"form": "آسمان‌سو",
+"ph": "?AsmAnsu",
+"src": "llm"
+},
+"آسمان‌شان": {
+"form": "آسمان‌شان",
+"ph": "?AsmAnSAn",
+"src": "llm"
+},
+"آسمان‌فرسا": {
+"form": "آسمان‌فَرسا",
+"ph": "?AsmAnfarsA",
+"src": "llm"
+},
+"آسمان‌مرتبت": {
+"form": "آسمان‌مَرتَبَت",
+"ph": "?AsmAnmartabat",
+"src": "llm"
+},
+"آشنارو": {
+"form": "آشنارو",
+"ph": "?ASnAru",
+"src": "llm"
+},
+"آغرده": {
+"form": "آغَرده",
+"ph": "?Aqarde",
+"src": "llm"
+},
+"آغروق": {
+"form": "آغروق",
+"ph": "?Aqruq",
+"src": "llm"
+},
+"آفت‌زدائی": {
+"form": "آفَت‌زُدائی",
+"ph": "?AfatzodAi",
+"src": "llm"
+},
+"آفردین": {
+"form": "آفَردین",
+"ph": "?Afardin",
+"src": "llm"
+},
+"آفرین‌سرائی": {
+"form": "آفَرین‌سَرائی",
+"ph": "?AfarinsarAi",
+"src": "llm"
+},
+"آفرین‌سرایی": {
+"form": "آفَرین‌سَرایی",
+"ph": "AfarinsarAyi",
+"src": "llm"
+},
+"آلمینیوم": {
+"form": "آلمینیوم",
+"ph": "Alminiyum",
+"src": "llm"
+},
+"آل‌وابزار": {
+"form": "آلُ‌وَابزار",
+"ph": "AlovabzAr",
+"src": "llm"
+},
+"آلوده‌دامن": {
+"form": "آلوده‌دامَن",
+"ph": "AludedAman",
+"src": "llm"
+},
+"آمهرعلی": {
+"form": "آمِهرَعلی",
+"ph": "Amehrali",
+"src": "llm"
+},
+"آمین‌گو": {
+"form": "آمین‌گو",
+"ph": "Amingu",
+"src": "llm"
+},
+"آنافآنا": {
+"form": "آنافآنا",
+"ph": "AnAfAnA",
+"src": "llm"
+},
+"آنبان": {
+"form": "آنبان",
+"ph": "AnbAn",
+"src": "llm"
+},
+"آنپرور": {
+"form": "آنپَروَر",
+"ph": "Anparvar",
+"src": "llm"
+},
+"آنسفالوگرافی": {
+"form": "آنسِفالوگرافی",
+"ph": "AnsefAlogrAfi",
+"src": "llm"
+},
+"آنسفالوگرام": {
+"form": "آنسِفالوگرام",
+"ph": "AnsefAlogrAm",
+"src": "llm"
+},
+"آن‌نان": {
+"form": "آن‌نان",
+"ph": "AnnAn",
+"src": "llm"
+},
+"آهواویلی": {
+"form": "آهواوِیلی",
+"ph": "AhvAveyli",
+"src": "llm"
+},
+"آیروپلان": {
+"form": "آیروپلان",
+"ph": "AyroplAn",
+"src": "llm"
+},
+"آینده‌ورونده": {
+"form": "آیَنده‌وُرَوَنده",
+"ph": "Ayandevoravande",
+"src": "llm"
+},
+"آینده‌وشونده": {
+"form": "آیَنده‌وَشَوَنده",
+"ph": "AyandevaSavande",
+"src": "llm"
+},
+"آینه‌آیین": {
+"form": "آیِنه‌آیین",
+"ph": "Ayene?Ayin",
+"src": "llm"
+},
+"آینه‌رو": {
+"form": "آیِنه‌رو",
+"ph": "Ayeneru",
+"src": "llm"
+},
+"آینه‌زدای": {
+"form": "آیِنه‌زُدای",
+"ph": "AyenezodAy",
+"src": "llm"
+},
+"آینه‌زدایی": {
+"form": "آیِنه‌زُدایی",
+"ph": "AyenezodAyi",
+"src": "llm"
+},
+"آینه‌کش": {
+"form": "آیِنه‌کَش",
+"ph": "AyenekaS",
+"src": "llm"
+},
+"آینه‌نما": {
+"form": "آیِنه‌نَما",
+"ph": "AyenenamA",
+"src": "llm"
+},
+"آیین‌ودین": {
+"form": "آیین‌ودین",
+"ph": "?Ayinodin",
+"src": "llm"
+},
+"اباالحارث": {
+"form": "اَباالحارِث",
+"ph": "?abAlhAres",
+"src": "llm"
+},
+"ابانک": {
+"form": "اَبانَک",
+"ph": "?abAnak",
+"src": "llm"
+},
+"اباواما": {
+"form": "اَباوَاَمّا",
+"ph": "?abAva?ammA",
+"src": "llm"
+},
+"ابدآیت": {
+"form": "اَبَدآیَت",
+"ph": "?abad?Ayat",
+"src": "llm"
+},
+"ابدی‌الخفا": {
+"form": "اَبَدی‌اُلخَفا",
+"ph": "?abadiyolxafA",
+"src": "llm"
+},
+"ابرآگین": {
+"form": "اَبرآگین",
+"ph": "?abrAgin",
+"src": "llm"
+},
+"ابرگونه": {
+"form": "اَبرگونه",
+"ph": "?abrgune",
+"src": "llm"
+},
+"ابری ساز": {
+"form": "اَبری ساز",
+"ph": "?abrisAz",
+"src": "llm"
+},
+"ابری سازی": {
+"form": "اَبری سازی",
+"ph": "?abrisAzi",
+"src": "llm"
+},
+"ابطأ": {
+"form": "اَبطَأ",
+"ph": "?abta?",
+"src": "llm"
+},
+"ابلیسیا": {
+"form": "اِبلیسیا",
+"ph": "?eblisiyA",
+"src": "llm"
+},
+"ابن‌آوی": {
+"form": "اِبنِ‌آوی",
+"ph": "?ebne?Avi",
+"src": "llm"
+},
+"ابوالبناة": {
+"form": "اَبوالبَناة",
+"ph": "?abolbanAt",
+"src": "llm"
+},
+"ابولبینی": {
+"form": "اَبولُبِینی",
+"ph": "?abulobeyni",
+"src": "llm"
+},
+"اپی‌تلیما": {
+"form": "اِپی‌تِلیما",
+"ph": "?epitelimA",
+"src": "llm"
+},
+"اتادوسیژ": {
+"form": "اِتادوسیِژ",
+"ph": "?etAdusyeZ",
+"src": "llm"
+},
+"اتاوی": {
+"form": "اَتاوی",
+"ph": "?atAvi",
+"src": "llm"
+},
+"اتنولوژیست": {
+"form": "اِتنولوژیست",
+"ph": "?etnoloZist",
+"src": "llm"
+},
+"اتوشده": {
+"form": "اُتوشُده",
+"ph": "?otuSode",
+"src": "llm"
+},
+"اتومکانیسین": {
+"form": "اُتومِکانیسیِن",
+"ph": "?otomekAnisyen",
+"src": "llm"
+},
+"اجودان‌باشی": {
+"form": "اجودان‌باشی",
+"ph": "?AjudAnbASi",
+"src": "llm"
+},
+"اجودان‌باشی‌گری": {
+"form": "اجودان‌باشی‌گَری",
+"ph": "?AjudAnbASigari",
+"src": "llm"
+},
+"اجی‌مجی": {
+"form": "اَجی‌مَجی",
+"ph": "?ajimaji",
+"src": "llm"
+},
+"اجی‌مجی‌لاترجی": {
+"form": "اَجی‌مَجی‌لاتَرَجّی",
+"ph": "?ajimajilAtarajji",
+"src": "llm"
+},
+"احتریز": {
+"form": "اِحتُریز",
+"ph": "?ehtoriz",
+"src": "llm"
+},
+"احتیاط‌کارانه": {
+"form": "اِحتیاط‌کارانه",
+"ph": "?ehtiyAtkArAne",
+"src": "llm"
+},
+"احساس‌گرا": {
+"form": "اِحساس‌گِرا",
+"ph": "?ehsAsgerA",
+"src": "llm"
+},
+"اخترشمار": {
+"form": "اَختَرشُمار",
+"ph": "?axtarSomAr",
+"src": "llm"
+},
+"اخترشمر": {
+"form": "اَختَرشُمُر",
+"ph": "?axtarSomor",
+"src": "llm"
+},
+"اخصی": {
+"form": "اَخَصّی",
+"ph": "?axassi",
+"src": "llm"
+},
+"اخفائی": {
+"form": "اِخفائی",
+"ph": "?exfA?i",
+"src": "llm"
+},
+"اخوالزوجه": {
+"form": "اَخوالُزّوجه",
+"ph": "?axvAlozzoje",
+"src": "llm"
+},
+"ادرومیلی": {
+"form": "اِدرومیلی",
+"ph": "?edrumili",
+"src": "llm"
+},
+"ادعاء": {
+"form": "اِدِّعاء",
+"ph": "?edde?A?",
+"src": "llm"
+},
+"ادویجات": {
+"form": "اَدویجات",
+"ph": "?advijAt",
+"src": "llm"
+},
+"اذنبه": {
+"form": "اَذنَبه",
+"ph": "?aznabe",
+"src": "llm"
+},
+"ارانب‌سیر": {
+"form": "اَرانِب‌سِیر",
+"ph": "?arAnebseyr",
+"src": "llm"
+},
+"اربانه": {
+"form": "اَربانه",
+"ph": "?arbAne",
+"src": "llm"
+},
+"ارتزین": {
+"form": "اُرتِزین",
+"ph": "?ortezin",
+"src": "llm"
+},
+"ارتیک‌پریم": {
+"form": "اَرتیک‌پریم",
+"ph": "?artikprim",
+"src": "llm"
+},
+"اردورخوری": {
+"form": "اُردُورخوری",
+"ph": "?ordovrxori",
+"src": "llm"
+},
+"اردویسین": {
+"form": "اُردُویسین",
+"ph": "?ordovisin",
+"src": "llm"
+},
+"ارده‌ودوشاب": {
+"form": "اَرده‌وُدوشاب",
+"ph": "?ardevoduSAb",
+"src": "llm"
+},
+"ارده‌و‌شیره": {
+"form": "اَرده‌وُ‌شیره",
+"ph": "?ardevoSire",
+"src": "llm"
+},
+"ارزن‌پاک‌کنی": {
+"form": "اَرزَن‌پاک‌کُنی",
+"ph": "?arzanpAkkoni",
+"src": "llm"
+},
+"ارسمی": {
+"form": "اَرَسمی",
+"ph": "?arasmi",
+"src": "llm"
+},
+"ارطمسسا": {
+"form": "اَرطَمَسسا",
+"ph": "?artamassA",
+"src": "llm"
+},
+"ارطیه‌ماسیا": {
+"form": "اَرطیه‌ماسیا",
+"ph": "?artiyemAsiyA",
+"src": "llm"
+},
+"ارغج": {
+"form": "اَرغَج",
+"ph": "?arqaj",
+"src": "llm"
+},
+"ارکاکامس": {
+"form": "اَرکاکامِس",
+"ph": "?arkAkAmes",
+"src": "llm"
+},
+"ارکؤن": {
+"form": "اَرکُؤن",
+"ph": "?arkon",
+"src": "llm"
+},
+"ارمانوش": {
+"form": "اَرمانوش",
+"ph": "?armAnuS",
+"src": "llm"
+},
+"ارنبژ": {
+"form": "اَرَنبَژ",
+"ph": "?aranbaZ",
+"src": "llm"
+},
+"ارنبیژ": {
+"form": "اَرَنبیژ",
+"ph": "?aranbiZ",
+"src": "llm"
+},
+"ارنبیژه": {
+"form": "اَرَنبیژه",
+"ph": "?aranbiZe",
+"src": "llm"
+},
+"ارنیفس": {
+"form": "اَرنیفِس",
+"ph": "?arnifes",
+"src": "llm"
+},
+"ارنی‌گو": {
+"form": "اَرِنی‌گو",
+"ph": "?arenigu",
+"src": "llm"
+},
+"ارواح‌ العالمین‌ له‌ الفدا": {
+"form": "اَرواحُ‌ العالَمین‌ لَهُ‌ الفَدا",
+"ph": "?arvAhol?AlaminlaholfadA",
+"src": "llm"
+},
+"اروبس": {
+"form": "اُروبِس",
+"ph": "?orubes",
+"src": "llm"
+},
+"اروبیموس": {
+"form": "اُروبیموس",
+"ph": "?orubimus",
+"src": "llm"
+},
+"ارور": {
+"form": "اَروَر",
+"ph": "?arvar",
+"src": "llm"
+},
+"اروزو": {
+"form": "اُروزو",
+"ph": "?oruzu",
+"src": "llm"
+},
+"اروقلامیشی": {
+"form": "اَروقلامیشی",
+"ph": "?aruqlAmiSi",
+"src": "llm"
+},
+"اروندق": {
+"form": "اَروَندَق",
+"ph": "?arvandaq",
+"src": "llm"
+},
+"اروی‌پرست": {
+"form": "اَروی‌پَرَست",
+"ph": "?arviparast",
+"src": "llm"
+},
+"اریغابوشا": {
+"form": "اَریغابوشا",
+"ph": "?ariqAbuSA",
+"src": "llm"
+},
+"اریغانون": {
+"form": "اَریغانون",
+"ph": "?ariqAnun",
+"src": "llm"
+},
+"اریقابوشا": {
+"form": "اَریقابوشا",
+"ph": "?ariqAbuSA",
+"src": "llm"
+},
+"اریقانون": {
+"form": "اَریقانون",
+"ph": "?ariqAnun",
+"src": "llm"
+},
+"ارینوقرینوس": {
+"form": "اَرینوقرینوس",
+"ph": "?arinoqrinus",
+"src": "llm"
+},
+"ازبناگوش‌گذشته": {
+"form": "اَزبُناگوش‌گُذَشته",
+"ph": "azbonAguSgozaSte",
+"src": "llm"
+},
+"ازپادرآمده": {
+"form": "اَزپادَرآمَده",
+"ph": "azpAdarAmade",
+"src": "llm"
+},
+"ازپادرافتاده": {
+"form": "اَزپادَرُافتاده",
+"ph": "azpAdaroftAde",
+"src": "llm"
+},
+"ازحدگذشته": {
+"form": "اَزحَدّگُذَشته",
+"ph": "azhaddgozaSte",
+"src": "llm"
+},
+"ازره‌گشتار": {
+"form": "اَزرَه‌گَشتار",
+"ph": "azrahgaStAr",
+"src": "llm"
+},
+"اژدهاخو": {
+"form": "اَژدَهاخو",
+"ph": "aZdahAxu",
+"src": "llm"
+},
+"اسباب‌اثاثیه": {
+"form": "اَسبابِ‌اَثاثیّه",
+"ph": "asbAbeasAsiyye",
+"src": "llm"
+},
+"اسباب‌خورده": {
+"form": "اَسباب‌خورده",
+"ph": "asbAbxorde",
+"src": "llm"
+},
+"اسپ‌آموز": {
+"form": "اَسپ‌آموز",
+"ph": "aspAmuz",
+"src": "llm"
+},
+"استادبدوش‌ زن‌استادندوش": {
+"form": "اُستادبِدوش‌ زَنُ‌استادنَدوش",
+"ph": "ostAdbeduSzanostAdnaduS",
+"src": "llm"
+},
+"استادشت": {
+"form": "اِستادَشت",
+"ph": "estAdaSt",
+"src": "llm"
+},
+"استاده‌کننده": {
+"form": "اِستاده‌کُنَنده",
+"ph": "estAdekonande",
+"src": "llm"
+},
+"استاژیر": {
+"form": "اِستاژیر",
+"ph": "estAZir",
+"src": "llm"
+},
+"استاسین": {
+"form": "اِستاسین",
+"ph": "estAsin",
+"src": "llm"
+},
+"استخوان‌گم‌کرده": {
+"form": "اُستُخوان‌گُم‌کَرده",
+"ph": "ostoxAngomkarde",
+"src": "llm"
+},
+"استدیویی": {
+"form": "اِستُدیویی",
+"ph": "estodiyuyi",
+"src": "llm"
+},
+"استراح": {
+"form": "اِستِراح",
+"ph": "esterAh",
+"src": "llm"
+},
+"استطراداللباب": {
+"form": "اِستِطرادُاللُباب",
+"ph": "estetrAdollobAb",
+"src": "llm"
+},
+"استعارات‌آرایی": {
+"form": "اِستِعارات‌آرایی",
+"ph": "este?ArAtArAyi",
+"src": "llm"
+},
+"استعاره‌ی تبعی": {
+"form": "اِستِعاره‌یِ تَبَعی",
+"ph": "este?Areyetaba?i",
+"src": "llm"
+},
+"استعلایی": {
+"form": "اِستِعلایی",
+"ph": "este?lAyi",
+"src": "llm"
+},
+"استفراغ‌کش": {
+"form": "اِستِفراغ‌کِش",
+"ph": "estefrAqkeS",
+"src": "llm"
+},
+"استنباط‌شدنی": {
+"form": "اِستِنباط‌شُدَنی",
+"ph": "estenbAtSodani",
+"src": "llm"
+},
+"استنباط‌کردنی": {
+"form": "اِستِنباط‌کَردَنی",
+"ph": "estenbAtkardani",
+"src": "llm"
+},
+"استنباط‌کننده": {
+"form": "اِستِنباط‌کُنَنده",
+"ph": "estenbAtkonande",
+"src": "llm"
+},
+"استنباط‌گر": {
+"form": "اِستِنباط‌گَر",
+"ph": "estenbAtgar",
+"src": "llm"
+},
+"استنباطیه": {
+"form": "اِستِنباطیّه",
+"ph": "estenbAtiyye",
+"src": "llm"
+},
+"استنبلی": {
+"form": "اِستَنبُلی",
+"ph": "estanboli",
+"src": "llm"
+},
+"استنبولی": {
+"form": "اِستَنبولی",
+"ph": "estanbuli",
+"src": "llm"
+},
+"استودیویی": {
+"form": "اِستودیویی",
+"ph": "estudiyuyi",
+"src": "llm"
+},
+"استیفا عین": {
+"form": "اِستیفا عِین",
+"ph": "estifA?eyn",
+"src": "llm"
+},
+"استیفایی": {
+"form": "اِستیفایی",
+"ph": "estifAyi",
+"src": "llm"
+},
+"استیکان‌نعلبکی": {
+"form": "اِستیکان‌نَعلبَکی",
+"ph": "estikAnna?lbaki",
+"src": "llm"
+},
+"اسطقسیه": {
+"form": "اُسطُقُسّیّه",
+"ph": "ostoqossiyye",
+"src": "llm"
+},
+"اسکریپتی": {
+"form": "اِسکریپتی",
+"ph": "eskripti",
+"src": "llm"
+},
+"اسکنبول": {
+"form": "اِسکَنبول",
+"ph": "eskanbol",
+"src": "llm"
+},
+"اسکندرشیم": {
+"form": "اِسکَندَرشیم",
+"ph": "eskandarSim",
+"src": "llm"
+},
+"اسم‌الجمع": {
+"form": "اِسمُ‌الجَمع",
+"ph": "esmoljam?",
+"src": "llm"
+},
+"اسم‌گذاران": {
+"form": "اِسم‌گُذاران",
+"ph": "esmgozArAn",
+"src": "llm"
+},
+"اسولولو": {
+"form": "اُسولولو",
+"ph": "osolulu",
+"src": "llm"
+},
+"اسیدارسینو": {
+"form": "اَسیدارسینو",
+"ph": "asidArsino",
+"src": "llm"
+},
+"اشتراک کردن": {
+"form": "اِشتِراک کَردَن",
+"ph": "eSterAkkardan",
+"src": "llm"
+},
+"اشتراک‌کننده": {
+"form": "اِشتِراک‌کُنَنده",
+"ph": "eSterAkkonande",
+"src": "llm"
+},
+"اشتراک نمودن": {
+"form": "اِشتِراک نِمودَن",
+"ph": "eSterAknemudan",
+"src": "llm"
+},
+"اشک‌درچشم": {
+"form": "اَشک‌دَرچِشم",
+"ph": "aSkdarCeSm",
+"src": "llm"
+},
+"اشکنجه‌کاری": {
+"form": "اِشکَنجه‌کاری",
+"ph": "eSkanjekAri",
+"src": "llm"
+},
+"اصلاحات‌جویی": {
+"form": "اِصلاحات‌جویی",
+"ph": "eslAhAtjuyi",
+"src": "llm"
+},
+"اصولولو": {
+"form": "اُصولولو",
+"ph": "osolulu",
+"src": "llm"
+},
+"اضماراباضمار": {
+"form": "اِضمارابِاِضمار",
+"ph": "?ezmArAbe?ezmAr",
+"src": "llm"
+},
+"اطاعت داشتن از": {
+"form": "اِطاعَت داشتَن اَز",
+"ph": "?etA?atdAStan?az",
+"src": "llm"
+},
+"اطروفه": {
+"form": "اُطروفه",
+"ph": "?otrofe",
+"src": "llm"
+},
+"اعالی‌وادانی": {
+"form": "اَعالی‌وُاَدانی",
+"ph": "?a?Alivo?adAni",
+"src": "llm"
+},
+"اعداد‌و‌ارقام": {
+"form": "اَعداد‌و‌اَرقام",
+"ph": "?a?dAdo?arqAm",
+"src": "llm"
+},
+"اعطا داشتن در حق": {
+"form": "اِعطا داشتَن دَر حَقّ",
+"ph": "?e?tAdAStandarhaqq",
+"src": "llm"
+},
+"اعطا شدن": {
+"form": "اِعطا شُدَن",
+"ph": "?e?tASodan",
+"src": "llm"
+},
+"اعقال": {
+"form": "اِعقال",
+"ph": "?e?qAl",
+"src": "llm"
+},
+"اغانی‌گفتن": {
+"form": "اَغانی‌گُفتَن",
+"ph": "?aqAnigoftan",
+"src": "llm"
+},
+"اغتشاش داشتن": {
+"form": "اِغتِشاش داشتَن",
+"ph": "?eqteSASdAStan",
+"src": "llm"
+},
+"افانین": {
+"form": "اَفانین",
+"ph": "?afAnin",
+"src": "llm"
+},
+"افزون‌کنننده": {
+"form": "اَفزون‌کُنَنَّنده",
+"ph": "?afzunkonannande",
+"src": "llm"
+},
+"افعی‌نما": {
+"form": "اَفعی‌نَما",
+"ph": "?af?inamA",
+"src": "llm"
+},
+"افغان‌آور": {
+"form": "اَفغان‌آوَر",
+"ph": "?afqAn?Avar",
+"src": "llm"
+},
+"افنان": {
+"form": "اَفنان",
+"ph": "?afnAn",
+"src": "llm"
+},
+"اقالیم‌گشایی": {
+"form": "اَقالیم‌گُشایی",
+"ph": "?aqAlimgoSAyi",
+"src": "llm"
+},
+"اقتاچی‌بیکی": {
+"form": "اَقتاچی‌بِیکی",
+"ph": "?aqtACibeiki",
+"src": "llm"
+},
+"اقتدارزدایی": {
+"form": "اِقتِدارزُدایی",
+"ph": "?eqtedArzodAyi",
+"src": "llm"
+},
+"اقلیم گشودن": {
+"form": "اِقلیم گُشودَن",
+"ph": "?eqlimgoSudan",
+"src": "llm"
+},
+"اقیانوس‌پیمایی": {
+"form": "اُقیانوس‌پِیمایی",
+"ph": "?oqyAnuspeymAyi",
+"src": "llm"
+},
+"اکامه": {
+"form": "اَکامه",
+"ph": "?akAme",
+"src": "llm"
+},
+"الکتریکیه": {
+"form": "اِلِکتریکیّه",
+"ph": "?elektrikiyye",
+"src": "llm"
+},
+"الماس‌ربایی": {
+"form": "اَلماس‌رُبایی",
+"ph": "?almAsrobAyi",
+"src": "llm"
+},
+"الماس‌گدازی": {
+"form": "اَلماس‌گُدازی",
+"ph": "?almAsgodAzi",
+"src": "llm"
+},
+"امپراتوری‌گری": {
+"form": "اِمپِراتوری‌گَری",
+"ph": "?emperAturigari",
+"src": "llm"
+},
+"انباردگی": {
+"form": "اَنباردِگی",
+"ph": "?anbArdegi",
+"src": "llm"
+},
+"انباردن": {
+"form": "اَنباردَن",
+"ph": "?anbArdan",
+"src": "llm"
+},
+"انبارده": {
+"form": "اَنبارده",
+"ph": "?anbArde",
+"src": "llm"
+},
+"انبارشده": {
+"form": "اَنبارشُده",
+"ph": "?anbArSode",
+"src": "llm"
+},
+"انبارنده": {
+"form": "اَنبارَنده",
+"ph": "?anbArande",
+"src": "llm"
+},
+"انباریدن": {
+"form": "اَنباریدَن",
+"ph": "?anbAridan",
+"src": "llm"
+},
+"انباریه": {
+"form": "اَنباریه",
+"ph": "?anbAriye",
+"src": "llm"
+},
+"انبج": {
+"form": "اَنبَج",
+"ph": "?anbaj",
+"src": "llm"
+},
+"انبجات": {
+"form": "اَنبَجات",
+"ph": "?anbajAt",
+"src": "llm"
+},
+"انبرباریس": {
+"form": "اَنبَرباریس",
+"ph": "?anbarbAris",
+"src": "llm"
+},
+"انبوه‌انبوه": {
+"form": "اَنبوه‌اَنبوه",
+"ph": "?anbuh?anbuh",
+"src": "llm"
+},
+"انبوه‌خادم": {
+"form": "اَنبوه‌خادِم",
+"ph": "?anbuhxAdem",
+"src": "llm"
+},
+"انبوه‌ریش": {
+"form": "اَنبوه‌ریش",
+"ph": "?anbuhriS",
+"src": "llm"
+},
+"انبوه‌شاخ": {
+"form": "اَنبوه‌شاخ",
+"ph": "?anbuhSAx",
+"src": "llm"
+},
+"انبوه‌کار": {
+"form": "اَنبوه‌کار",
+"ph": "?anbuhkAr",
+"src": "llm"
+},
+"انبوه‌گن": {
+"form": "اَنبوه‌گَن",
+"ph": "?anbuhgan",
+"src": "llm"
+},
+"انبوه‌محاسن": {
+"form": "اَنبوه‌مَحاسِن",
+"ph": "?anbuhmahAsen",
+"src": "llm"
+},
+"انبوه‌مژه": {
+"form": "اَنبوه‌مُژه",
+"ph": "?anbuhmoZe",
+"src": "llm"
+},
+"انبوه‌موی": {
+"form": "اَنبوه‌موی",
+"ph": "?anbuhmuy",
+"src": "llm"
+},
+"انبه‌جولی": {
+"form": "اَنبُه‌جولی",
+"ph": "?anbohjuli",
+"src": "llm"
+},
+"انبه‌جوی": {
+"form": "اَنبُه‌جوی",
+"ph": "?anbohjuy",
+"src": "llm"
+},
+"انبه‌شاخ": {
+"form": "اَنبُه‌شاخ",
+"ph": "?anbohSAx",
+"src": "llm"
+},
+"انپاشتن": {
+"form": "اَنپاشتَن",
+"ph": "?anpAStan",
+"src": "llm"
+},
+"انپاشته": {
+"form": "اَنپاشته",
+"ph": "?anpASte",
+"src": "llm"
+},
+"انتها به چیزی بودن": {
+"form": "اِنتِها به چیزی بودَن",
+"ph": "?entehAbeCizibudan",
+"src": "llm"
+},
+"انجم‌انتظام": {
+"form": "اَنجُم‌اِنتِظام",
+"ph": "?anjom?entezAm",
+"src": "llm"
+},
+"انجم‌تزیین": {
+"form": "اَنجُم‌تَزیین",
+"ph": "?anjomtazyin",
+"src": "llm"
+},
+"انداوفتادن": {
+"form": "اَنداوُفتادَن",
+"ph": "?andAvoftAdan",
+"src": "llm"
+},
+"انسان‌العیون": {
+"form": "اِنسانُ‌العُیون",
+"ph": "?ensAnol?oyun",
+"src": "llm"
+},
+"انسان‌خصلت": {
+"form": "اِنسان‌خِصلَت",
+"ph": "?ensAnxeslat",
+"src": "llm"
+},
+"انسان‌زدایی": {
+"form": "اِنسان‌زُدایی",
+"ph": "?ensAnzodAyi",
+"src": "llm"
+},
+"انسان‌صورت": {
+"form": "اِنسان‌صورَت",
+"ph": "?ensAnsurat",
+"src": "llm"
+},
+"انسان‌گرایانه": {
+"form": "اِنسان‌گِرایانه",
+"ph": "?ensAngerAyAne",
+"src": "llm"
+},
+"انگبین‌فام": {
+"form": "اَنگَبین‌فام",
+"ph": "?angabinfAm",
+"src": "llm"
+},
+"اوباش‌وارازل": {
+"form": "اوباش‌واراَزَل",
+"ph": "?obASvAr?azal",
+"src": "llm"
+},
+"اوباش‌وارزال": {
+"form": "اوباش‌وارزال",
+"ph": "?obASvArzAl",
+"src": "llm"
+},
+"اوسابدوش زن‌اوساندوش": {
+"form": "اوسابدوش زَن‌اوساندوش",
+"ph": "?usAbduSzan?usAnduS",
+"src": "llm"
+},
+"اوستابدوش‌ زن‌اوستاندوش": {
+"form": "اوستابدوش‌ زَن‌اوستاندوش",
+"ph": "?ustAbduSzan?ustAnduS",
+"src": "llm"
+},
+"اولادواحفاد": {
+"form": "اولادُوَاَحفاد",
+"ph": "?olAdova?ahfAd",
+"src": "llm"
+},
+"اولی‌واخری": {
+"form": "اَوَّلی‌واخَری",
+"ph": "?avvalio?Axari",
+"src": "llm"
+},
+"ایستگرایی": {
+"form": "ایستگِرایی",
+"ph": "?istgerAyi",
+"src": "llm"
+},
+"باساست": {
+"form": "باساست",
+"ph": "bAsAst",
+"src": "llm"
+},
+"بالاراده": {
+"form": "بِالاِراده",
+"ph": "bel?erAde",
+"src": "llm"
+},
+"بدادا": {
+"form": "بَدادا",
+"ph": "badAdA",
+"src": "llm"
+},
+"برنامه‌ی کاربردی": {
+"form": "بَرنامه‌یِ کاربُردی",
+"ph": "barnAmeyekArbordi",
+"src": "llm"
+},
+"بستادوه": {
+"form": "بَستادوه",
+"ph": "bastAduh",
+"src": "llm"
+},
+"بوروکراتیسم": {
+"form": "بوروکراتیسم",
+"ph": "burokrAtism",
+"src": "llm"
+},
+"بی‌نام‌وننگ": {
+"form": "بی‌نام‌ونَنگ",
+"ph": "binAmonang",
+"src": "llm"
+},
+"بینایی‌سنج": {
+"form": "بینایی‌سَنج",
+"ph": "binAyisanj",
+"src": "llm"
+},
+"پایه‌واساس": {
+"form": "پایه‌وُاَساس",
+"ph": "pAyevo?asAs",
+"src": "llm"
+},
+"پرانبوه": {
+"form": "پُراَنبوه",
+"ph": "por?anbuh",
+"src": "llm"
+},
+"پرانبه": {
+"form": "پُراَنبه",
+"ph": "por?anbe",
+"src": "llm"
+},
+"تحریف‌ستیز": {
+"form": "تَحریف‌سِتیز",
+"ph": "tahrifsetiz",
+"src": "llm"
+},
+"جایزةالاراده": {
+"form": "جایِزَةُالاِراده",
+"ph": "jAyezatol?erAde",
+"src": "llm"
+},
+"جبرواختیار": {
+"form": "جَبرواِختیار",
+"ph": "jabro?extiyAr",
+"src": "llm"
+},
+"چهاررئیس": {
+"form": "چَهاررَئیس",
+"ph": "CahArra?is",
+"src": "llm"
+},
+"حائضه": {
+"form": "حائِضه",
+"ph": "hA?eze",
+"src": "llm"
+},
+"حسب‌ارادت": {
+"form": "حَسبِ‌اِرادَت",
+"ph": "hasbe?erAdat",
+"src": "llm"
+},
+"خشک‌آمار": {
+"form": "خُشک‌آمار",
+"ph": "xoSk?AmAr",
+"src": "llm"
+},
+"خوش‌ادا": {
+"form": "خوش‌اَدا",
+"ph": "xoS?adA",
+"src": "llm"
+},
+"خون‌سیاوشان": {
+"form": "خونِ‌سیاوَشان",
+"ph": "xunesiyAvaSAn",
+"src": "llm"
+},
+"دائم‌الاختلاف": {
+"form": "دائِمُ‌الِاختِلاف",
+"ph": "dA?emolextelAf",
+"src": "llm"
+},
+"دائم‌الاوقات": {
+"form": "دائِمُ‌الاوقات",
+"ph": "dA?emol?oqAt",
+"src": "llm"
+},
+"دائم‌الجود": {
+"form": "دائِمُ‌الجود",
+"ph": "dA?emoljud",
+"src": "llm"
+},
+"دائم‌الحرکه": {
+"form": "دائِمُ‌الحَرِکه",
+"ph": "dA?emolhareke",
+"src": "llm"
+},
+"داخله و خارجه": {
+"form": "داخِله وُ خارِجه",
+"ph": "dAxelevoxAreje",
+"src": "llm"
+},
+"داروودرمان": {
+"form": "دارووُدَرمان",
+"ph": "dAruvodarmAn",
+"src": "llm"
+},
+"دایم‌الاتصال": {
+"form": "دایِمُ‌الِاتِّصال",
+"ph": "dAyemolettesAl",
+"src": "llm"
+},
+"دایم‌الاحوال": {
+"form": "دایِمُ‌الاَحوال",
+"ph": "dAyemol?ahvAl",
+"src": "llm"
+},
+"دایم‌الفروغ": {
+"form": "دایِمُ‌الفُروغ",
+"ph": "dAyemolforuq",
+"src": "llm"
+},
+"دایم‌المعروف": {
+"form": "دایِمُ‌المَعروف",
+"ph": "dAyemolma?ruf",
+"src": "llm"
+},
+"دایم‌الوجد": {
+"form": "دایِمُ‌الوَجد",
+"ph": "dAyemolvajd",
+"src": "llm"
+},
+"دایم‌نظر": {
+"form": "دایِم‌نَظَر",
+"ph": "dAyemnazar",
+"src": "llm"
+},
+"دخانی‌نژاد": {
+"form": "دُخانی‌نِژاد",
+"ph": "doxAnineZAd",
+"src": "llm"
+},
+"دراژخشیدن": {
+"form": "دِراژخَشیدَن",
+"ph": "derAZxaSidan",
+"src": "llm"
+},
+"در استعمال داشتن": {
+"form": "دَر اِستِعمال داشتَن",
+"ph": "dar?este?mAldAStan",
+"src": "llm"
+},
+"درشت‌استخوان": {
+"form": "دُرُشتُ‌استُخوان",
+"ph": "doroSto?stoxAn",
+"src": "llm"
+},
+"دماغ‌گنجشک": {
+"form": "دَماغ‌گُنجِشک",
+"ph": "damAqgonjeSk",
+"src": "llm"
+},
+"دنیاودینا": {
+"form": "دُنیاوُدینا",
+"ph": "donyAvodinA",
+"src": "llm"
+},
+"دواء": {
+"form": "دَواء",
+"ph": "davA?",
+"src": "llm"
+},
+"دواجو": {
+"form": "دَواجو",
+"ph": "davAju",
+"src": "llm"
+},
+"دواجویی": {
+"form": "دَواجویی",
+"ph": "davAjuyi",
+"src": "llm"
+},
+"دواودرمان": {
+"form": "دَواوُدَرمان",
+"ph": "davAvodarmAn",
+"src": "llm"
+},
+"دواودکتر": {
+"form": "دَواوُدُکتُر",
+"ph": "davAvodoktor",
+"src": "llm"
+},
+"دون‌الاثاث": {
+"form": "دونُ‌الاَثاث",
+"ph": "dunol?asAs",
+"src": "llm"
+},
+"دون‌نژاد": {
+"form": "دون‌نِژاد",
+"ph": "dunneZAd",
+"src": "llm"
+},
+"دیپلومات": {
+"form": "دیپلومات",
+"ph": "diplomAt",
+"src": "llm"
+},
+"دیناودنیا": {
+"form": "دیناوُدُنیا",
+"ph": "dinAvodonyA",
+"src": "llm"
+},
+"دین‌بر": {
+"form": "دین‌بَر",
+"ph": "dinbar",
+"src": "llm"
+},
+"ذکرگویی": {
+"form": "ذِکرگویی",
+"ph": "zekrguyi",
+"src": "llm"
+},
+"ذوق‌آزمایی": {
+"form": "ذوق‌آزمایی",
+"ph": "zoqAzmAyi",
+"src": "llm"
+},
+"رأس‌ورئیس": {
+"form": "رَأس‌ورَئیس",
+"ph": "ra?sora?is",
+"src": "llm"
+},
+"رئیس‌جمهوریه": {
+"form": "رَئیسِ‌جُمهوریه",
+"ph": "ra?isejomhuriye",
+"src": "llm"
+},
+"رئیس‌دفتر": {
+"form": "رَئیسِ‌دَفتَر",
+"ph": "ra?isedaftar",
+"src": "llm"
+},
+"ربیان": {
+"form": "رُبیان",
+"ph": "robiyAn",
+"src": "llm"
+},
+"رحم‌وانصاف": {
+"form": "رَحم‌واِنصاف",
+"ph": "rahmo?ensAf",
+"src": "llm"
+},
+"زایداماکان": {
+"form": "زایِداماکان",
+"ph": "zAyedmAkAn",
+"src": "llm"
+},
+"زدائیدن": {
+"form": "زُدائیدَن",
+"ph": "zodA?idan",
+"src": "llm"
+},
+"زغال‌گیر": {
+"form": "زُغال‌گیر",
+"ph": "zoqAlgir",
+"src": "llm"
+},
+"زمین‌وزمان": {
+"form": "زَمین‌وزَمان",
+"ph": "zaminozamAn",
+"src": "llm"
+},
+"زهرخندرنان": {
+"form": "زَهرخَندرَنان",
+"ph": "zahrxandranAn",
+"src": "llm"
+},
+"سالماغانما": {
+"form": "سالماغانما",
+"ph": "sAlmAqAnmA",
+"src": "llm"
+},
+"سپاه‌آرا": {
+"form": "سِپاه‌آرا",
+"ph": "sepAhArA",
+"src": "llm"
+},
+"سپاهی‌وش": {
+"form": "سِپاهی‌وَش",
+"ph": "sepAhivaS",
+"src": "llm"
+},
+"سپه‌آرا": {
+"form": "سِپَه‌آرا",
+"ph": "sepahArA",
+"src": "llm"
+},
+"سپه‌افروزی": {
+"form": "سِپَهَ‌افروزی",
+"ph": "sepahafruzi",
+"src": "llm"
+},
+"سپه‌انگیز": {
+"form": "سِپَهَ‌انگیز",
+"ph": "sepahangiz",
+"src": "llm"
+},
+"ستاده‌به‌پای": {
+"form": "سِتاده‌به‌پای",
+"ph": "setAdebepAy",
+"src": "llm"
+},
+"ستم‌توز": {
+"form": "سِتَم‌توز",
+"ph": "setamtuz",
+"src": "llm"
+},
+"ستم‌کیش": {
+"form": "سِتَم‌کیش",
+"ph": "setamkiS",
+"src": "llm"
+},
+"ستم‌کیشی": {
+"form": "سِتَم‌کیشی",
+"ph": "setamkiSi",
+"src": "llm"
+},
+"سحرنما": {
+"form": "سِحرنَما",
+"ph": "sehrnamA",
+"src": "llm"
+},
+"سطبرقوامی": {
+"form": "سِطَبرقَوامی",
+"ph": "setabrqavAmi",
+"src": "llm"
+},
+"سفت و سقط": {
+"form": "سِفت و سَقَط",
+"ph": "seftosaqat",
+"src": "llm"
+},
+"سفلیین": {
+"form": "سُفلیین",
+"ph": "sofliyin",
+"src": "llm"
+},
+"سفیدآب‌ساز": {
+"form": "سِفیدآب‌ساز",
+"ph": "sefidAbsAz",
+"src": "llm"
+},
+"سفیدآب‌سازی": {
+"form": "سِفیدآب‌سازی",
+"ph": "sefidAbsAzi",
+"src": "llm"
+},
+"سقاخوان": {
+"form": "سَقّاخوان",
+"ph": "saqqAxAn",
+"src": "llm"
+},
+"سکندرآیین": {
+"form": "سِکَندَرآیین",
+"ph": "sekandarAyin",
+"src": "llm"
+},
+"سلف‌فروش": {
+"form": "سَلَف‌فُروش",
+"ph": "salafforuS",
+"src": "llm"
+},
+"سمع و طاعت": {
+"form": "سَمع و طاعَت",
+"ph": "sam?otA?at",
+"src": "llm"
+},
+"سوبژکتیویته": {
+"form": "سوبژِکتیویته",
+"ph": "subZektivite",
+"src": "llm"
+},
+"سیم‌افشان": {
+"form": "سیمَ‌افشان",
+"ph": "simafSAn",
+"src": "llm"
+},
+"سیهک": {
+"form": "سیهک",
+"ph": "siyak",
+"src": "llm"
+},
+"شب‌بو": {
+"form": "شَب‌بو",
+"ph": "Sabbu",
+"src": "llm"
+},
+"شفق‌ساعد": {
+"form": "شَفَق‌ساعِد",
+"ph": "SafaqsA?ed",
+"src": "llm"
+},
+"شفق‌ستان": {
+"form": "شَفَقِ‌ستان",
+"ph": "SafaqestAn",
+"src": "llm"
+},
+"شیر‌آیین": {
+"form": "شیر‌آیین",
+"ph": "SirAyin",
+"src": "llm"
+},
+"شیرایی": {
+"form": "شیرایی",
+"ph": "SirAyi",
+"src": "llm"
+},
+"شیرباذنجان": {
+"form": "شیرباذِنجان",
+"ph": "SirbAzenjAn",
+"src": "llm"
+},
+"شیربرنج‌پز": {
+"form": "شیربِرِنج‌پَز",
+"ph": "Sirberenjpaz",
+"src": "llm"
+},
+"شیرجگر": {
+"form": "شیرجِگَر",
+"ph": "Sirjegar",
+"src": "llm"
+},
+"شیرخوردگی": {
+"form": "شیرخوردِگی",
+"ph": "Sirxordegi",
+"src": "llm"
+},
+"شیردزپای": {
+"form": "شیردُزپای",
+"ph": "SirdozpAy",
+"src": "llm"
+},
+"شیرربا": {
+"form": "شیررُبا",
+"ph": "SirrobA",
+"src": "llm"
+},
+"شیرمژه": {
+"form": "شیرمُژه",
+"ph": "SirmoZe",
+"src": "llm"
+},
+"شیریکی‌قالی": {
+"form": "شیریکی‌قالی",
+"ph": "SirikiqAli",
+"src": "llm"
+},
+"صحیحاسالما": {
+"form": "صَحیحاسالِما",
+"ph": "sahihAsAlemA",
+"src": "llm"
+},
+"صفهود": {
+"form": "صَفهود",
+"ph": "safhud",
+"src": "llm"
+},
+"طاق‌ورواق": {
+"form": "طاق‌وَرَواق",
+"ph": "tAqvaravAq",
+"src": "llm"
+},
+"طرداللباب": {
+"form": "طَردُاللُباب",
+"ph": "tardollobAb",
+"src": "llm"
+},
+"طردوعکس": {
+"form": "طَردوَعَکس",
+"ph": "tardva?aks",
+"src": "llm"
+},
+"ظاهز": {
+"form": "ظاهِز",
+"ph": "zAhez",
+"src": "llm"
+},
+"عصیان‌گرا": {
+"form": "عِصیان‌گِرا",
+"ph": "?esyAngerA",
+"src": "llm"
+},
+"عقل‌گرایی": {
+"form": "عَقل‌گِرایی",
+"ph": "?aqlgerAyi",
+"src": "llm"
+},
+"عنصرآرایی": {
+"form": "عُنصُرآرایی",
+"ph": "?onsorArAyi",
+"src": "llm"
+},
+"غانماسالما": {
+"form": "غانِماسالِما",
+"ph": "qAnemAsAlemA",
+"src": "llm"
+},
+"غانم‌وسالم": {
+"form": "غانِم‌وَسالِم",
+"ph": "qAnemvasAlem",
+"src": "llm"
+},
+"غرلامشی": {
+"form": "غُرلامِشی",
+"ph": "qorlAmeSi",
+"src": "llm"
+},
+"غفلة": {
+"form": "غَفلَة",
+"ph": "qaflat",
+"src": "llm"
+},
+"فایستادن": {
+"form": "فایِستادَن",
+"ph": "fAyestAdan",
+"src": "llm"
+},
+"فروایستادن": {
+"form": "فُروایستادَن",
+"ph": "foru?istAdan",
+"src": "llm"
+},
+"فروفتدن": {
+"form": "فُروفتَدَن",
+"ph": "foruftadan",
+"src": "llm"
+},
+"فوجافوجا": {
+"form": "فوجافوجا",
+"ph": "fojAfojA",
+"src": "llm"
+},
+"فوج‌فوج": {
+"form": "فوج‌فوج",
+"ph": "fojfoj",
+"src": "llm"
+},
+"کثبرالمعنی": {
+"form": "کَثبَرُالمَعنی",
+"ph": "kasbarolma?ni",
+"src": "llm"
+},
+"کلاش‌باف": {
+"form": "کِلاش‌باف",
+"ph": "kelASbAf",
+"src": "llm"
+},
+"کلاش‌بافی": {
+"form": "کِلاش‌بافی",
+"ph": "kelASbAfi",
+"src": "llm"
+},
+"کلاش‌دوزی": {
+"form": "کِلاش‌دوزی",
+"ph": "kelASduzi",
+"src": "llm"
+},
+"گالش‌سازی": {
+"form": "گالِش‌سازی",
+"ph": "gAleSsAzi",
+"src": "llm"
+},
+"مددیاب": {
+"form": "مَدَدیاب",
+"ph": "madadyAb",
+"src": "llm"
+},
+"مسترضی": {
+"form": "مُستَرضی",
+"ph": "mostarzi",
+"src": "llm"
+},
+"مستعارله": {
+"form": "مُستَعارُلَه",
+"ph": "mosta?Arolah",
+"src": "llm"
+},
+"مستعارمنه": {
+"form": "مُستَعارُمِنه",
+"ph": "mosta?Aromenh",
+"src": "llm"
+},
+"مستعدله": {
+"form": "مُستَعِدِّلَه",
+"ph": "mosta?eddelah",
+"src": "llm"
+},
+"مستنبطه": {
+"form": "مُستَنبَطه",
+"ph": "mostanbate",
+"src": "llm"
+},
+"مسقوط فیها": {
+"form": "مَسقوط فیها",
+"ph": "masqutfihA",
+"src": "llm"
+},
+"موروث‌ومکتسب": {
+"form": "موروث‌ومُکتَسَب",
+"ph": "morusomoktasab",
+"src": "llm"
+},
+"موروثی‌ومکتسبی": {
+"form": "موروثی‌ومُکتَسَبی",
+"ph": "morusiyomoktasabi",
+"src": "llm"
+},
+"موروثیه": {
+"form": "موروثیه",
+"ph": "morusiye",
+"src": "llm"
+},
+"مولکول‌گرم": {
+"form": "مولِکول‌گَرم",
+"ph": "molekulgarm",
+"src": "llm"
+},
+"نازک‌ادا": {
+"form": "نازُک‌اَدا",
+"ph": "nAzok?adA",
+"src": "llm"
+},
+"نامگذاری شدن": {
+"form": "نامگُذاری شُدَن",
+"ph": "nAmgozAriSodan",
+"src": "llm"
+},
+"نامورپیشگاه": {
+"form": "ناموَرپیشگاه",
+"ph": "nAmvarpiSgAh",
+"src": "llm"
+},
+"نامه‌ونام": {
+"form": "نامه‌وُنام",
+"ph": "nAmevonAm",
+"src": "llm"
+},
+"نظامی‌گرایانه": {
+"form": "نِظامی‌گِرایانه",
+"ph": "nezAmigerAyAne",
+"src": "llm"
+},
+"نکثبر": {
+"form": "نَکثبَر",
+"ph": "naksbar",
+"src": "llm"
+},
+"نوا و نام": {
+"form": "نَوا وُ نام",
+"ph": "navAvonAm",
+"src": "llm"
+},
+"وارث‌الانبیا": {
+"form": "وارِثُ‌الاَنبیا",
+"ph": "vAresol?anbiyA",
+"src": "llm"
+},
+"وارث‌الانبیاء المرسلین": {
+"form": "وارِثُ‌الاَنبیاءِ المُرسَلین",
+"ph": "vAresol?anbiyA?elmorsalin",
+"src": "llm"
+},
+"واستیدن": {
+"form": "واستیدَن",
+"ph": "vAstidan",
+"src": "llm"
+},
+"وایستیدن": {
+"form": "وایِستیدَن",
+"ph": "vAyestidan",
+"src": "llm"
+},
+"وگرچی": {
+"form": "وَگَرچی",
+"ph": "vagarCi",
+"src": "llm"
+},
+"هوپرورد": {
+"form": "هوپَروَرد",
+"ph": "huparvard",
+"src": "llm"
+},
+"احیاء‌العلوم": {
+"form": "اِحیاءُ‌العُلوم",
+"ph": "?ehyA?ol?olum",
+"src": "llm"
+},
+"استرادأ": {
+"form": "اِستِرادأً",
+"ph": "?esterAdan",
+"src": "llm"
+},
+"کاچ": {
+"form": "کاچ",
+"ph": "kAC",
+"src": "llm"
+},
+"منطقة‌البروج": {
+"form": "مَنطَقَةُ‌البُروج",
+"ph": "mantaqatolboruj",
+"src": "llm"
+},
+"مرأة‌المسلسله": {
+"form": "مَرأَةُ‌المُسَلسَله",
+"ph": "mar?atolmosalsale",
+"src": "llm"
+},
+"میکروسوئیچ": {
+"form": "میکروسوئیچ",
+"ph": "mikrosu?iC",
+"src": "llm"
+},
+"تأمل‌انگیز": {
+"form": "تَأَمُّل‌اَنگیز",
+"ph": "ta?ammol?angiz",
+"src": "llm"
+},
+"تریتیم": {
+"form": "تریتیُم",
+"ph": "tritiyom",
+"src": "llm"
+},
+"بسمه‌تعالی": {
+"form": "بِسمِهِ‌تَعالی",
+"ph": "besmeheta?AlA",
+"src": "llm"
+},
+"ابی‌الحسن": {
+"form": "اَبی‌الحَسَن",
+"ph": "abilhasan",
+"src": "llm"
+},
+"الیورتویست": {
+"form": "اُلیوِرتویست",
+"ph": "olivertvist",
+"src": "llm"
+},
+"اینشتنیم": {
+"form": "اِینشتِنیُم",
+"ph": "eynSteniyom",
+"src": "llm"
+},
+"فتوستنز": {
+"form": "فُتوستِنز",
+"ph": "fotostenz",
+"src": "llm"
+},
+"اوحدالدین": {
+"form": "اوحَدالدّین",
+"ph": "?ohadoddin",
+"src": "llm"
+},
+"نصف‌النهار": {
+"form": "نِصف‌النَّهار",
+"ph": "nesfonnahAr",
+"src": "llm"
+},
+"عمده‌‌فروش": {
+"form": "عُمده‌‌فُروش",
+"ph": "?omdeforuS",
+"src": "llm"
+},
+"چنبک": {
+"form": "چَنبَک",
+"ph": "Canbak",
+"src": "llm"
+},
+"رفوکاری": {
+"form": "رَفوکاری",
+"ph": "rafukAri",
+"src": "llm"
+},
+"عبدالسلام": {
+"form": "عَبدالسَّلام",
+"ph": "?abdossalAm",
+"src": "llm"
+},
+"چهارتایی": {
+"form": "چَهارتایی",
+"ph": "CahArtAyi",
+"src": "llm"
+},
+"عما‌قریب": {
+"form": "عَمّا‌قَریب",
+"ph": "?ammAqarib",
+"src": "llm"
+},
+"چهارسیلندر": {
+"form": "چَهارسیلَندر",
+"ph": "CahArsilandr",
+"src": "llm"
+},
+"چهارخانه": {
+"form": "چَهارخانه",
+"ph": "CahArxAne",
+"src": "llm"
+},
+"چهارزانو": {
+"form": "چَهارزانو",
+"ph": "CahArzAnu",
+"src": "llm"
+},
+"بی‌حمیت": {
+"form": "بی‌حَمیَّت",
+"ph": "bihamiyyat",
+"src": "llm"
+},
+"عتیقه‌‌فروش": {
+"form": "عَتیقه‌‌فُروش",
+"ph": "?atiqeforuS",
+"src": "llm"
+},
+"هیدروستاتیک": {
+"form": "هیدروستاتیک",
+"ph": "hidrostAtik",
+"src": "llm"
+},
+"گینه‌نو": {
+"form": "گینه‌نو",
+"ph": "gineno",
+"src": "llm"
+},
+"فروغ‌‌الزمان": {
+"form": "فُروغ‌‌الزَّمان",
+"ph": "foruqozzamAn",
+"src": "llm"
+},
+"شالاپ‌شلوپ": {
+"form": "شالاپ‌شُلوپ",
+"ph": "SAlApSolup",
+"src": "llm"
+},
+"خزانه‌داری‌کل": {
+"form": "خَزانه‌داریِ‌کُلّ",
+"ph": "xazAnedAriyekoll",
+"src": "llm"
+},
+"حق‌السکوت": {
+"form": "حَقّ‌السُّکوت",
+"ph": "haqqossokut",
+"src": "llm"
+},
+"بالاجوین": {
+"form": "بالاجُوِین",
+"ph": "bAlAjoveyn",
+"src": "llm"
+},
+"سنبل‌الطیب": {
+"form": "سُنبُل‌الطّیب",
+"ph": "sonbolottib",
+"src": "llm"
+},
+"حسام‌الدین": {
+"form": "حُسام‌الدّین",
+"ph": "hosAmoddin",
+"src": "llm"
+},
+"معظم‌لها": {
+"form": "مُعَظَّمُ‌لَها",
+"ph": "mo?azzamolahA",
+"src": "llm"
+},
+"لوازم‌التحریر‌فروش": {
+"form": "لَوازِم‌التَّحریر‌فُروش",
+"ph": "lavAzemottahrirforuS",
+"src": "llm"
+},
+"سیلیسیم": {
+"form": "سیلیسیم",
+"ph": "silisim",
+"src": "llm"
+},
+"علی‌الاجمال": {
+"form": "عَلی‌الُاجمال",
+"ph": "?alAlojmAl",
+"src": "llm"
+},
+"عیسی‌‌ابن‌‌مریم": {
+"form": "عیسی‌‌اِبنِ‌‌مَریَم",
+"ph": "?isA?ebnemaryam",
+"src": "llm"
+},
+"شمربن‌‌ذی‌‌الجوشن": {
+"form": "شِمرِبنِ‌‌ذی‌‌الجوشَن",
+"ph": "SemrebneziljoSan",
+"src": "llm"
+},
+"طریق‌‌التحقیق": {
+"form": "طَریق‌‌التَّحقیق",
+"ph": "tariqottahqiq",
+"src": "llm"
+},
+"چهارتاق": {
+"form": "چَهارتاق",
+"ph": "CahArtAq",
+"src": "llm"
+},
+"پوست‌گردوئی": {
+"form": "پوستِ‌گِردوئی",
+"ph": "pustegerdu?i",
+"src": "llm"
+},
+"میانجگیری": {
+"form": "میانجگیری",
+"ph": "miyAnjgiri",
+"src": "llm"
+},
+"مصوینت": {
+"form": "مَصوَیَنَت",
+"ph": "masvayanat",
+"src": "llm"
+},
+"عبدالشافی": {
+"form": "عَبدالشّافی",
+"ph": "?abdoSSAfi",
+"src": "llm"
+},
+"چهارشنبه‌شب": {
+"form": "چَهارشَنبه‌شَب",
+"ph": "CahArSanbeSab",
+"src": "llm"
+},
+"سیاسی‌‌امنیتی": {
+"form": "سیاسی‌‌اَمنیَتی",
+"ph": "siyAsi?amniyati",
+"src": "llm"
+},
+"زنبیلک": {
+"form": "زَنبیلَک",
+"ph": "zanbilak",
+"src": "llm"
+},
+"سریع‌التاثیر": {
+"form": "سَریع‌التَّاثیر",
+"ph": "sari?otta?sir",
+"src": "llm"
+},
+"دستک‌ودنبک": {
+"form": "دَستَک‌ودُنبَک",
+"ph": "dastakodonbak",
+"src": "llm"
+},
+"هو‌ی‌وهوس": {
+"form": "هَو‌ی‌وهَوَس",
+"ph": "havAohavas",
+"src": "llm"
+},
+"بیفراشتم": {
+"form": "بیَفراشتَم",
+"ph": "biyafrAStam",
+"src": "llm"
+},
+"بیفراشتی": {
+"form": "بیَفراشتی",
+"ph": "biyafrASti",
+"src": "llm"
+},
+"بیفراشت": {
+"form": "بیَفراشت",
+"ph": "biyafrASt",
+"src": "llm"
+},
+"بیفراشتیم": {
+"form": "بیَفراشتیم",
+"ph": "biyafrAStim",
+"src": "llm"
+},
+"بیفراشتید": {
+"form": "بیَفراشتید",
+"ph": "biyafrAStid",
+"src": "llm"
+},
+"بیفراشتند": {
+"form": "بیَفراشتَند",
+"ph": "biyafrAStand",
+"src": "llm"
+},
+"بیفرازم": {
+"form": "بیَفرازَم",
+"ph": "biyafrAzam",
+"src": "llm"
+},
+"بیفرازی": {
+"form": "بیَفرازی",
+"ph": "biyafrAzi",
+"src": "llm"
+},
+"بیفرازد": {
+"form": "بیَفرازَد",
+"ph": "biyafrAzad",
+"src": "llm"
+},
+"بیفرازیم": {
+"form": "بیَفرازیم",
+"ph": "biyafrAzim",
+"src": "llm"
+},
+"بیفرازید": {
+"form": "بیَفرازید",
+"ph": "biyafrAzid",
+"src": "llm"
+},
+"بیفرازند": {
+"form": "بیَفرازَند",
+"ph": "biyafrAzand",
+"src": "llm"
+},
+"بیفراز": {
+"form": "بیَفراز",
+"ph": "biyafrAz",
+"src": "llm"
+},
+"بیفروختم": {
+"form": "بیَفروختَم",
+"ph": "biyafruxtam",
+"src": "llm"
+},
+"بیفروختی": {
+"form": "بیَفروختی",
+"ph": "biyafruxti",
+"src": "llm"
+},
+"بیفروخت": {
+"form": "بیَفروخت",
+"ph": "biyafruxt",
+"src": "llm"
+},
+"بیفروختیم": {
+"form": "بیَفروختیم",
+"ph": "biyafruxtim",
+"src": "llm"
+},
+"بیفروختید": {
+"form": "بیَفروختید",
+"ph": "biyafruxtid",
+"src": "llm"
+},
+"بیفروختند": {
+"form": "بیَفروختَند",
+"ph": "biyafruxtand",
+"src": "llm"
+},
+"بیفروزم": {
+"form": "بیَفروزَم",
+"ph": "biyafruzam",
+"src": "llm"
+},
+"بیفروزی": {
+"form": "بیَفروزی",
+"ph": "biyafruzi",
+"src": "llm"
+},
+"بیفروزد": {
+"form": "بیَفروزَد",
+"ph": "biyafruzad",
+"src": "llm"
+},
+"بیفروزیم": {
+"form": "بیَفروزیم",
+"ph": "biyafruzim",
+"src": "llm"
+},
+"بیفروزید": {
+"form": "بیَفروزید",
+"ph": "biyafruzid",
+"src": "llm"
+},
+"بیفروزند": {
+"form": "بیَفروزَند",
+"ph": "biyafruzand",
+"src": "llm"
+},
+"بیفروز": {
+"form": "بیَفروز",
+"ph": "biyafruz",
+"src": "llm"
+},
+"بیفزودم": {
+"form": "بیَفزودَم",
+"ph": "biyafzudam",
+"src": "llm"
+},
+"بیفزودی": {
+"form": "بیَفزودی",
+"ph": "biyafzudi",
+"src": "llm"
+},
+"بیفزود": {
+"form": "بیَفزود",
+"ph": "biyafzud",
+"src": "llm"
+},
+"بیفزودیم": {
+"form": "بیَفزودیم",
+"ph": "biyafzudim",
+"src": "llm"
+},
+"بیفزودید": {
+"form": "بیَفزودید",
+"ph": "biyafzudid",
+"src": "llm"
+},
+"بیفزودند": {
+"form": "بیَفزودَند",
+"ph": "biyafzudand",
+"src": "llm"
+},
+"بیفزایم": {
+"form": "بیَفزایَم",
+"ph": "biyafzAyam",
+"src": "llm"
+},
+"بیفزایی": {
+"form": "بیَفزایی",
+"ph": "biyafzAyi",
+"src": "llm"
+},
+"بیفزاید": {
+"form": "بیَفزایَد",
+"ph": "biyafzAyad",
+"src": "llm"
+},
+"بیفزاییم": {
+"form": "بیَفزاییم",
+"ph": "biyafzAyim",
+"src": "llm"
+},
+"بیفزایید": {
+"form": "بیَفزایید",
+"ph": "biyafzAyid",
+"src": "llm"
+},
+"بیفزایند": {
+"form": "بیَفزایَند",
+"ph": "biyafzAyand",
+"src": "llm"
+},
+"بیفزا": {
+"form": "بیَفزا",
+"ph": "biyafzA",
+"src": "llm"
+},
+"بیفسردم": {
+"form": "بیَفسُردَم",
+"ph": "biyafsordam",
+"src": "llm"
+},
+"بیفسردی": {
+"form": "بیَفسُردی",
+"ph": "biyafsordi",
+"src": "llm"
+},
+"بیفسرد": {
+"form": "بیَفسُرد",
+"ph": "biyafsord",
+"src": "llm"
+},
+"بیفسردیم": {
+"form": "بیَفسُردیم",
+"ph": "biyafsordim",
+"src": "llm"
+},
+"بیفسردید": {
+"form": "بیَفسُردید",
+"ph": "biyafsordid",
+"src": "llm"
+},
+"بیفسردند": {
+"form": "بیَفسُردَند",
+"ph": "biyafsordand",
+"src": "llm"
+},
+"بیفسرم": {
+"form": "بیَفسُرَم",
+"ph": "biyafsoram",
+"src": "llm"
+},
+"بیفسری": {
+"form": "بیَفسُری",
+"ph": "biyafsori",
+"src": "llm"
+},
+"بیفسریم": {
+"form": "بیَفسُریم",
+"ph": "biyafsorim",
+"src": "llm"
+},
+"بیفسرید": {
+"form": "بیَفسُرید",
+"ph": "biyafsorid",
+"src": "llm"
+},
+"بیفسرند": {
+"form": "بیَفسُرَند",
+"ph": "biyafsorand",
+"src": "llm"
+},
+"بیفسر": {
+"form": "بیَفسُر",
+"ph": "biyafsor",
+"src": "llm"
+},
+"بیفشاندیم": {
+"form": "بیَفشاندیم",
+"ph": "biyafSAndim",
+"src": "llm"
+},
+"بیفشاندید": {
+"form": "بیَفشاندید",
+"ph": "biyafSAndid",
+"src": "llm"
+},
+"بیفشاندند": {
+"form": "بیَفشاندَند",
+"ph": "biyafSAndand",
+"src": "llm"
+},
+"بیفکندم": {
+"form": "بیَفکَندَم",
+"ph": "biyafkandam",
+"src": "llm"
+},
+"بیفکندی": {
+"form": "بیَفکَندی",
+"ph": "biyafkandi",
+"src": "llm"
+},
+"بیفکند": {
+"form": "بیَفکَند",
+"ph": "biyafkand",
+"src": "llm"
+},
+"بیفکندیم": {
+"form": "بیَفکَندیم",
+"ph": "biyafkandim",
+"src": "llm"
+},
+"بیفکندید": {
+"form": "بیَفکَندید",
+"ph": "biyafkandid",
+"src": "llm"
+},
+"بیفکندند": {
+"form": "بیَفکَندَند",
+"ph": "biyafkandand",
+"src": "llm"
+},
+"بیفکنم": {
+"form": "بیَفکَنَم",
+"ph": "biyafkanam",
+"src": "llm"
+},
+"بیفکنی": {
+"form": "بیَفکَنی",
+"ph": "biyafkani",
+"src": "llm"
+},
+"بیفکنیم": {
+"form": "بیَفکَنیم",
+"ph": "biyafkanim",
+"src": "llm"
+},
+"بیفکنید": {
+"form": "بیَفکَنید",
+"ph": "biyafkanid",
+"src": "llm"
+},
+"بیفکنند": {
+"form": "بیَفکَنَند",
+"ph": "biyafkanand",
+"src": "llm"
+},
+"بیفکن": {
+"form": "بیَفکَن",
+"ph": "biyafkan",
+"src": "llm"
+},
+"بینباشتم": {
+"form": "بیَنباشتَم",
+"ph": "biyanbAStam",
+"src": "llm"
+},
+"بینباشتی": {
+"form": "بیَنباشتی",
+"ph": "biyanbASti",
+"src": "llm"
+},
+"بینباشت": {
+"form": "بیَنباشت",
+"ph": "biyanbASt",
+"src": "llm"
+},
+"بینباشتیم": {
+"form": "بیَنباشتیم",
+"ph": "biyanbAStim",
+"src": "llm"
+},
+"بینباشتید": {
+"form": "بیَنباشتید",
+"ph": "biyanbAStid",
+"src": "llm"
+},
+"بینباشتند": {
+"form": "بیَنباشتَند",
+"ph": "biyanbAStand",
+"src": "llm"
+},
+"بینبارم": {
+"form": "بیَنبارَم",
+"ph": "biyanbAram",
+"src": "llm"
+},
+"بینباری": {
+"form": "بیَنباری",
+"ph": "biyanbAri",
+"src": "llm"
+},
+"بینبارد": {
+"form": "بیَنبارَد",
+"ph": "biyanbArad",
+"src": "llm"
+},
+"بینباریم": {
+"form": "بیَنباریم",
+"ph": "biyanbArim",
+"src": "llm"
+},
+"بینبارید": {
+"form": "بیَنبارید",
+"ph": "biyanbArid",
+"src": "llm"
+},
+"بینبارند": {
+"form": "بیَنبارَند",
+"ph": "biyanbArand",
+"src": "llm"
+},
+"بینبار": {
+"form": "بیَنبار",
+"ph": "biyanbAr",
+"src": "llm"
+},
+"بینجامیدم": {
+"form": "بیَنجامیدَم",
+"ph": "biyanjAmidam",
+"src": "llm"
+},
+"بینجامیدی": {
+"form": "بیَنجامیدی",
+"ph": "biyanjAmidi",
+"src": "llm"
+},
+"بینجامید": {
+"form": "بیَنجامید",
+"ph": "biyanjAmid",
+"src": "llm"
+},
+"بینجامیدیم": {
+"form": "بیَنجامیدیم",
+"ph": "biyanjAmidim",
+"src": "llm"
+},
+"بینجامیدید": {
+"form": "بیَنجامیدید",
+"ph": "biyanjAmidid",
+"src": "llm"
+},
+"بینجامیدند": {
+"form": "بیَنجامیدَند",
+"ph": "biyanjAmidand",
+"src": "llm"
+},
+"نینجامیدم": {
+"form": "نَیَنجامیدَم",
+"ph": "nayanjAmidam",
+"src": "llm"
+},
+"نینجامیدی": {
+"form": "نَیَنجامیدی",
+"ph": "nayanjAmidi",
+"src": "llm"
+},
+"نینجامید": {
+"form": "نَیَنجامید",
+"ph": "nayanjAmid",
+"src": "llm"
+},
+"نینجامیدیم": {
+"form": "نَیَنجامیدیم",
+"ph": "nayanjAmidim",
+"src": "llm"
+},
+"نینجامیدید": {
+"form": "نَیَنجامیدید",
+"ph": "nayanjAmidid",
+"src": "llm"
+},
+"نینجامیدند": {
+"form": "نَیَنجامیدَند",
+"ph": "nayanjAmidand",
+"src": "llm"
+},
+"نینجامیدهام": {
+"form": "نَیَنجامیدهاَم",
+"ph": "nayanjAmide?am",
+"src": "llm"
+},
+"نینجامیدهای": {
+"form": "نَیَنجامیدهای",
+"ph": "nayanjAmide?i",
+"src": "llm"
+},
+"نینجامیدهایم": {
+"form": "نَیَنجامیدهایم",
+"ph": "nayanjAmide?im",
+"src": "llm"
+},
+"نینجامیدهاید": {
+"form": "نَیَنجامیدهاید",
+"ph": "nayanjAmide?id",
+"src": "llm"
+},
+"نینجامیدهاند": {
+"form": "نَیَنجامیدهاَند",
+"ph": "nayanjAmide?and",
+"src": "llm"
+},
+"بینجامم": {
+"form": "بیَنجامَم",
+"ph": "biyanjAmam",
+"src": "llm"
+},
+"بینجامی": {
+"form": "بیَنجامی",
+"ph": "biyanjAmi",
+"src": "llm"
+},
+"بینجامد": {
+"form": "بیَنجامَد",
+"ph": "biyanjAmad",
+"src": "llm"
+},
+"بینجامیم": {
+"form": "بیَنجامیم",
+"ph": "biyanjAmim",
+"src": "llm"
+},
+"بینجامند": {
+"form": "بیَنجامَند",
+"ph": "biyanjAmand",
+"src": "llm"
+},
+"نینجامم": {
+"form": "نَیَنجامَم",
+"ph": "nayanjAmam",
+"src": "llm"
+},
+"نینجامی": {
+"form": "نَیَنجامی",
+"ph": "nayanjAmi",
+"src": "llm"
+},
+"نینجامد": {
+"form": "نَیَنجامَد",
+"ph": "nayanjAmad",
+"src": "llm"
+},
+"نینجامیم": {
+"form": "نَیَنجامیم",
+"ph": "nayanjAmim",
+"src": "llm"
+},
+"نینجامند": {
+"form": "نَیَنجامَند",
+"ph": "nayanjAmand",
+"src": "llm"
+},
+"بینجام": {
+"form": "بیَنجام",
+"ph": "biyanjAm",
+"src": "llm"
+},
+"نینجام": {
+"form": "نَیَنجام",
+"ph": "nayanjAm",
+"src": "llm"
+},
+"مینجام": {
+"form": "مَیَنجام",
+"ph": "mayanjAm",
+"src": "llm"
+},
+"بیندوختم": {
+"form": "بیَندوختَم",
+"ph": "biyanduxtam",
+"src": "llm"
+},
+"بیندوختی": {
+"form": "بیَندوختی",
+"ph": "biyanduxti",
+"src": "llm"
+},
+"بیندوخت": {
+"form": "بیَندوخت",
+"ph": "biyanduxt",
+"src": "llm"
+},
+"بیندوختیم": {
+"form": "بیَندوختیم",
+"ph": "biyanduxtim",
+"src": "llm"
+},
+"بیندوختید": {
+"form": "بیَندوختید",
+"ph": "biyanduxtid",
+"src": "llm"
+},
+"بیندوختند": {
+"form": "بیَندوختَند",
+"ph": "biyanduxtand",
+"src": "llm"
+},
+"نیندوختم": {
+"form": "نَیَندوختَم",
+"ph": "nayanduxtam",
+"src": "llm"
+},
+"نیندوختی": {
+"form": "نَیَندوختی",
+"ph": "nayanduxti",
+"src": "llm"
+},
+"نیندوخت": {
+"form": "نَیَندوخت",
+"ph": "nayanduxt",
+"src": "llm"
+},
+"نیندوختیم": {
+"form": "نَیَندوختیم",
+"ph": "nayanduxtim",
+"src": "llm"
+},
+"نیندوختید": {
+"form": "نَیَندوختید",
+"ph": "nayanduxtid",
+"src": "llm"
+},
+"نیندوختند": {
+"form": "نَیَندوختَند",
+"ph": "nayanduxtand",
+"src": "llm"
+},
+"نیندوختهام": {
+"form": "نَیَندوختِهام",
+"ph": "nayanduxteam",
+"src": "llm"
+},
+"نیندوختهای": {
+"form": "نَیَندوختهای",
+"ph": "nayanduxtei",
+"src": "llm"
+},
+"نیندوختهایم": {
+"form": "نَیَندوختهایم",
+"ph": "nayanduxteim",
+"src": "llm"
+},
+"نیندوختهاید": {
+"form": "نَیَندوختهاید",
+"ph": "nayanduxteid",
+"src": "llm"
+},
+"نیندوختهاند": {
+"form": "نَیَندوختِهاند",
+"ph": "nayanduxteand",
+"src": "llm"
+},
+"بیندوزم": {
+"form": "بیَندوزَم",
+"ph": "biyanduzam",
+"src": "llm"
+},
+"بیندوزی": {
+"form": "بیَندوزی",
+"ph": "biyanduzi",
+"src": "llm"
+},
+"بیندوزد": {
+"form": "بیَندوزَد",
+"ph": "biyanduzad",
+"src": "llm"
+},
+"بیندوزیم": {
+"form": "بیَندوزیم",
+"ph": "biyanduzim",
+"src": "llm"
+},
+"بیندوزید": {
+"form": "بیَندوزید",
+"ph": "biyanduzid",
+"src": "llm"
+},
+"بیندوزند": {
+"form": "بیَندوزَند",
+"ph": "biyanduzand",
+"src": "llm"
+},
+"نیندوزم": {
+"form": "نَیَندوزَم",
+"ph": "nayanduzam",
+"src": "llm"
+},
+"نیندوزی": {
+"form": "نَیَندوزی",
+"ph": "nayanduzi",
+"src": "llm"
+},
+"نیندوزد": {
+"form": "نَیَندوزَد",
+"ph": "nayanduzad",
+"src": "llm"
+},
+"نیندوزیم": {
+"form": "نَیَندوزیم",
+"ph": "nayanduzim",
+"src": "llm"
+},
+"نیندوزید": {
+"form": "نَیَندوزید",
+"ph": "nayanduzid",
+"src": "llm"
+},
+"نیندوزند": {
+"form": "نَیَندوزَند",
+"ph": "nayanduzand",
+"src": "llm"
+},
+"بیندوز": {
+"form": "بیَندوز",
+"ph": "biyanduz",
+"src": "llm"
+},
+"نیندوز": {
+"form": "نَیَندوز",
+"ph": "nayanduz",
+"src": "llm"
+},
+"بیندودم": {
+"form": "بیَندودَم",
+"ph": "biyandudam",
+"src": "llm"
+},
+"بیندودی": {
+"form": "بیَندودی",
+"ph": "biyandudi",
+"src": "llm"
+},
+"بیندود": {
+"form": "بیَندود",
+"ph": "biyandud",
+"src": "llm"
+},
+"بیندودیم": {
+"form": "بیَندودیم",
+"ph": "biyandudim",
+"src": "llm"
+},
+"بیندودید": {
+"form": "بیَندودید",
+"ph": "biyandudid",
+"src": "llm"
+},
+"بیندودند": {
+"form": "بیَندودَند",
+"ph": "biyandudand",
+"src": "llm"
+},
+"بیندایم": {
+"form": "بیَندایَم",
+"ph": "biyandAyam",
+"src": "llm"
+},
+"بیندایی": {
+"form": "بیَندایی",
+"ph": "biyandAyi",
+"src": "llm"
+},
+"بینداید": {
+"form": "بیَندایَد",
+"ph": "biyandAyad",
+"src": "llm"
+},
+"بینداییم": {
+"form": "بیَنداییم",
+"ph": "biyandAyim",
+"src": "llm"
+},
+"بیندایید": {
+"form": "بیَندایید",
+"ph": "biyandAyid",
+"src": "llm"
+},
+"بیندایند": {
+"form": "بیَندایَند",
+"ph": "biyandAyand",
+"src": "llm"
+},
+"بیندا": {
+"form": "بیَندا",
+"ph": "biyandA",
+"src": "llm"
+},
+"بیندیشیدم": {
+"form": "بیَندیشیدَم",
+"ph": "biyandiSidam",
+"src": "llm"
+},
+"بیندیشیدی": {
+"form": "بیَندیشیدی",
+"ph": "biyandiSidi",
+"src": "llm"
+},
+"بیندیشید": {
+"form": "بیَندیشید",
+"ph": "biyandiSid",
+"src": "llm"
+},
+"بیندیشیدیم": {
+"form": "بیَندیشیدیم",
+"ph": "biyandiSidim",
+"src": "llm"
+},
+"بیندیشیدید": {
+"form": "بیَندیشیدید",
+"ph": "biyandiSidid",
+"src": "llm"
+},
+"بیندیشیدند": {
+"form": "بیَندیشیدَند",
+"ph": "biyandiSidand",
+"src": "llm"
+},
+"بیندیشم": {
+"form": "بیَندیشَم",
+"ph": "biyandiSam",
+"src": "llm"
+},
+"بیندیشی": {
+"form": "بیَندیشی",
+"ph": "biyandiSi",
+"src": "llm"
+},
+"بیندیشد": {
+"form": "بیَندیشَد",
+"ph": "biyandiSad",
+"src": "llm"
+},
+"بیندیشیم": {
+"form": "بیَندیشیم",
+"ph": "biyandiSim",
+"src": "llm"
+},
+"بیندیشند": {
+"form": "بیَندیشَند",
+"ph": "biyandiSand",
+"src": "llm"
+},
+"بیندیش": {
+"form": "بیَندیش",
+"ph": "biyandiS",
+"src": "llm"
+},
+"بینگیختم": {
+"form": "بیَنگیختَم",
+"ph": "biyangixtam",
+"src": "llm"
+},
+"بینگیختی": {
+"form": "بیَنگیختی",
+"ph": "biyangixti",
+"src": "llm"
+},
+"بینگیخت": {
+"form": "بیَنگیخت",
+"ph": "biyangixt",
+"src": "llm"
+},
+"بینگیختیم": {
+"form": "بیَنگیختیم",
+"ph": "biyangixtim",
+"src": "llm"
+},
+"بینگیختید": {
+"form": "بیَنگیختید",
+"ph": "biyangixtid",
+"src": "llm"
+},
+"بینگیختند": {
+"form": "بیَنگیختَند",
+"ph": "biyangixtand",
+"src": "llm"
+},
+"همیبیزی": {
+"form": "هَمیبیزی",
+"ph": "hamibizi",
+"src": "llm"
+},
+"زیند": {
+"form": "زیند",
+"ph": "zind",
+"src": "llm"
+},
+"میزیم": {
+"form": "میزیم",
+"ph": "mizim",
+"src": "llm"
+},
+"میزیند": {
+"form": "میزیَند",
+"ph": "miziyand",
+"src": "llm"
+},
+"همیزیم": {
+"form": "هَمیزیم",
+"ph": "hamizim",
+"src": "llm"
+},
+"همیزید": {
+"form": "هَمیزید",
+"ph": "hamizid",
+"src": "llm"
+},
+"همیزیند": {
+"form": "هَمیزیَند",
+"ph": "hamiziyand",
+"src": "llm"
+},
+"نمیزیم": {
+"form": "نِمیزیم",
+"ph": "nemizim",
+"src": "llm"
+},
+"نمیزیند": {
+"form": "نِمیزیَند",
+"ph": "nemiziyand",
+"src": "llm"
+},
+"بزید": {
+"form": "بِزید",
+"ph": "bezid",
+"src": "llm"
+},
+"بزیند": {
+"form": "بِزیَند",
+"ph": "beziyand",
+"src": "llm"
+},
+"نزید": {
+"form": "نَزید",
+"ph": "nazid",
+"src": "llm"
+},
+"نزیند": {
+"form": "نَزیَند",
+"ph": "naziyand",
+"src": "llm"
+},
+"بیفگندم": {
+"form": "بیَفگَندَم",
+"ph": "biyafgandam",
+"src": "llm"
+},
+"بیفگندی": {
+"form": "بیَفگَندی",
+"ph": "biyafgandi",
+"src": "llm"
+},
+"بیفگند": {
+"form": "بیَفگَند",
+"ph": "biyafgand",
+"src": "llm"
+},
+"بیفگندیم": {
+"form": "بیَفگَندیم",
+"ph": "biyafgandim",
+"src": "llm"
+},
+"بیفگندید": {
+"form": "بیَفگَندید",
+"ph": "biyafgandid",
+"src": "llm"
+},
+"بیفگندند": {
+"form": "بیَفگَندَند",
+"ph": "biyafgandand",
+"src": "llm"
+},
+"بیفگنم": {
+"form": "بیَفگَنَم",
+"ph": "biyafganam",
+"src": "llm"
+},
+"بیفگنی": {
+"form": "بیَفگَنی",
+"ph": "biyafgani",
+"src": "llm"
+},
+"بیفگنیم": {
+"form": "بیَفگَنیم",
+"ph": "biyafganim",
+"src": "llm"
+},
+"بیفگنید": {
+"form": "بیَفگَنید",
+"ph": "biyafganid",
+"src": "llm"
+},
+"بیفگنند": {
+"form": "بیَفگَنَند",
+"ph": "biyafganand",
+"src": "llm"
+},
+"نیفگنم": {
+"form": "نَیَفگَنَم",
+"ph": "nayafganam",
+"src": "llm"
+},
+"نیفگنی": {
+"form": "نَیَفگَنی",
+"ph": "nayafgani",
+"src": "llm"
+},
+"نیفگنیم": {
+"form": "نَیَفگَنیم",
+"ph": "nayafganim",
+"src": "llm"
+},
+"نیفگنید": {
+"form": "نَیَفگَنید",
+"ph": "nayafganid",
+"src": "llm"
+},
+"نیفگنند": {
+"form": "نَیَفگَنَند",
+"ph": "nayafganand",
+"src": "llm"
+},
+"بیفگن": {
+"form": "بیَفگَن",
+"ph": "biyafgan",
+"src": "llm"
+},
+"نیفگن": {
+"form": "نَیَفگَن",
+"ph": "nayafgan",
+"src": "llm"
+},
+"میفگن": {
+"form": "مَیَفگَن",
+"ph": "mayafgan",
+"src": "llm"
+},
+"دربیفکندم": {
+"form": "دَربیَفکَندَم",
+"ph": "darbiyafkandam",
+"src": "llm"
+},
+"دربیفکندی": {
+"form": "دَربیَفکَندی",
+"ph": "darbiyafkandi",
+"src": "llm"
+},
+"دربیفکند": {
+"form": "دَربیَفکَند",
+"ph": "darbiyafkand",
+"src": "llm"
+},
+"دربیفکندیم": {
+"form": "دَربیَفکَندیم",
+"ph": "darbiyafkandim",
+"src": "llm"
+},
+"دربیفکندید": {
+"form": "دَربیَفکَندید",
+"ph": "darbiyafkandid",
+"src": "llm"
+},
+"دربیفکندند": {
+"form": "دَربیَفکَندَند",
+"ph": "darbiyafkandand",
+"src": "llm"
+},
+"درنیفکندم": {
+"form": "دَرنَیَفکَندَم",
+"ph": "darnayafkandam",
+"src": "llm"
+},
+"درنیفکندی": {
+"form": "دَرنَیَفکَندی",
+"ph": "darnayafkandi",
+"src": "llm"
+},
+"درنیفکند": {
+"form": "دَرنَیَفکَند",
+"ph": "darnayafkand",
+"src": "llm"
+},
+"درنیفکندیم": {
+"form": "دَرنَیَفکَندیم",
+"ph": "darnayafkandim",
+"src": "llm"
+},
+"درنیفکندید": {
+"form": "دَرنَیَفکَندید",
+"ph": "darnayafkandid",
+"src": "llm"
+},
+"درنیفکندند": {
+"form": "دَرنَیَفکَندَند",
+"ph": "darnayafkandand",
+"src": "llm"
+},
+"درنیفکندهام": {
+"form": "دَرنَیَفکَندهاَم",
+"ph": "darnayafkande?am",
+"src": "llm"
+},
+"دربیفکنم": {
+"form": "دَربیَفکَنَم",
+"ph": "darbiyafkanam",
+"src": "llm"
+},
+"دربیفکنی": {
+"form": "دَربیَفکَنی",
+"ph": "darbiyafkani",
+"src": "llm"
+},
+"دربیفکنیم": {
+"form": "دَربیَفکَنیم",
+"ph": "darbiyafkanim",
+"src": "llm"
+},
+"دربیفکنید": {
+"form": "دَربیَفکَنید",
+"ph": "darbiyafkanid",
+"src": "llm"
+},
+"دربیفکنند": {
+"form": "دَربیَفکَنَند",
+"ph": "darbiyafkanand",
+"src": "llm"
+},
+"دربیفکن": {
+"form": "دَربیَفکَن",
+"ph": "darbiyafkan",
+"src": "llm"
+},
+"برنینگیختم": {
+"form": "بَرنَیَنگیختَم",
+"ph": "barnayangixtam",
+"src": "llm"
+},
+"برنینگیختی": {
+"form": "بَرنَیَنگیختی",
+"ph": "barnayangixti",
+"src": "llm"
+},
+"برنینگیخت": {
+"form": "بَرنَیَنگیخت",
+"ph": "barnayangixt",
+"src": "llm"
+},
+"برنینگیختیم": {
+"form": "بَرنَیَنگیختیم",
+"ph": "barnayangixtim",
+"src": "llm"
+},
+"برنینگیختید": {
+"form": "بَرنَیَنگیختید",
+"ph": "barnayangixtid",
+"src": "llm"
+},
+"برنینگیختند": {
+"form": "بَرنَیَنگیختَند",
+"ph": "barnayangixtand",
+"src": "llm"
+},
+"برنینگیختهام": {
+"form": "بَرنَیَنگیختهاَم",
+"ph": "barnayangixte?am",
+"src": "llm"
+},
+"برنینگیختهای": {
+"form": "بَرنَیَنگیختهای",
+"ph": "barnayangixte?i",
+"src": "llm"
+},
+"برنینگیختهایم": {
+"form": "بَرنَیَنگیختهایم",
+"ph": "barnayangixte?im",
+"src": "llm"
+},
+"برنینگیختهاید": {
+"form": "بَرنَیَنگیختهاید",
+"ph": "barnayangixte?id",
+"src": "llm"
+},
+"برنینگیختهاند": {
+"form": "بَرنَیَنگیختهاَند",
+"ph": "barnayangixte?and",
+"src": "llm"
+},
+"بربیفکنی": {
+"form": "بَربیَفکَنی",
+"ph": "barbiyafkani",
+"src": "llm"
+},
+"بربیفکنیم": {
+"form": "بَربیَفکَنیم",
+"ph": "barbiyafkanim",
+"src": "llm"
+},
+"بربیفکنید": {
+"form": "بَربیَفکَنید",
+"ph": "barbiyafkanid",
+"src": "llm"
+},
+"بربیفکنند": {
+"form": "بَربیَفکَنَند",
+"ph": "barbiyafkanand",
+"src": "llm"
+},
+"بربیفکن": {
+"form": "بَربیَفکَن",
+"ph": "barbiyafkan",
+"src": "llm"
+},
+"بربیفشاندیم": {
+"form": "بَربیَفشاندیم",
+"ph": "barbiyafSAndim",
+"src": "llm"
+},
+"بربیفشاندید": {
+"form": "بَربیَفشاندید",
+"ph": "barbiyafSAndid",
+"src": "llm"
+},
+"بربیفشاندند": {
+"form": "بَربیَفشاندَند",
+"ph": "barbiyafSAndand",
+"src": "llm"
+},
+"بربیفروختم": {
+"form": "بَربیَفروختَم",
+"ph": "barbiyafruxtam",
+"src": "llm"
+},
+"بربیفروختی": {
+"form": "بَربیَفروختی",
+"ph": "barbiyafruxti",
+"src": "llm"
+},
+"بربیفروخت": {
+"form": "بَربیَفروخت",
+"ph": "barbiyafruxt",
+"src": "llm"
+},
+"بربیفروختیم": {
+"form": "بَربیَفروختیم",
+"ph": "barbiyafruxtim",
+"src": "llm"
+},
+"بربیفروختید": {
+"form": "بَربیَفروختید",
+"ph": "barbiyafruxtid",
+"src": "llm"
+},
+"بربیفروختند": {
+"form": "بَربیَفروختَند",
+"ph": "barbiyafruxtand",
+"src": "llm"
+},
+"بربیفروزم": {
+"form": "بَربیَفروزَم",
+"ph": "barbiyafruzam",
+"src": "llm"
+},
+"بربیفروزی": {
+"form": "بَربیَفروزی",
+"ph": "barbiyafruzi",
+"src": "llm"
+},
+"بربیفروزد": {
+"form": "بَربیَفروزَد",
+"ph": "barbiyafruzad",
+"src": "llm"
+},
+"بربیفروزیم": {
+"form": "بَربیَفروزیم",
+"ph": "barbiyafruzim",
+"src": "llm"
+},
+"بربیفروزید": {
+"form": "بَربیَفروزید",
+"ph": "barbiyafruzid",
+"src": "llm"
+},
+"بربیفروزند": {
+"form": "بَربیَفروزَند",
+"ph": "barbiyafruzand",
+"src": "llm"
+},
+"بربیفروز": {
+"form": "بَربیَفروز",
+"ph": "barbiyafruz",
+"src": "llm"
+},
+"بربیفراشتم": {
+"form": "بَربیَفراشتَم",
+"ph": "barbiyafrAStam",
+"src": "llm"
+},
+"بربیفراشتی": {
+"form": "بَربیَفراشتی",
+"ph": "barbiyafrASti",
+"src": "llm"
+},
+"بربیفراشت": {
+"form": "بَربیَفراشت",
+"ph": "barbiyafrASt",
+"src": "llm"
+},
+"بربیفراشتیم": {
+"form": "بَربیَفراشتیم",
+"ph": "barbiyafrAStim",
+"src": "llm"
+},
+"بربیفراشتید": {
+"form": "بَربیَفراشتید",
+"ph": "barbiyafrAStid",
+"src": "llm"
+},
+"بربیفراشتند": {
+"form": "بَربیَفراشتَند",
+"ph": "barbiyafrAStand",
+"src": "llm"
+},
+"بربیفرازم": {
+"form": "بَربیَفرازَم",
+"ph": "barbiyafrAzam",
+"src": "llm"
+},
+"بربیفرازی": {
+"form": "بَربیَفرازی",
+"ph": "barbiyafrAzi",
+"src": "llm"
+},
+"بربیفرازد": {
+"form": "بَربیَفرازَد",
+"ph": "barbiyafrAzad",
+"src": "llm"
+},
+"بربیفرازیم": {
+"form": "بَربیَفرازیم",
+"ph": "barbiyafrAzim",
+"src": "llm"
+},
+"بربیفرازید": {
+"form": "بَربیَفرازید",
+"ph": "barbiyafrAzid",
+"src": "llm"
+},
+"بربیفرازند": {
+"form": "بَربیَفرازَند",
+"ph": "barbiyafrAzand",
+"src": "llm"
+},
+"برنیفرازم": {
+"form": "بَرنیَفرازَم",
+"ph": "barniyafrAzam",
+"src": "llm"
+},
+"برنیفرازی": {
+"form": "بَرنیَفرازی",
+"ph": "barniyafrAzi",
+"src": "llm"
+},
+"برنیفرازد": {
+"form": "بَرنیَفرازَد",
+"ph": "barniyafrAzad",
+"src": "llm"
+},
+"برنیفرازیم": {
+"form": "بَرنیَفرازیم",
+"ph": "barniyafrAzim",
+"src": "llm"
+},
+"برنیفرازید": {
+"form": "بَرنیَفرازید",
+"ph": "barniyafrAzid",
+"src": "llm"
+},
+"برنیفرازند": {
+"form": "بَرنیَفرازَند",
+"ph": "barniyafrAzand",
+"src": "llm"
+},
+"بربیفراز": {
+"form": "بَربیَفراز",
+"ph": "barbiyafrAz",
+"src": "llm"
+},
+"برنیفراز": {
+"form": "بَرنیَفراز",
+"ph": "barniyafrAz",
+"src": "llm"
+},
+"برمیفراز": {
+"form": "بَرمیفراز",
+"ph": "barmifrAz",
+"src": "llm"
+},
+"امارات عربی متحده": {
+"form": "اِماراتِ عَرَبیِ مُتَّحِده",
+"ph": "?emArAte?arabiyemottahede",
+"src": "llm"
+},
+"انیمی": {
+"form": "اَنیمی",
+"ph": "?animi",
+"src": "llm"
+},
+"اورپا": {
+"form": "اورُپا",
+"ph": "?oropA",
+"src": "llm"
+},
+"تزیین کردن": {
+"form": "تَزیین کَردَن",
+"ph": "tazyinkardan",
+"src": "llm"
+},
+"تقویت شدن": {
+"form": "تَقویَت شُدَن",
+"ph": "taqviyatSodan",
+"src": "llm"
+},
+"تقویت نمودن": {
+"form": "تَقویَت نِمودَن",
+"ph": "taqviyatnemudan",
+"src": "llm"
+},
+"تقویت کردن": {
+"form": "تَقویَت کَردَن",
+"ph": "taqviyatkardan",
+"src": "llm"
+},
+"تنگی نفس": {
+"form": "تَنگیِ نَفَس",
+"ph": "tangiyenafas",
+"src": "llm"
+},
+"جنگ اسفلال طلبی": {
+"form": "جَنگِ اِسفِلال طَلَبی",
+"ph": "jange?esfelAltalabi",
+"src": "llm"
+},
+"جنگ جهانی دو م": {
+"form": "جَنگِ جَهانیِ دُوُّ م",
+"ph": "jangejahAniyedovvom",
+"src": "llm"
+},
+"جنگ جهانی یکم": {
+"form": "جَنگِ جَهانیِ یِکُم",
+"ph": "jangejahAniyeyekom",
+"src": "llm"
+},
+"خرمائی روشن": {
+"form": "خُرمائیِ روشَن",
+"ph": "xormA?iyeroSan",
+"src": "llm"
+},
+"روسیه سفید": {
+"form": "روسیه سِفید",
+"ph": "rusiyesefid",
+"src": "llm"
+},
+"ماموریت گرفتن": {
+"form": "مَاموریَت گِرِفتَن",
+"ph": "ma?muriyatgereftan",
+"src": "llm"
+},
+"مظلومیت زدن": {
+"form": "مَظلومیَت زَدَن",
+"ph": "mazlumiyatzadan",
+"src": "llm"
+},
+"وینتیان": {
+"form": "ویِنتیان",
+"ph": "viyentyAn",
+"src": "llm"
+},
+"پست هوائی": {
+"form": "پُستِ هَوائی",
+"ph": "postehavA?i",
+"src": "llm"
+},
+"کوپرنیسیم": {
+"form": "کوپِرنیسیُم",
+"ph": "kupernisiyom",
+"src": "llm"
+},
+"انرژی هسته‌ای": {
+"form": "اِنِرژیِ هَسته‌ای",
+"ph": "?enerZiyehaste?i",
+"src": "llm"
+},
+"جنگ جهانی دوم": {
+"form": "جَنگِ جَهانیِ دُوُّم",
+"ph": "jangejahAniyedovvom",
+"src": "llm"
+},
+"چینی ساده‌شده": {
+"form": "چینیِ ساده‌شُده",
+"ph": "CiniyesAdeSode",
+"src": "llm"
+},
+"سیب‌زمینی سرخ‌کرده": {
+"form": "سیب‌زَمینیِ سُرخ‌کَرده",
+"ph": "sibzaminiyesorxkarde",
+"src": "llm"
+},
+"واشینگتن دیسی": {
+"form": "واشینگتِن دیسی",
+"ph": "vASingtendisi",
+"src": "llm"
+},
+"آئروپلان": {
+"form": "آئِروپلان",
+"ph": "A?eroplAn",
+"src": "llm"
+},
+"آئروگرام": {
+"form": "آئِروگرام",
+"ph": "A?erogrAm",
+"src": "llm"
+},
+"آئین‌شناس": {
+"form": "آئین‌شِناس",
+"ph": "A?inSenAs",
+"src": "llm"
+},
+"آئین‌گزین": {
+"form": "آئین‌گُزین",
+"ph": "A?ingozin",
+"src": "llm"
+},
+"آب‌زدائی": {
+"form": "آب‌زُدائی",
+"ph": "AbzodA?i",
+"src": "llm"
+},
+"آتی‌الذکر": {
+"form": "آتی‌الذِّکر",
+"ph": "Atiyozzekr",
+"src": "llm"
+},
+"آخرالدواءالکی": {
+"form": "آخِرالدَّواءُالکِی",
+"ph": "AxeroddavA?olkey",
+"src": "llm"
+},
+"آلاوبالا": {
+"form": "آلاوُبالا",
+"ph": "AlAvobAlA",
+"src": "llm"
+},
+"آلمینیم": {
+"form": "آلمینیُم",
+"ph": "Alminiyom",
+"src": "llm"
+},
+"آل‌واوضاع": {
+"form": "آل‌وُاوضاع",
+"ph": "Alvo?ozA?",
+"src": "llm"
+},
+"آلومینیم": {
+"form": "آلومینیُم",
+"ph": "Aluminiyom",
+"src": "llm"
+},
+"آلومینیم‌ام‌جی": {
+"form": "آلومینیُمِ‌ام‌جی",
+"ph": "Aluminiyomemji",
+"src": "llm"
+},
+"آلومینیم‌ام‌جی‌اس": {
+"form": "آلومینیُمِ‌ام‌جی‌اِس",
+"ph": "Aluminiyomemjies",
+"src": "llm"
+},
+"آلومینیم‌ساز": {
+"form": "آلومینیُم‌ساز",
+"ph": "AluminiyomsAz",
+"src": "llm"
+},
+"آلومینیم‌سازی": {
+"form": "آلومینیُم‌سازی",
+"ph": "AluminiyomsAzi",
+"src": "llm"
+},
+"آنگولائی": {
+"form": "آنگولائی",
+"ph": "AngolA?i",
+"src": "llm"
+},
+"ابتلی": {
+"form": "اِبتِلی",
+"ph": "ebtelA",
+"src": "llm"
+},
+"ابدیة‌الظهور": {
+"form": "اَبَدیَة‌الظُّهور",
+"ph": "abadiyatozzohur",
+"src": "llm"
+},
+"اذیت‌وآزار": {
+"form": "اَذیَّت‌وآزار",
+"ph": "aziyyato?AzAr",
+"src": "llm"
+},
+"استوز": {
+"form": "اُستوز",
+"ph": "ostuz",
+"src": "llm"
+},
+"اعلی‌علیین": {
+"form": "اَعلی‌عِلّیّین",
+"ph": "a?lA?elliyyin",
+"src": "llm"
+},
+"انسانیت‌گرا": {
+"form": "اِنسانیَّت‌گِرا",
+"ph": "ensAniyyatgerA",
+"src": "llm"
+},
+"دائم‌الترشح": {
+"form": "دائِم‌التَّرَشُّح",
+"ph": "dA?emottaraSSoh",
+"src": "llm"
+},
+"دائم‌الصوم": {
+"form": "دائِم‌الصّوم",
+"ph": "dA?emossom",
+"src": "llm"
+},
+"دائم‌النشو": {
+"form": "دائِم‌النَّشو",
+"ph": "dA?emonnaSv",
+"src": "llm"
+},
+"دایم‌الصحه": {
+"form": "دایِم‌الصِّحّه",
+"ph": "dAyemossehhe",
+"src": "llm"
+},
+"دایم‌الصعود": {
+"form": "دایِم‌الصُّعود",
+"ph": "dAyemosso?ud",
+"src": "llm"
+},
+"دواالتربد": {
+"form": "دَواالتُّربُد",
+"ph": "davAottorbod",
+"src": "llm"
+},
+"دواءالتربدی": {
+"form": "دَواءالتُّربُدی",
+"ph": "davA?ottorbodi",
+"src": "llm"
+},
+"دواءالترنجبین": {
+"form": "دَواءالتَّرَنجَبین",
+"ph": "davA?ottaranjabin",
+"src": "llm"
+},
+"دواءالتودریین": {
+"form": "دَواءالتّودریین",
+"ph": "davA?ottudriyin",
+"src": "llm"
+},
+"دواءالذراریح": {
+"form": "دَواءالذَّراریح",
+"ph": "davA?ozzarArih",
+"src": "llm"
+},
+"دواءالرأس": {
+"form": "دَواءالرَّأس",
+"ph": "davA?orra?s",
+"src": "llm"
+},
+"دواءالرمان": {
+"form": "دَواءالرُّمّان",
+"ph": "davA?orrommAn",
+"src": "llm"
+},
+"دواءالریوندی": {
+"form": "دَواءالرّیوَندی",
+"ph": "davA?orrivandi",
+"src": "llm"
+},
+"دواءالصبر": {
+"form": "دَواءالصَّبر",
+"ph": "davA?ossabr",
+"src": "llm"
+},
+"دواءالصدر": {
+"form": "دَواءالصَّدر",
+"ph": "davA?ossadr",
+"src": "llm"
+},
+"دون‌السلب": {
+"form": "دون‌السَّلب",
+"ph": "dunossalb",
+"src": "llm"
+},
+"رکن‌الدنیا‌والدین": {
+"form": "رُکن‌الدُّنیا‌والدّین",
+"ph": "roknoddonyAvaddin",
+"src": "llm"
+},
+"رکن‌الدین‌والدنیا": {
+"form": "رُکن‌الدّین‌والدُّنیا",
+"ph": "roknoddinvaddonyA",
+"src": "llm"
+},
+"سبع‌الشداد": {
+"form": "سَبع‌الشِّداد",
+"ph": "sab?oSSedAd",
+"src": "llm"
+},
+"سلف‌الصدق": {
+"form": "سَلَف‌الصِّدق",
+"ph": "salafossedq",
+"src": "llm"
+},
+"سلف‌الی‌خلف": {
+"form": "سَلَف‌اِلی‌خَلَف",
+"ph": "salaf?elAxalaf",
+"src": "llm"
+},
+"شدالشجاعة": {
+"form": "شَدّالشُّجاعَة",
+"ph": "SaddoSSojA?at",
+"src": "llm"
+},
+"شدالصلح‌والعتاب": {
+"form": "شَدّالصُّلحُ‌وَالعِتاب",
+"ph": "Saddossolhoval?etAb",
+"src": "llm"
+},
+"شدالضحک": {
+"form": "شَدّالضَّحک",
+"ph": "Saddozzahk",
+"src": "llm"
+},
+"صاحب‌السجن": {
+"form": "صاحِب‌السِّجن",
+"ph": "sAhebossejn",
+"src": "llm"
+},
+"عیدالاضحی": {
+"form": "عِیدُالاَضحی",
+"ph": "?eydol?azhA",
+"src": "llm"
+},
+"مستعدالسفارة": {
+"form": "مُستَعِدّالسِّفارَة",
+"ph": "mosta?eddossefArat",
+"src": "llm"
+},
+"منحرف‌الاولی": {
+"form": "مُنحَرِفُ‌الاولی",
+"ph": "monharefol?ulA",
+"src": "llm"
+},
+"وارث الملک و الخلافة": {
+"form": "وارِثُ المُلکُ وَ الخِلافَة",
+"ph": "vAresolmolkovalxelAfat",
+"src": "llm"
+},
+"سریع‌التأثیر": {
+"form": "سَریع‌التَّأثیر",
+"ph": "sari?otta?sir",
+"src": "llm"
 }
 }
