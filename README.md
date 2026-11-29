@@ -26,6 +26,7 @@ export LLM_API_KEY=...  TTS_API_KEY=...               # names are set in the con
 python -m fa_podcast.pipeline my/podcast.json 01 diac    # LLM harakat
 python -m fa_podcast.pipeline my/podcast.json 01 check   # dictionary pass + report
 python -m fa_podcast.pipeline my/podcast.json 01 tts     # speech
+python -m fa_podcast.pipeline my/podcast.json 01 verify  # optional ASR check of lexicon words
 python -m fa_podcast.pipeline my/podcast.json 01 mix     # final mp3 + light mp3
 python tests/test_all.py                                 # regression tests (offline)
 ```
@@ -132,5 +133,7 @@ fa_podcast/
 dict/  fa_dict.json, lexicon.json, gap_fill.json
 examples/config.example.json
 tests/test_all.py
-SKILL.md          agent instructions (Claude Code / Hermes skill format)
+SKILL.md          short agent entry point
+agent-skills/     full portable skills (pipeline + serial writing) — see agent-skills/README.md
+tools/            spell_probe.py, tts_ab.py (TTS spelling A/B tests), upload_release.sh (GitHub delivery)
 ```

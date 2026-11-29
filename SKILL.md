@@ -14,6 +14,7 @@ metadata:
 
 # Persian text → podcast (fa-podcast)
 
+Full skills: `agent-skills/` (install per `agent-skills/README.md`).
 Package root: the folder containing this file (`fa_podcast/`, `dict/`, `tests/`). Full reference: `README.md`.
 
 ## Before you start
