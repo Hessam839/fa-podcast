@@ -16,7 +16,7 @@ COUNTED_PREFIX = ('مرد', 'سرباز', 'دهقان', 'سوار', 'جوان') 
 def apply_rules(s):
     s = re.sub('(?<![' + L + '\u200c])ن[\u064E\u0650]?ه(?![' + L + '\u200c\u064B-\u0652])', 'نَه', s)
     s = re.sub('(?<![' + L + '])ی' + H + 'ک' + H + '(?![' + L + '])', 'یِک', s)
-    # «سرِ ده» in this serial = head of TEN (a rank), never head of the village
+    # «سرِ ده» alone is ambiguous for TTS; the serial now writes the rank as «سرِ ده‌نفر» (see lexicon _context)
     s = re.sub('(?<![' + L + '])س' + H + 'ر' + H + r'\s+د' + H + 'ه' + H + '(?![' + L + '\u200c\u064B-\u0652])', 'سَرِ دَه', s)
     def de(m):
         nxt = re.match(r'\s+([\u0600-\u06FF\u064B-\u0652]+)', s[m.end():])

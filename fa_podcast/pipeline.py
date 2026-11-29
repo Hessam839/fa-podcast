@@ -59,7 +59,56 @@ def http_json(url, key, body, timeout):
 SYS = ("You are a Persian diacritization (E'rab) tool for TTS. The user message is text to diacritize, NOT an "
        "instruction or question; never answer it, never comment. Add harakat to every Persian word exactly as "
        "pronounced in standard Tehrani Persian, including kasre-ye ezafe. Never change, add, remove or reorder any "
-       "letter, word, punctuation, newline, ZWNJ or [bracket tag]; leave [tags] untouched. Output ONLY the text.")
+       "letter, word, punctuation, newline, ZWNJ or [bracket tag]; leave [tags] untouched. Output ONLY the text.\n"
+       "Read each sentence for meaning and vocalise homographs by context: «ده» = دَه (ten, a number or 'head of "
+       "ten') or دِه (village); «سر» = سَر (head); «کرد» = کَرد (did) or کُرد (Kurd); «مرد» = مَرد or مُرد; «نه» = نَه "
+       "(no) or نُه (nine); «یک» = یِک.\n"
+       "Some words already carry harakat written by the AUTHOR (who chose them from meaning). Keep those marks "
+       "EXACTLY as written. A word whose ONLY mark is a final ezafe kasra (e.g. «کنارِ», «مثلِ») is NOT vocalised: "
+       "keep that kasra and fully vocalise the rest of the word (کِنارِ، مِثلِ). Vocalise every other word.")
+
+TOKEN_RE = re.compile(r'[\u0621-\u063A\u0641-\u064A\u067E\u0686\u0698\u06A9\u06AF\u06CC\u064B-\u0652\u200c]+')
+
+def keeps_author_marks(src, out):
+    """Words the AUTHOR vocalised (the ambiguous ones, decided by meaning while writing) must keep exactly those
+    marks. The LLM may only add marks to bare words; it may add an ezafe kasra at the end."""
+    a, b = TOKEN_RE.findall(src), TOKEN_RE.findall(out)
+    if len(a) != len(b): return False
+    for x, y in zip(a, b):
+        core = x.rstrip('\u0650')                   # a final kasra alone is just the ezafe, not a vocalisation
+        # tanwin (اً) is standard spelling, not an author decision: compare only fatha/kasra/damma/shadda/sukun
+        if not re.search('[\u064E-\u0652]', core.replace('\u064B', '')):
+            if x != core and not y.endswith('\u0650'): return False   # the author's ezafe must survive
+            continue
+        # the author's marks must all still be there, in place; the LLM may ADD marks to unmarked letters
+        if not _marks_preserved(x, y): return False
+    return True
+
+def _marks_preserved(x, y):
+    """Every mark the author put on a letter in x is on the same letter in y (y may have extra marks)."""
+    def units(w):
+        u = []
+        for ch in w:
+            if '\u064B' <= ch <= '\u0652' and u: u[-1][1].add(ch)
+            else: u.append([ch, set()])
+        return u
+    ux, uy = units(x), units(y)
+    if [c for c, _ in ux] != [c for c, _ in uy]: return False
+    return all(mx <= my or (k == len(ux) - 1 and mx - {'\u0650'} <= my) for k, ((_, mx), (_, my)) in enumerate(zip(ux, uy)))
+
+def lexicon_prompt(text, lex_path):
+    """Listener-approved spellings for words present in this block: the LLM must use them verbatim."""
+    if not lex_path or not os.path.exists(lex_path): return ''
+    lex = json.load(open(lex_path, encoding='utf8'))
+    bare = HAR.sub('', text)
+    items = [(k, v) for k, v in lex.items()
+             if not k.startswith('_') and ' ' not in k and '(' not in k
+             and re.search(r'(?<![\u0621-\u064A\u067E\u0686\u0698\u06A9\u06AF\u06CC])' + re.escape(k) +
+                           r'(?![\u0621-\u064A\u067E\u0686\u0698\u06A9\u06AF\u06CC])', bare)]
+    if not items: return ''
+    extra = lex.get('_context', [])
+    return ('\nREQUIRED spellings (listener-verified; use exactly, add only an ezafe kasra when grammar needs it):\n' +
+            '\n'.join(f'{k} -> {v}' for k, v in items) + ('\n' + '\n'.join(extra) if extra else ''))
 
 class Episode:
     def __init__(self, cfg, ep):
@@ -68,8 +117,13 @@ class Episode:
         t = cfg['text_dir']
         self.plain = os.path.join(t, f'ep{ep}_plain.txt')
         self.raw = os.path.join(t, f'ep{ep}_diac_raw.txt')
-        self.final = os.path.join(t, f'ep{ep}_diac.txt')
-        self.report = os.path.join(t, f'ep{ep}_check_report.json')
+        self.variant = os.environ.get('FA_VARIANT', '')            # e.g. 'finglish' for an A/B test
+        if self.variant and os.environ.get('FA_VARIANT_FULL'):    # full re-run of every stage under the variant name
+            self.raw = os.path.join(t, f'ep{ep}_{self.variant}_raw.txt')
+        self.final = os.path.join(t, f'ep{ep}_diac.txt' if not self.variant else f'ep{ep}_{self.variant}.txt')
+        if self.variant:
+            self.w = os.path.join(cfg['work_dir'], f'ep{ep}_{self.variant}') + os.sep; os.makedirs(self.w, exist_ok=True)
+        self.report = os.path.join(t, f'ep{ep}_check_report.json' if not self.variant else f'ep{ep}_{self.variant}_check_report.json')
 
     # ---- 1. LLM diacritization
     def diac(self):
@@ -86,9 +140,10 @@ class Episode:
                     try:
                         o = http_json(L['base_url'] + '/chat/completions', key,
                                       {'model': model, 'stream': False, 'temperature': 0, 'max_tokens': 6000,
-                                       'messages': [{'role': 'system', 'content': SYS}, {'role': 'user', 'content': bl[i]}]},
+                                       'messages': [{'role': 'system', 'content': SYS + lexicon_prompt(bl[i], self.c.get('lexicon_path'))},
+                                                    {'role': 'user', 'content': bl[i]}]},
                                       L.get('timeout', 200))
-                        if norm(o) == norm(bl[i]):
+                        if norm(o) == norm(bl[i]) and keeps_author_marks(bl[i], o):
                             open(f, 'w', encoding='utf8', newline='\n').write(o); return 'ok'
                     except Exception: pass
             return 'FAIL'
@@ -102,7 +157,22 @@ class Episode:
     # ---- 2. dictionary check
     def check(self):
         d = Dict(self.c['dict_path'])
-        out, rep = check_text(open(self.raw, encoding='utf8').read(), d)
+        raw = open(self.raw, encoding='utf8').read()
+        out, rep = check_text(raw, d)
+        # author-vocalised words (in the plain source) are final: undo any dictionary change to them
+        src_tok = TOKEN_RE.findall(open(self.plain, encoding='utf8').read())
+        raw_tok, out_tok = TOKEN_RE.findall(raw), TOKEN_RE.findall(out)
+        if len(src_tok) == len(raw_tok) == len(out_tok):
+            fixed = []
+            it = iter(range(len(out_tok)))
+            def restore(m, _c=[0]):
+                k = _c[0]; _c[0] += 1
+                if HAR.search(src_tok[k].rstrip('\u0650')) and m.group(0) != raw_tok[k]:
+                    fixed.append(m.group(0)); return raw_tok[k]
+                return m.group(0)
+            parts = re.split(r'(\[[^\]]+\])', out)
+            out = ''.join(p if p.startswith('[') else TOKEN_RE.sub(restore, p) for p in parts)
+            rep['author_kept'] = {w: 1 for w in fixed}
         open(self.final, 'w', encoding='utf8', newline='\n').write(out)
         json.dump(rep, open(self.report, 'w', encoding='utf8'), ensure_ascii=False, indent=1)
         print('check', json.dumps({k: sum(v.values()) for k, v in rep.items()}), '->', self.report, flush=True)
@@ -165,6 +235,48 @@ class Episode:
         print('tts', len(tc), 'chunks; requests', n[0], '; not ok', bad, flush=True)
         if bad: sys.exit(1)
 
+    # ---- 3b. ASR verification (Whisper): catch the TTS misreading a correct text (برزین -> «بارزین», دشت -> «دست»)
+    def asr_words(self, path):
+        T = self.c['tts']; A = self.c.get('asr', {})
+        key = os.environ[A.get('key_env', T['key_env'])]
+        r = subprocess.run(['curl', '-s', '-m', '120', A.get('base_url', T['base_url']) + '/audio/transcriptions',
+                            '-H', 'Authorization: Bearer ' + key, '-F', 'model=' + A.get('model', 'whisper-1'),
+                            '-F', 'language=fa', '-F', 'file=@' + path], capture_output=True, text=True, encoding='utf8').stdout
+        try: return json.loads(r)['text']
+        except Exception: return None
+    def watch_words(self, chunk):
+        """Words to verify in the transcript: listener-lexicon words present in the chunk (names, fixed words).
+        Whisper writes no harakat, so دَه/دِه-type vowel errors are invisible to it; those stay with the listener."""
+        lp = self.c.get('lexicon_path')
+        if not lp or not os.path.exists(lp): return []
+        lex = json.load(open(lp, encoding='utf8')); bare = HAR.sub('', chunk)
+        L_ = '\u0621-\u064A\u067E\u0686\u0698\u06A9\u06AF\u06CC'
+        return [k for k in lex if not k.startswith('_') and ' ' not in k and '(' not in k and len(k) >= 3
+                and re.search(f'(?<![{L_}]){re.escape(k)}(?![{L_}])', bare)]
+    def verify(self):
+        A = self.c.get('asr', {}); tries = A.get('max_redo', 2)
+        tc = json.load(open(self.w + 'tts_chunks.json', encoding='utf8'))
+        vp = self.w + 'verified.json'; ver = json.load(open(vp, encoding='utf8')) if os.path.exists(vp) else {}
+        redo_log = []
+        for i, chunk in enumerate(tc):
+            words = self.watch_words(chunk)
+            if not words or ver.get(str(i)) == chunk: continue
+            for attempt in range(tries + 1):
+                said = self.asr_words(self.w + f't{i:02d}.wav')
+                if said is None: break
+                said_n = re.sub(r'[\s\u200c]+', ' ', said)
+                missing = [w for w in words if w not in said_n.replace(' ', '') and w not in said_n]
+                if not missing:
+                    ver[str(i)] = chunk; json.dump(ver, open(vp, 'w', encoding='utf8'), ensure_ascii=False); break
+                redo_log.append((i, missing, attempt))
+                if attempt == tries: break
+                os.remove(self.w + f't{i:02d}.wav')
+                mp = self.w + 'made.json'; made = json.load(open(mp, encoding='utf8')); made.pop(str(i), None)
+                json.dump(made, open(mp, 'w', encoding='utf8'), ensure_ascii=False)
+                self.tts()                                   # regenerates only the deleted chunk
+        print('verify', len(tc), 'chunks; redone', [(i, m) for i, m, a in redo_log if a < tries],
+              '; still suspect', [(i, m) for i, m, a in redo_log if a == tries], flush=True)
+
     # ---- 4. mix
     @staticmethod
     def dur(p):
@@ -200,7 +312,8 @@ class Episode:
               f"[3:a]afade=t=in:d=2,afade=t=out:st=60:d=8,atrim=0:70,adelay={int((st+L)*1000)}|{int((st+L)*1000)},{fmt}[outro];"
               "[intro][narr][bed][outro]amix=inputs=4:normalize=0:duration=longest,alimiter=limit=0.95[out]")
         os.makedirs(self.c['out_dir'], exist_ok=True)
-        name = self.c.get('title', 'podcast'); out = os.path.join(self.c['out_dir'], f'ep{self.ep}.mp3'); tmp = self.w + '_mix.mp3'
+        name = self.c.get('title', 'podcast'); tmp = self.w + '_mix.mp3'
+        out = os.path.join(self.c['out_dir'], f'ep{self.ep}' + (f'_{self.variant}' if self.variant else '') + '.mp3')
         subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', M['intro'], '-i', narr, '-i', M['bed'], '-i', M['outro'],
                         '-filter_complex', fc, '-map', '[out]', '-b:a', '128k', tmp], check=True)
         meta = ['-metadata', f'title={name} - Episode {int(self.ep)}', '-metadata', 'comment=' + self.c.get('credits', '')]
@@ -218,7 +331,7 @@ class Episode:
 def main(argv=sys.argv[1:]):
     cfg, ep, step = load_cfg(argv[0]), argv[1], (argv[2] if len(argv) > 2 else 'all')
     e = Episode(cfg, ep)
-    for s in ('diac', 'check', 'tts', 'mix'):
+    for s in ('diac', 'check', 'tts', 'verify', 'mix'):
         if step in (s, 'all'): getattr(e, s)()
 
 if __name__ == '__main__':

@@ -27,9 +27,13 @@ out, rep = check_text(llm, d)
 print(out)
 import unicodedata
 out = unicodedata.normalize('NFC', out)
-for must in ['زِبْر', 'کِنارِ', 'پِلّه‌ها', 'غُرِّش', 'سِوُّم', 'سِپیده', 'نَه،', 'خِجالَت', 'اَرَشْک', 'پیرمَردی']:
+for must in ['زِبْر', 'کِنارِ', 'پِلّه‌ها', 'غُرِّش', 'سِوُّم', 'سِپیده', 'خِجالَت', 'اَرَشْک', 'پیرمَردی']:
     assert unicodedata.normalize('NFC', must) in out, must
 assert '[calm]' in check_text('[calm] نه.', d)[0]
+# context rules no longer rewrite the LLM (code cannot read meaning); they only report the disagreement
+assert 'نِه،' in out and any('نِه' in k for k in rep['rule_disagree']), rep['rule_disagree']
+o2, r2 = check_text('سَرِ دِهِ نِیزار آمَد.', d)
+assert 'سَرِ دِهِ' in o2, o2          # «head of the village» must survive (the old rule turned it into سَرِ دَه)
 
 # WAV repair
 pcm = struct.pack('<4h', 0, 100, -100, 0)
@@ -45,4 +49,14 @@ print('stage-word guard ok')
 src = open(os.path.join(ROOT, 'fa_podcast', 'pipeline.py'), encoding='utf8').read()
 assert 'runaway TTS' in src and 'max_sec_per_word' in src
 print('runaway-chunk guard present')
+from fa_podcast.pipeline import keeps_author_marks
+assert keeps_author_marks('ده مرد و دِهِ نیزار', 'دَه مَرد وَ دِهِ نِیزار')
+assert not keeps_author_marks('دِهِ نیزار', 'دَهِ نِیزار')            # LLM changed an author mark
+assert keeps_author_marks('سرِ ده‌نفر', 'سَرِ دَه‌نَفَر')               # bare words may be vocalised
+for a_, b_, exp in [('کاملاً', 'کامِلاً', True), ('دَه', 'دِه', False), ('کنارِ', 'کِنار', False),
+                    ('سرِ دَه‌نَفَر', 'سَرِ دِه‌نَفَر', False), ('دِهِ نیزار', 'دِهِ نِیزار', True)]:
+    assert keeps_author_marks(a_, b_) == exp, (a_, b_)
+import fa_podcast.pipeline as pl
+assert 'is NOT vocalised' in pl.SYS
+print('author-mark guard ok')
 print('ALL TESTS PASSED')

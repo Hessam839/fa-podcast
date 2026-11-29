@@ -45,7 +45,7 @@ def inflected(d, w):
 
 def check_text(text, d=None):
     d = d or Dict()
-    rep = {'replaced': Counter(), 'dict_disagree': Counter(), 'dict_agree': Counter(), 'morph_keep': Counter(), 'homograph_ok': Counter(), 'homograph_flag': Counter(), 'unknown': Counter()}
+    rep = {'replaced': Counter(), 'dict_disagree': Counter(), 'dict_agree': Counter(), 'morph_keep': Counter(), 'homograph_ok': Counter(), 'homograph_flag': Counter(), 'unknown': Counter(), 'rule_disagree': Counter()}
     def fix(m):
         llm = m.group(0)
         if not HAR.search(llm) and len(bare(llm)) <= 1: return llm
@@ -74,7 +74,11 @@ def check_text(text, d=None):
         return llm
     parts = re.split(r'(\[[^\]]+\])', text)
     out = ''.join(p if p.startswith('[') else TOKEN.sub(fix, p) for p in parts)
-    out = apply_rules(out)   # context rules for homographs the dictionary cannot settle (نه، یک، ده ...)
+    # context rules (نه، یک، ده، سرِ ده) used to be applied here. Code cannot read meaning: «سرِ دهِ نیزار» (head of the
+    # village) was turned into «سَرِ دَه». The LLM decides by context (prompted); the rules now only REPORT disagreements.
+    ruled = apply_rules(out)
+    for a, b in zip(TOKEN.findall(out), TOKEN.findall(ruled)):
+        if a != b: rep['rule_disagree'][f'{a} ? {b}'] += 1
     return out, {k: dict(v.most_common()) for k, v in rep.items()}
 
 if __name__ == '__main__':
